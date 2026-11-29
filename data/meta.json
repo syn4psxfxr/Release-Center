@@ -1,14 +1,14 @@
 {
- "lastRun": "2026-11-29T06:20:49.734Z",
+ "lastRun": "2026-11-29T20:07:23.876Z",
  "sources": {
   "roadmap": {
    "ok": true,
    "total": 645,
-   "fetched": 645,
+   "fetched": 643,
    "added": 0,
    "changed": 0,
    "moved": 0,
-   "updated": "2026-11-29T06:20:49.734Z"
+   "updated": "2026-11-29T20:07:23.876Z"
   },
   "messageCenter": {
    "ok": true,
@@ -17,12 +17,12 @@
    "added": 0,
    "changed": 0,
    "moved": 0,
-   "updated": "2026-11-29T06:20:49.734Z"
+   "updated": "2026-11-29T20:07:23.876Z"
   },
   "tasks": {
    "ok": true,
    "total": 0,
-   "updated": "2026-11-29T06:20:49.734Z"
+   "updated": "2026-11-29T20:07:23.876Z"
   }
  }
 }
