@@ -1,5 +1,275 @@
 [
  {
+  "id": "578864",
+  "title": "Microsoft 365 Copilot (Microsoft 365): Accounting skills",
+  "description": "Streamline corporate accounting work\nNew accounting capabilities in Excel and Cowork help accountants spend less time on repetitive, manual tasks in the places they already work, including:\n• Reconcile accounts with confidence: Compare balances and transactions, identify discrepancies, and prepare reconciling items for review.\n• Prepare journal entries faster: Draft accruals, reclassifications, allocations, reversals, and recurring entries, with checks for required inputs and balanced entries.\n• Turn results into clear reporting: Analyze financial performance against plan, identify key drivers, and prepare reporting that explains what changed and why.\nAdditional capabilities span audit, tax, FP&A, compliance, and training. Learn more about the full set of accounting capabilities here.\nAccountants are already putting these capabilities to work. In seven days of limited Insiders availability, more than 8,000 unique users invoked accounting skills over 44,000 times across more than 18,000 Copilot conversations.\nAcross Excel and Cowork, finance professionals will also have the option to start an audit trail whenever they invoke an accounting capability. If selected, this will create a record in their chat history of what Copilot changed and why. This is available today in Excel and coming soon to Cowork.",
+  "status": "Launched",
+  "products": [
+   "Excel",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Mac",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "October CY2026",
+  "gaDate": "November CY2026",
+  "preview": "2026-10-01",
+  "ga": "2026-11-01",
+  "themes": [
+   "cowork",
+   "admin"
+  ],
+  "created": "2026-11-05T23:59:28",
+  "modified": "2026-11-30T23:56:15",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578864",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-01T01:26:30.015Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "568072",
+  "title": "Microsoft Viva: Copilot Dashboard - Targeted Audience Surveys",
+  "description": "Targeted Audience Surveys let change leaders launch a Copilot Pulse survey directly from the Copilot Dashboard to all licensed or active users. Audiences update automatically using Insights data and respect existing dashboard filters like organization and job function, with privacy protected through population-level reporting only. Pair adoption metrics with employee sentiment in just a few clicks.",
+  "status": "In development",
+  "products": [
+   "Microsoft Viva"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "September CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-09-01",
+  "ga": "2027-01-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2026-07-29T23:07:26",
+  "modified": "2026-11-30T23:56:15",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=568072",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-01T01:26:30.015Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2027-01-01",
+    "at": "2026-12-01T01:26:30.015Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "547749",
+  "title": "Microsoft Viva: Copilot Analytics - Export metrics in the Copilot Dashboard at Day Level",
+  "description": "This feature enables users to export fresher row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis at day level. #copilotcontrolsystem",
+  "status": "In development",
+  "products": [
+   "Microsoft Viva",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "May CY2026",
+  "gaDate": "December CY2026",
+  "preview": "2026-05-01",
+  "ga": "2026-12-01",
+  "themes": [],
+  "created": "2026-01-14T00:00:47",
+  "modified": "2026-11-30T23:56:15",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=547749",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-01T01:26:30.015Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2026-12-01",
+    "at": "2026-12-01T01:26:30.015Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "516575",
+  "title": "Outlook: Triage your inbox on-the-go with Copilot voice for Outlook mobile",
+  "description": "Stay on top of your inbox with the new Copilot voice experience in the Outlook mobile app. Ask Copilot to summarize your recent unread emails and then take action like flagging, pinning, archiving, or marking as read – all without the hassle of navigating your inbox by hand. You can interrupt or redirect Copilot at any point in the conversation.",
+  "status": "Launched",
+  "products": [
+   "Outlook",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "November CY2025",
+  "gaDate": "April CY2026",
+  "preview": "2025-11-01",
+  "ga": "2026-04-01",
+  "themes": [],
+  "created": "2025-11-18T17:15:10",
+  "modified": "2026-11-30T23:56:15",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=516575",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-01T01:26:30.015Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "502540",
+  "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] ​​[DevX] Compliance sensitivity labels for custom connectors ",
+  "description": "Compliance sensitivity labels for custom connectors.",
+  "status": "Launched",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2025",
+  "preview": null,
+  "ga": "2025-12-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2025-10-27T23:15:26",
+  "modified": "2026-11-30T23:56:15",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=502540",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-01T01:26:30.015Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "502537",
+  "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Graph API enhancements for better Relevance & UX",
+  "description": "Graph API for custom connectors will provide the options to configure icons, visibility, connection metadata, property descriptions and more semantic labels for improved relevance and UX.",
+  "status": "Launched",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2025",
+  "preview": null,
+  "ga": "2025-12-01",
+  "themes": [],
+  "created": "2025-10-01T23:01:01",
+  "modified": "2026-11-30T23:56:15",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=502537",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-01T01:26:30.015Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "581795",
+  "title": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot",
+  "description": "Customize how citations are copied\nChoose whether citations are included when you copy a Copilot response.\nKeep Copy with sources turned on to include citations with your copied content, making it easier to preserve and reference the original sources. Turn it off when you want clean text that’s ready to paste and reuse without removing citations manually.\nCopy citations is on by default",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2026",
+  "preview": null,
+  "ga": "2026-12-01",
+  "themes": [],
+  "created": "2026-11-30T23:56:15",
+  "modified": "2026-11-30T23:56:15",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
+  "firstSeen": "2026-12-01T01:26:30.015Z",
+  "lastChanged": "2026-12-01T01:26:30.015Z"
+ },
+ {
+  "id": "581736",
+  "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
+  "description": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The enhanced categories replace the four legacy prompt categories in the Microsoft Copilot Dashboard: \"Ask and find,\" \"Catch up,\" \"Draft and brainstorm\" and \"Other.\"",
+  "status": "In development",
+  "products": [
+   "Microsoft Viva",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2026",
+  "preview": null,
+  "ga": "2026-12-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2026-11-30T23:56:15",
+  "modified": "2026-11-30T23:56:15",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
+  "firstSeen": "2026-12-01T01:26:30.015Z",
+  "lastChanged": "2026-12-01T01:26:30.015Z"
+ },
+ {
   "id": "578862",
   "title": "Microsoft Viva: Access Management for Copilot Analytics",
   "description": "Admins can now manage who has access to Viva Insights - Copilot Analytics, and what they can do, directly in the product. The new Access Management experience brings role assignment and permissions into one place for Global administrators, AI administrators and Viva Insights administrators, instead of managing access across Viva Feature Access Management (VFAM) settings in the Microsoft 365 admin center and in-product Manager Settings. Admins create access policies that combine a permission set, which defines what users can do, with a partition, which defines the population and datasets users can see. Policies can be assigned to individual users, Microsoft Entra security groups or, for group managers, organizational attributes. Existing role assignments continue to work, and users are automatically moved to system-defined access policies.",
@@ -2586,42 +2856,6 @@
   "created": "2026-11-05T23:59:28",
   "modified": "2026-11-05T23:59:28",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578868",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "578864",
-  "title": "Microsoft 365 Copilot (Microsoft 365): Accounting skills",
-  "description": "Streamline corporate accounting work\nNew accounting capabilities in Excel and Cowork help accountants spend less time on repetitive, manual tasks in the places they already work, including:\n• Reconcile accounts with confidence: Compare balances and transactions, identify discrepancies, and prepare reconciling items for review.\n• Prepare journal entries faster: Draft accruals, reclassifications, allocations, reversals, and recurring entries, with checks for required inputs and balanced entries.\n• Turn results into clear reporting: Analyze financial performance against plan, identify key drivers, and prepare reporting that explains what changed and why.\nAdditional capabilities span audit, tax, FP&A, compliance, and training. Learn more about the full set of accounting capabilities here.\nAccountants are already putting these capabilities to work. In seven days of limited Insiders availability, more than 8,000 unique users invoked accounting skills over 44,000 times across more than 18,000 Copilot conversations.\nAcross Excel and Cowork, finance professionals will also have the option to start an audit trail whenever they invoke an accounting capability. If selected, this will create a record in their chat history of what Copilot changed and why. This is available today in Excel and coming soon to Cowork.",
-  "status": "In development",
-  "products": [
-   "Excel",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop",
-   "Mac",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "cowork",
-   "admin"
-  ],
-  "created": "2026-11-05T23:59:28",
-  "modified": "2026-11-05T23:59:28",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578864",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -6153,38 +6387,6 @@
   "dateChanges": []
  },
  {
-  "id": "568072",
-  "title": "Microsoft Viva: Copilot Dashboard - Targeted Audience Surveys",
-  "description": "Targeted Audience Surveys let change leaders launch a Copilot Pulse survey directly from the Copilot Dashboard to all licensed or active users. Audiences update automatically using Insights data and respect existing dashboard filters like organization and job function, with privacy protected through population-level reporting only. Pair adoption metrics with employee sentiment in just a few clicks.",
-  "status": "In development",
-  "products": [
-   "Microsoft Viva"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "September CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-09-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "admin"
-  ],
-  "created": "2026-07-29T23:07:26",
-  "modified": "2026-10-12T23:01:05",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=568072",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "561485",
   "title": "Microsoft Copilot (Microsoft 365): Copilot in Forms - US Government clouds",
   "description": "Copilot in Forms is being enabled for Microsoft Forms in Government Cloud environments, bringing end-to-end AI assistance to forms, from creating a form, to refining and sending to analyzing results. This rollout includes key Copilot features such as: - Draft with Copilot - Distribution and monitoring - Copilot Insights - On-canvas Copilot features such as Rewrite question, Continue writing, Answer explanations, and more.",
@@ -8232,37 +8434,6 @@
   "created": "2026-02-06T23:00:02",
   "modified": "2026-09-08T22:57:21",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=550513",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "547749",
-  "title": "Microsoft Viva: Copilot Analytics - Export metrics in the Copilot Dashboard at Day Level",
-  "description": "This feature enables users to export fresher row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis at day level. #copilotcontrolsystem",
-  "status": "In development",
-  "products": [
-   "Microsoft Viva",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "May CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-05-01",
-  "ga": "2026-11-01",
-  "themes": [],
-  "created": "2026-01-14T00:00:47",
-  "modified": "2026-09-08T22:57:21",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=547749",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -13826,38 +13997,6 @@
   "dateChanges": []
  },
  {
-  "id": "516575",
-  "title": "Outlook: Triage your inbox on-the-go with Copilot voice for Outlook mobile",
-  "description": "Stay on top of your inbox with the new Copilot voice experience in the Outlook mobile app. Ask Copilot to summarize your recent unread emails and then take action like flagging, pinning, archiving, or marking as read – all without the hassle of navigating your inbox by hand. You can interrupt or redirect Copilot at any point in the conversation.",
-  "status": "Rolling out",
-  "products": [
-   "Outlook",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "November CY2025",
-  "gaDate": "April CY2026",
-  "preview": "2025-11-01",
-  "ga": "2026-04-01",
-  "themes": [],
-  "created": "2025-11-18T17:15:10",
-  "modified": "2026-04-29T23:15:48",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=516575",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "511794",
   "title": "OneNote: Copilot Notebook in OneNote iPhone and iPad",
   "description": "Users will be able to use Copilot Notebooks in OneNote on iPhone and iPad.",
@@ -18593,37 +18732,6 @@
   "dateChanges": []
  },
  {
-  "id": "502540",
-  "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] ​​[DevX] Compliance sensitivity labels for custom connectors ",
-  "description": "Compliance sensitivity labels for custom connectors.",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "December CY2025",
-  "preview": null,
-  "ga": "2025-12-01",
-  "themes": [
-   "admin"
-  ],
-  "created": "2025-10-27T23:15:26",
-  "modified": "2025-10-27T23:15:26",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=502540",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "498914",
   "title": "Outlook: New Scheduling and Event Creation Experience",
   "description": "The Outlook and Teams calendars will receive an update to the scheduling and event creation experience. Additionally, new capabilities will be available in this new experience to help streamline and enhance scheduling using Copilot. #newoutlookforwindows",
@@ -18920,35 +19028,6 @@
   "created": "2025-10-16T23:15:52",
   "modified": "2025-10-16T23:15:52",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=502538",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "502537",
-  "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Graph API enhancements for better Relevance & UX",
-  "description": "Graph API for custom connectors will provide the options to configure icons, visibility, connection metadata, property descriptions and more semantic labels for improved relevance and UX.",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "December CY2025",
-  "preview": null,
-  "ga": "2025-12-01",
-  "themes": [],
-  "created": "2025-10-01T23:01:01",
-  "modified": "2025-10-01T23:01:01",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=502537",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
