@@ -1,5 +1,304 @@
 [
  {
+  "id": "571299",
+  "title": "Microsoft Teams: Ask Copilot from Search on Mobile",
+  "description": "Get answers without leaving search. As you type in the Teams search bar, you'll see an option to ask Copilot alongside search results. You can also select Ask Copilot from the search results page to turn your query into a Copilot conversation, helping you quickly find information, get answers, and ask follow-up questions in context.",
+  "status": "Launched",
+  "products": [
+   "Microsoft Teams"
+  ],
+  "platforms": [
+   "Android",
+   "iOS"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "November CY2026",
+  "preview": null,
+  "ga": "2026-11-01",
+  "themes": [],
+  "created": "2026-09-15T23:00:36",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571299",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "569214",
+  "title": "Microsoft Teams: Copilot Chat for chats, channels, calls, and meetings in GCC, GCC High, and DoD",
+  "description": "Copilot Chat will soon be available across chats, channels, calls, and meetings, helping users stay informed and catch up quickly.",
+  "status": "Launched",
+  "products": [
+   "Microsoft Teams",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Android",
+   "Desktop",
+   "iOS",
+   "Mac",
+   "Web"
+  ],
+  "cloud": [
+   "GCC",
+   "GCC High",
+   "DoD"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "October CY2026",
+  "preview": null,
+  "ga": "2026-10-01",
+  "themes": [],
+  "created": "2026-09-01T22:59:38",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569214",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "570651",
+  "title": "Work IQ: Real Time Transcripts",
+  "description": "Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.",
+  "status": "In development",
+  "products": [
+   "Microsoft Teams",
+   "Microsoft Copilot (Microsoft 365)",
+   "Work IQ"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "September CY2026",
+  "gaDate": "December CY2026",
+  "preview": "2026-09-01",
+  "ga": "2026-12-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-10-19T23:15:15",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570651",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2026-12-01",
+    "at": "2026-12-02T01:38:43.491Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "472030",
+  "title": "Microsoft Purview compliance portal: Data Lifecycle Management - Retention based on Last Accessed for files in OneDrive and SharePoint",
+  "description": "This creates the ability to apply Retention to each SharePoint or OneDrive item based on when it was last accessed by a user. #copilotcontrolsystem",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)",
+   "Microsoft Purview"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "January CY2027",
+  "gaDate": "March CY2027",
+  "preview": "2027-01-01",
+  "ga": "2027-03-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2024-12-11T00:15:40",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=472030",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2027-02-01",
+    "to": "2027-03-01",
+    "at": "2026-12-02T01:38:43.491Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "582253",
+  "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
+  "description": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365.",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2026",
+  "preview": null,
+  "ga": "2026-12-01",
+  "themes": [
+   "models"
+  ],
+  "created": "2026-12-01T23:59:32",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
+  "firstSeen": "2026-12-02T01:38:43.491Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z"
+ },
+ {
+  "id": "582069",
+  "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
+  "description": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization.",
+  "status": "In development",
+  "products": [
+   "Microsoft 365 app",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-12-01T23:59:32",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
+  "firstSeen": "2026-12-02T01:38:43.491Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z"
+ },
+ {
+  "id": "582068",
+  "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
+  "description": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project’s context and outputs to inform chat responses in the workspace, without copying those files.",
+  "status": "In development",
+  "products": [
+   "Microsoft 365 app",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-12-01T23:59:32",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
+  "firstSeen": "2026-12-02T01:38:43.491Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z"
+ },
+ {
+  "id": "582054",
+  "title": "Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
+  "description": "We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp.\nUsers can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video content.",
+  "status": "In development",
+  "products": [
+   "Microsoft Clipchamp"
+  ],
+  "platforms": [
+   "Desktop",
+   "Mac"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2026",
+  "preview": null,
+  "ga": "2026-12-01",
+  "themes": [],
+  "created": "2026-12-01T23:59:32",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582054",
+  "firstSeen": "2026-12-02T01:38:43.491Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z"
+ },
+ {
+  "id": "580874",
+  "title": "Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
+  "description": "Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without leaving the player.",
+  "status": "In development",
+  "products": [
+   "Microsoft Clipchamp"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2026",
+  "preview": null,
+  "ga": "2026-12-01",
+  "themes": [],
+  "created": "2026-12-01T23:59:32",
+  "modified": "2026-12-01T23:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580874",
+  "firstSeen": "2026-12-02T01:38:43.491Z",
+  "lastChanged": "2026-12-02T01:38:43.491Z"
+ },
+ {
   "id": "578864",
   "title": "Microsoft 365 Copilot (Microsoft 365): Accounting skills",
   "description": "Streamline corporate accounting work\nNew accounting capabilities in Excel and Cowork help accountants spend less time on repetitive, manual tasks in the places they already work, including:\n• Reconcile accounts with confidence: Compare balances and transactions, identify discrepancies, and prepare reconciling items for review.\n• Prepare journal entries faster: Draft accruals, reclassifications, allocations, reversals, and recurring entries, with checks for required inputs and balanced entries.\n• Turn results into clear reporting: Analyze financial performance against plan, identify key drivers, and prepare reporting that explains what changed and why.\nAdditional capabilities span audit, tax, FP&A, compliance, and training. Learn more about the full set of accounting capabilities here.\nAccountants are already putting these capabilities to work. In seven days of limited Insiders availability, more than 8,000 unique users invoked accounting skills over 44,000 times across more than 18,000 Copilot conversations.\nAcross Excel and Cowork, finance professionals will also have the option to start an audit trail whenever they invoke an accounting capability. If selected, this will create a record in their chat history of what Copilot changed and why. This is available today in Excel and coming soon to Cowork.",
@@ -236,7 +535,8 @@
   "modified": "2026-11-30T23:56:15",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
   "firstSeen": "2026-12-01T01:26:30.015Z",
-  "lastChanged": "2026-12-01T01:26:30.015Z"
+  "lastChanged": "2026-12-01T01:26:30.015Z",
+  "dateChanges": []
  },
  {
   "id": "581736",
@@ -267,7 +567,8 @@
   "modified": "2026-11-30T23:56:15",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
   "firstSeen": "2026-12-01T01:26:30.015Z",
-  "lastChanged": "2026-12-01T01:26:30.015Z"
+  "lastChanged": "2026-12-01T01:26:30.015Z",
+  "dateChanges": []
  },
  {
   "id": "578862",
@@ -3027,36 +3328,6 @@
   "dateChanges": []
  },
  {
-  "id": "571299",
-  "title": "Microsoft Teams: Ask Copilot from Search on Mobile",
-  "description": "Get answers without leaving search. As you type in the Teams search bar, you'll see an option to ask Copilot alongside search results. You can also select Ask Copilot from the search results page to turn your query into a Copilot conversation, helping you quickly find information, get answers, and ask follow-up questions in context.",
-  "status": "Rolling out",
-  "products": [
-   "Microsoft Teams"
-  ],
-  "platforms": [
-   "Android",
-   "iOS"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "November CY2026",
-  "preview": null,
-  "ga": "2026-11-01",
-  "themes": [],
-  "created": "2026-09-15T23:00:36",
-  "modified": "2026-11-04T00:02:09",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571299",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "561026",
   "title": "Microsoft Copilot (Microsoft 365): Generate documents using forms in SharePoint with Power Automate",
   "description": "We are introducing a new Power Automate action that enables automated document generation using document generation (DocGen) forms in SharePoint.\nGenerate document from form (Preview) allows customers to create documents from a template by mapping data inputs to predefined template fields.\nDocuments are generated as part of an automated flow and stored in SharePoint.\nThis capability supports scenarios such as creating contracts, invoices, letters, or reports using structured templates and form-driven inputs.\nThe action works by mapping input data to template fields and returns the generated document along with file metadata such as location and status.",
@@ -3673,42 +3944,6 @@
   "created": "2026-10-27T23:05:02",
   "modified": "2026-10-27T23:05:02",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576277",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "569214",
-  "title": "Microsoft Teams: Copilot Chat for chats, channels, calls, and meetings in GCC, GCC High, and DoD",
-  "description": "Copilot Chat will soon be available across chats, channels, calls, and meetings, helping users stay informed and catch up quickly.",
-  "status": "Rolling out",
-  "products": [
-   "Microsoft Teams",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Android",
-   "Desktop",
-   "iOS",
-   "Mac",
-   "Web"
-  ],
-  "cloud": [
-   "GCC",
-   "GCC High",
-   "DoD"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "October CY2026",
-  "preview": null,
-  "ga": "2026-10-01",
-  "themes": [],
-  "created": "2026-09-01T22:59:38",
-  "modified": "2026-10-27T23:05:02",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569214",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -5170,40 +5405,6 @@
   "dateChanges": []
  },
  {
-  "id": "570651",
-  "title": "Work IQ: Real Time Transcripts",
-  "description": "Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.",
-  "status": "In development",
-  "products": [
-   "Microsoft Teams",
-   "Microsoft Copilot (Microsoft 365)",
-   "Work IQ"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "September CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-09-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-10-19T23:15:15",
-  "modified": "2026-10-19T23:15:15",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570651",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "570427",
   "title": "Microsoft Teams: Meeting Shared Files",
   "description": "The new Meeting Shared Files feature allows users to add relevant files and links to their meeting for easy access and to automatically share that content with all meeting participants. AI in the meeting, like the Facilitator agent, uses these files for targeted grounding to answer questions and enhance skill functionality.",
@@ -6284,39 +6485,6 @@
   "created": "2025-11-04T00:00:10",
   "modified": "2026-10-13T23:01:05",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=501292",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "472030",
-  "title": "Microsoft Purview compliance portal: Data Lifecycle Management - Retention based on Last Accessed for files in OneDrive and SharePoint",
-  "description": "This creates the ability to apply Retention to each SharePoint or OneDrive item based on when it was last accessed by a user. #copilotcontrolsystem",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)",
-   "Microsoft Purview"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "January CY2027",
-  "gaDate": "February CY2027",
-  "preview": "2027-01-01",
-  "ga": "2027-02-01",
-  "themes": [
-   "admin"
-  ],
-  "created": "2024-12-11T00:15:40",
-  "modified": "2026-10-13T23:01:05",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=472030",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []

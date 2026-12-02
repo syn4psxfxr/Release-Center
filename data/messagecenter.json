@@ -1,5 +1,63 @@
 [
  {
+  "id": "MC1574669",
+  "title": "New tab for Copilot desktop app's built-in browser",
+  "description": "The Copilot desktop app's built-in browser now has a New Tab feature for direct website or search navigation, enhancing browsing speed and flexibility. It will roll out globally from mid-December 2026 to early January 2027. No action is required, but organizations should confirm browser settings and review governance.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "New feature",
+   "User impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-01T01:10:01Z",
+  "expires": "2027-03-01T08:00:00Z",
+  "modified": "2026-12-01T01:10:10.803Z",
+  "url": "https://mc.merill.net/message/MC1574669",
+  "schedule": "General Availability (Worldwide): We will begin rolling out on mid December 2026 and expect to complete by early January 2027.",
+  "action": "No action is required. This feature applies only when the Copilot desktop app built-in browser is enabled (ON) for your organization. We recommend that you:\nConfirm the built-in browser is enabled for your organization.\nReview your governance settings for in-app browsing and New Tab flow.\nValidate expected behavior with pilot users.",
+  "detailFor": "2026-12-01T01:10:10.803Z|v2",
+  "dates": [
+   "2026-12-15",
+   "2027-01-05"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-02T01:38:44.908Z",
+  "lastChanged": "2026-12-02T01:38:44.908Z"
+ },
+ {
+  "id": "MC1574667",
+  "title": "Microsoft Word for iPhone and iPad: App update required to access the latest supported Copilot capabilities",
+  "description": "Microsoft Word for iPhone and iPad requires an update to access the latest Copilot features via the Dynamic Action Button (DAB), replacing legacy experiences by September 2026. Users must update to version 2.114.26100837+ (Public Cloud) or 2.115.1023.1+ (Sovereign Cloud) to maintain access, including CoScribe on iPhone.",
+  "services": [
+   "Microsoft 365 apps"
+  ],
+  "tags": [
+   "Feature update",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-01T01:09:15Z",
+  "expires": "2027-01-01T08:00:00Z",
+  "modified": "2026-12-01T01:09:48.143Z",
+  "url": "https://mc.merill.net/message/MC1574667",
+  "schedule": "General Availability (Worldwide, GCC, GCC High, DoD): This update is available now.",
+  "action": "We recommend that you ensure affected users run the latest available version of Word on iPhone and iPad.\nEnsure users update Word on iPhone and iPad to the latest available version.\nFor Public Cloud, ensure iPhone users who use CoScribe run Word version 2.114.26100837 or later.\nFor Sovereign Cloud, ensure affected users run Word version 2.115.1023.1 or later.\nInform your help desk that users will access supported Copilot experiences through the Dynamic Action Button instead of the retiring legacy in-canvas entry points.\nUpdate internal documentation and training materials that reference Proactive Start, Insert, Draft with Selection, or Start.\nCommunicate the update requirement to iPhone users who use CoScribe.",
+  "detailFor": "2026-12-01T01:09:48.143Z|v2",
+  "dates": [],
+  "actionRequired": true,
+  "themes": [],
+  "firstSeen": "2026-12-02T01:38:44.908Z",
+  "lastChanged": "2026-12-02T01:38:44.908Z"
+ },
+ {
   "id": "MC1568702",
   "title": "Adding in app browsing control policies",
   "description": "Enterprise policies now control Copilot desktop app's built-in browser on Windows and Mac, covering security, privacy, content access, authentication, and permissions. Available worldwide, admins should enable browsing, align policies with existing governance, test with pilot users, and communicate changes. No compliance issues identified.",
@@ -10391,7 +10449,7 @@
  {
   "id": "MC1222978",
   "title": "Microsoft 365 Copilot: User-day export for Copilot dashboard metrics in public preview",
-  "description": "Microsoft 365 Copilot dashboard now offers a public preview of a user-day export option, providing de-identified daily usage data for the past 28 days to eligible users with company-level access. This supports detailed short-term analysis and requires at least 50 Copilot licenses. General availability is expected late 2026.",
+  "description": "Microsoft 365 Copilot dashboard now offers a public preview of a user-day export option for de-identified, daily aggregated usage metrics covering 28 days. Available mid-May 2026, it requires 50+ licenses and company-level access, supporting detailed short-term adoption analysis without new access controls.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
@@ -10404,17 +10462,19 @@
   "category": "stayInformed",
   "major": false,
   "published": "2026-01-28T00:16:08Z",
-  "expires": "2027-01-11T07:00:00Z",
-  "modified": "2026-09-08T18:44:55.013Z",
+  "expires": "2027-02-01T07:00:00Z",
+  "modified": "2026-11-30T23:16:54.633Z",
   "url": "https://mc.merill.net/message/MC1222978",
   "action": "",
-  "dates": [],
+  "dates": [
+   "2026-05-15"
+  ],
   "actionRequired": false,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
+  "lastChanged": "2026-12-02T01:38:44.908Z",
   "dateChanges": []
  },
  {
