@@ -1,5 +1,97 @@
 [
  {
+  "id": "MC1575972",
+  "title": "Content Provenance Enhancements for AI Generated Text",
+  "description": "Microsoft has introduced content provenance enhancements in Office to increase transparency for AI-generated and AI-modified text. These features began rolling out worldwide in mid-November 2026, completing by December 2026, with no action required from customers.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)",
+   "Microsoft Copilot (Power Platform)"
+  ],
+  "tags": [
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-02T01:06:44Z",
+  "expires": "2027-02-01T08:00:00Z",
+  "modified": "2026-12-02T01:06:53.353Z",
+  "url": "https://mc.merill.net/message/MC1575972",
+  "schedule": "General Availability (Worldwide): We began rolling out in mid-November 2026 and expect to complete in December 2026.",
+  "action": "No action needed.",
+  "detailFor": "2026-12-02T01:06:53.353Z|v2",
+  "dates": [
+   "2026-11-15",
+   "2026-12-01"
+  ],
+  "actionRequired": false,
+  "themes": [],
+  "firstSeen": "2026-12-03T06:36:31.575Z",
+  "lastChanged": "2026-12-03T06:36:31.575Z"
+ },
+ {
+  "id": "MC1575964",
+  "title": "Microsoft 365 admin center: Welcome email option will be removed from Copilot license assignment",
+  "description": "The welcome email option will be removed from Copilot license assignment in the Microsoft 365 admin center starting January 2027. Admins can no longer opt out of sending welcome emails, which introduce Copilot features. Other license assignment experiences and compliance remain unchanged. Inform support teams accordingly.",
+  "services": [
+   "Microsoft 365 Copilot Chat"
+  ],
+  "tags": [
+   "User impact",
+   "Retirement"
+  ],
+  "category": "planForChange",
+  "major": true,
+  "published": "2026-12-02T00:53:13Z",
+  "expires": "2027-02-12T08:00:00Z",
+  "modified": "2026-12-02T00:54:12.447Z",
+  "url": "https://mc.merill.net/message/MC1575964",
+  "schedule": "General Availability (Worldwide): Rollout will begin in early January 2027 and is expected to complete by early January 2027.",
+  "action": "We recommend that you inform your helpdesk and support teams about this change so they can respond to user inquiries.",
+  "detailFor": "2026-12-02T00:54:12.447Z|v2",
+  "dates": [
+   "2027-01-05"
+  ],
+  "actionRequired": true,
+  "themes": [
+   "admin",
+   "retirement"
+  ],
+  "firstSeen": "2026-12-03T06:36:31.575Z",
+  "lastChanged": "2026-12-03T06:36:31.575Z"
+ },
+ {
+  "id": "MC1575962",
+  "title": "Microsoft 365 Copilot: New language preference setting for Voice conversations",
+  "description": "Microsoft 365 Copilot will introduce a new voice setting allowing users to select their preferred spoken language for voice conversations. This feature will roll out globally from early to late December 2026. No admin action or compliance concerns are required.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "New feature",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-02T00:52:38Z",
+  "expires": "2027-01-22T08:00:00Z",
+  "modified": "2026-12-02T00:52:43.637Z",
+  "url": "https://mc.merill.net/message/MC1575962",
+  "schedule": "General Availability (Worldwide): We will begin rolling out in early December 2026 and expect to complete by late December 2026.",
+  "action": "No admin action is required.",
+  "detailFor": "2026-12-02T00:52:43.637Z|v2",
+  "dates": [
+   "2026-12-05",
+   "2026-12-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-03T06:36:31.575Z",
+  "lastChanged": "2026-12-03T06:36:31.575Z"
+ },
+ {
   "id": "MC1574669",
   "title": "New tab for Copilot desktop app's built-in browser",
   "description": "The Copilot desktop app's built-in browser now has a New Tab feature for direct website or search navigation, enhancing browsing speed and flexibility. It will roll out globally from mid-December 2026 to early January 2027. No action is required, but organizations should confirm browser settings and review governance.",
@@ -28,7 +120,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-02T01:38:44.908Z",
-  "lastChanged": "2026-12-02T01:38:44.908Z"
+  "lastChanged": "2026-12-02T01:38:44.908Z",
+  "dateChanges": []
  },
  {
   "id": "MC1574667",
@@ -55,7 +148,8 @@
   "actionRequired": true,
   "themes": [],
   "firstSeen": "2026-12-02T01:38:44.908Z",
-  "lastChanged": "2026-12-02T01:38:44.908Z"
+  "lastChanged": "2026-12-02T01:38:44.908Z",
+  "dateChanges": []
  },
  {
   "id": "MC1568702",
@@ -1793,16 +1887,16 @@
   "major": false,
   "published": "2026-11-03T00:08:27Z",
   "expires": "2027-01-25T08:00:00Z",
-  "modified": "2026-11-03T00:08:36.88Z",
+  "modified": "2026-12-01T22:22:40.077Z",
   "url": "https://mc.merill.net/message/MC1536053",
-  "schedule": "Public Preview: We will begin rolling out in late October 2026 and expect to complete by mid-November 2026\nGeneral Availability (Worldwide): We will begin rolling out on November 13, 2026, and expect to complete by late November 2026",
+  "schedule": "Public Preview: We will begin rolling out in late October 2026 and expect to complete by mid-November 2026\nGeneral Availability (Worldwide): We will begin rolling out on November 13, 2026, and expect to complete by late December 2026",
   "action": "Action required: During Public Preview, accounting capabilities in Excel and Cowork are available to users who have a Microsoft Copilot license and are enrolled in Microsoft Copilot Frontier. Beginning with General Availability on November 13, 2026, Frontier enrollment will not be required.\nTo provide access during Public Preview:\nAssign Microsoft Copilot licenses to finance users who need access.\nIn the Microsoft 365 admin center, go to Copilot > Settings > Frontier, turn on Frontier, and choose whether to provide access to all eligible users or specific users or groups, such as your finance team.\nEnroll your admin account in Frontier if you need to see and manage Frontier features such as Cowork in the admin center.\nConsider notifying your finance teams about the new accounting capabilities.",
-  "detailFor": "2026-11-03T00:08:36.88Z|v2",
+  "detailFor": "2026-12-01T22:22:40.077Z|v2",
   "dates": [
    "2026-10-25",
    "2026-11-13",
    "2026-11-15",
-   "2026-11-25"
+   "2026-12-25"
   ],
   "actionRequired": true,
   "themes": [
@@ -1810,8 +1904,16 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-03T06:36:31.575Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-11-25",
+    "to": "2026-12-25",
+    "at": "2026-12-03T06:36:31.575Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1535647",

@@ -1,5 +1,211 @@
 [
  {
+  "id": "571885",
+  "title": "Word: legal plugin",
+  "description": "Understand, summarize, edit, review and draft legal documents with Copilot in Word.",
+  "status": "In development",
+  "products": [
+   "Word",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop"
+  ],
+  "cloud": [
+   "GCC"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "April CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-04-01",
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-11-17T18:36:41",
+  "modified": "2026-12-02T23:58:27",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571885",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-03T06:36:30.754Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-12-01",
+    "to": "2027-01-01",
+    "at": "2026-12-03T06:36:30.754Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "576637",
+  "title": "Dynamics 365 Sales: Seller experiences - Clone and share Sales Development agent configuration across teams",
+  "description": "As a sales leader, you can configure a Sales Development agent once, then share or clone its configuration across your organization. Distribute the agent’s playbook, guidelines, guardrails, and settings to other business units to provide a consistent experience across sales teams.\nThe feature supports these capabilities:\nExport a configuration: In Teams, ask the source agent to package its configuration into a file. For example, enter Export your configuration.\nImport a configuration: Attach the exported file to a new agent, then ask the agent to apply the configuration.\nCreate a one-time copy: The copied configuration is a snapshot, not a synchronized connection. Changes made later to the source agent aren’t automatically applied to the target agent.\nKnowledge sources, such as uploaded documents, FAQs, and URLs, aren’t included in the exported configuration. Add them directly to the target agent after importing the configuration.\nBusiness Value:\nScaling your sales operations just got easier. Instead of manually configuring each Sales Development agent from scratch, you can now set up an agent once with your organization's best practices and guardrails, then share or clone it across your entire team. This means faster deployment, consistent outreach to prospects, and more time for your sellers to build relationships instead of repetitive work. Whether you're expanding to new markets or rolling out agents across multiple business units, you'll maintain quality and compliance while reducing the time it takes to get your agent up and running.\nEnabled for:\nEnabled by admins/makers/marketers for end users\nAvailability\nField\nValue\nRelease Channel\nNot applicable]\nVersion\n2027 release wave 1 (planned)\nApplies to\nModel-driven apps\nFeature Scope\nUsers (enabled by admins or makers)",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)",
+   "Dynamics 365 Sales"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "August CY2026",
+  "gaDate": "April CY2027",
+  "preview": "2026-08-01",
+  "ga": "2027-04-01",
+  "themes": [
+   "agents",
+   "models",
+   "admin"
+  ],
+  "created": "2026-10-16T17:39:50",
+  "modified": "2026-12-02T23:58:27",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576637",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-03T06:36:30.754Z",
+  "dateChanges": []
+ },
+ {
+  "id": "498914",
+  "title": "Outlook: New Scheduling and Event Creation Experience",
+  "description": "The Outlook and Teams calendars will receive an update to the scheduling and event creation experience. Additionally, new capabilities will be available in this new experience to help streamline and enhance scheduling using Copilot. #newoutlookforwindows",
+  "status": "Launched",
+  "products": [
+   "Microsoft Teams",
+   "Outlook",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Teams and Surface Devices",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "August CY2025",
+  "gaDate": "October CY2025",
+  "preview": "2025-08-01",
+  "ga": "2025-10-01",
+  "themes": [],
+  "created": "2025-08-04T23:15:38",
+  "modified": "2026-12-02T23:58:27",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=498914",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-03T06:36:30.754Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "582571",
+  "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
+  "description": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys.\nAdd confirmed contacts as members of a static Customer Insights - Journeys segment.\nName the segment the way you defined it in your outreach brief.\nStay in control: only the people you confirmed are added to the segment.\nUse the segment in a journey when you're ready in Cowork or in Customer Insights Journeys.",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)",
+   "Dynamics 365 Customer Insights - Journeys"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "February CY2027",
+  "gaDate": "June CY2027",
+  "preview": "2027-02-01",
+  "ga": "2027-06-01",
+  "themes": [
+   "cowork",
+   "admin"
+  ],
+  "created": "2026-12-02T23:58:27",
+  "modified": "2026-12-02T23:58:27",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+  "firstSeen": "2026-12-03T06:36:30.754Z",
+  "lastChanged": "2026-12-03T06:36:30.754Z"
+ },
+ {
+  "id": "582570",
+  "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
+  "description": "Reach the right decision-makers across every account. The Target Group skill in Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision.\nShare your outreach goal and receive suggested target group of contact for each account, based on their role and previous interactions.\nCheck the list of contact that were excluded, such as inactive contacts, and correct any role.\nValidate the target group for this outreach before the segment is created.",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)",
+   "Dynamics 365 Customer Insights - Journeys"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "February CY2027",
+  "gaDate": "June CY2027",
+  "preview": "2027-02-01",
+  "ga": "2027-06-01",
+  "themes": [
+   "cowork"
+  ],
+  "created": "2026-12-02T23:58:27",
+  "modified": "2026-12-02T23:58:27",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+  "firstSeen": "2026-12-03T06:36:30.754Z",
+  "lastChanged": "2026-12-03T06:36:30.754Z"
+ },
+ {
+  "id": "582569",
+  "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
+  "description": "Turn an outreach prompt into a reviewed account list. The Account Context skill in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts to engage for your outreach.\nDescribe your outreach goal and the accounts you want to reach in plain language.\nGet a proposed account list from your Dynamics 365 Sales and Customer Service data.\nAutomatically spot and exclude accounts with an open service case or open opportunity before you engage.\nConfirm your accounts and hand them to the Target Group skill to find the decision markers for each account.",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)",
+   "Dynamics 365 Customer Insights - Journeys"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "February CY2027",
+  "gaDate": "June CY2027",
+  "preview": "2027-02-01",
+  "ga": "2027-06-01",
+  "themes": [
+   "cowork"
+  ],
+  "created": "2026-12-02T23:58:27",
+  "modified": "2026-12-02T23:58:27",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
+  "firstSeen": "2026-12-03T06:36:30.754Z",
+  "lastChanged": "2026-12-03T06:36:30.754Z"
+ },
+ {
   "id": "571299",
   "title": "Microsoft Teams: Ask Copilot from Search on Mobile",
   "description": "Get answers without leaving search. As you type in the Teams search bar, you'll see an option to ask Copilot alongside search results. You can also select Ask Copilot from the search results page to turn your query into a Copilot conversation, helping you quickly find information, get answers, and ask follow-up questions in context.",
@@ -179,7 +385,8 @@
   "modified": "2026-12-01T23:59:32",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
   "firstSeen": "2026-12-02T01:38:43.491Z",
-  "lastChanged": "2026-12-02T01:38:43.491Z"
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "dateChanges": []
  },
  {
   "id": "582069",
@@ -209,7 +416,8 @@
   "modified": "2026-12-01T23:59:32",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
   "firstSeen": "2026-12-02T01:38:43.491Z",
-  "lastChanged": "2026-12-02T01:38:43.491Z"
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "dateChanges": []
  },
  {
   "id": "582068",
@@ -239,7 +447,8 @@
   "modified": "2026-12-01T23:59:32",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
   "firstSeen": "2026-12-02T01:38:43.491Z",
-  "lastChanged": "2026-12-02T01:38:43.491Z"
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "dateChanges": []
  },
  {
   "id": "582054",
@@ -268,7 +477,8 @@
   "modified": "2026-12-01T23:59:32",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582054",
   "firstSeen": "2026-12-02T01:38:43.491Z",
-  "lastChanged": "2026-12-02T01:38:43.491Z"
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "dateChanges": []
  },
  {
   "id": "580874",
@@ -296,7 +506,8 @@
   "modified": "2026-12-01T23:59:32",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580874",
   "firstSeen": "2026-12-02T01:38:43.491Z",
-  "lastChanged": "2026-12-02T01:38:43.491Z"
+  "lastChanged": "2026-12-02T01:38:43.491Z",
+  "dateChanges": []
  },
  {
   "id": "578864",
@@ -1591,37 +1802,6 @@
   "created": "2026-11-17T18:36:41",
   "modified": "2026-11-17T18:36:41",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571887",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "571885",
-  "title": "Word: legal plugin",
-  "description": "Understand, summarize, edit, review and draft legal documents with Copilot in Word.",
-  "status": "In development",
-  "products": [
-   "Word",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop"
-  ],
-  "cloud": [
-   "GCC"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "April CY2026",
-  "gaDate": "December CY2026",
-  "preview": "2026-04-01",
-  "ga": "2026-12-01",
-  "themes": [],
-  "created": "2026-11-17T18:36:41",
-  "modified": "2026-11-17T18:36:41",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571885",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -6067,40 +6247,6 @@
   "created": "2026-10-16T19:08:26",
   "modified": "2026-10-16T19:08:26",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576741",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "576637",
-  "title": "Dynamics 365 Sales: Seller experiences - Clone and share Sales Development agent configuration across teams",
-  "description": "As a sales leader, you can configure a Sales Development agent once, then share or clone its configuration across your organization. Distribute the agent’s playbook, guidelines, guardrails, and settings to other business units to provide a consistent experience across sales teams.\nThe feature supports these capabilities:\nExport a configuration: In Teams, ask the source agent to package its configuration into a file. For example, enter Export your configuration.\nImport a configuration: Attach the exported file to a new agent, then ask the agent to apply the configuration.\nCreate a one-time copy: The copied configuration is a snapshot, not a synchronized connection. Changes made later to the source agent aren’t automatically applied to the target agent.\nKnowledge sources, such as uploaded documents, FAQs, and URLs, aren’t included in the exported configuration. Add them directly to the target agent after importing the configuration.\nBusiness Value:\nScaling your sales operations just got easier. Instead of manually configuring each Sales Development agent from scratch, you can now set up an agent once with your organization's best practices and guardrails, then share or clone it across your entire team. This means faster deployment, consistent outreach to prospects, and more time for your sellers to build relationships instead of repetitive work. Whether you're expanding to new markets or rolling out agents across multiple business units, you'll maintain quality and compliance while reducing the time it takes to get your agent up and running.\nEnabled for:\nEnabled by admins/makers/marketers for end users",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)",
-   "Dynamics 365 Sales"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "August CY2026",
-  "gaDate": "April CY2027",
-  "preview": "2026-08-01",
-  "ga": "2027-04-01",
-  "themes": [
-   "agents",
-   "admin"
-  ],
-  "created": "2026-10-16T17:39:50",
-  "modified": "2026-10-16T17:39:50",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576637",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -18895,41 +19041,6 @@
   "created": "2025-10-31T22:00:11",
   "modified": "2025-10-31T22:00:11",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=509112",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "498914",
-  "title": "Outlook: New Scheduling and Event Creation Experience",
-  "description": "The Outlook and Teams calendars will receive an update to the scheduling and event creation experience. Additionally, new capabilities will be available in this new experience to help streamline and enhance scheduling using Copilot. #newoutlookforwindows",
-  "status": "Rolling out",
-  "products": [
-   "Microsoft Teams",
-   "Outlook",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop",
-   "Teams and Surface Devices",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview",
-   "Targeted Release"
-  ],
-  "previewDate": "August CY2025",
-  "gaDate": "October CY2025",
-  "preview": "2025-08-01",
-  "ga": "2025-10-01",
-  "themes": [],
-  "created": "2025-08-04T23:15:38",
-  "modified": "2025-10-27T23:15:26",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=498914",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
