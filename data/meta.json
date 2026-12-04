@@ -1,28 +1,28 @@
 {
- "lastRun": "2026-12-03T06:36:30.502Z",
+ "lastRun": "2026-12-04T07:37:29.632Z",
  "sources": {
   "roadmap": {
    "ok": true,
-   "total": 655,
-   "fetched": 650,
-   "added": 3,
-   "changed": 3,
-   "moved": 1,
-   "updated": "2026-12-03T06:36:30.502Z"
+   "total": 657,
+   "fetched": 643,
+   "added": 2,
+   "changed": 10,
+   "moved": 9,
+   "updated": "2026-12-04T07:37:29.632Z"
   },
   "messageCenter": {
    "ok": true,
    "total": 580,
    "fetched": 580,
-   "added": 3,
-   "changed": 1,
-   "moved": 1,
-   "updated": "2026-12-03T06:36:30.502Z"
+   "added": 0,
+   "changed": 0,
+   "moved": 0,
+   "updated": "2026-12-04T07:37:29.632Z"
   },
   "tasks": {
    "ok": true,
    "total": 0,
-   "updated": "2026-12-03T06:36:30.502Z"
+   "updated": "2026-12-04T07:37:29.632Z"
   }
  }
 }

@@ -26,7 +26,8 @@
   "actionRequired": false,
   "themes": [],
   "firstSeen": "2026-12-03T06:36:31.575Z",
-  "lastChanged": "2026-12-03T06:36:31.575Z"
+  "lastChanged": "2026-12-03T06:36:31.575Z",
+  "dateChanges": []
  },
  {
   "id": "MC1575964",
@@ -57,7 +58,8 @@
    "retirement"
   ],
   "firstSeen": "2026-12-03T06:36:31.575Z",
-  "lastChanged": "2026-12-03T06:36:31.575Z"
+  "lastChanged": "2026-12-03T06:36:31.575Z",
+  "dateChanges": []
  },
  {
   "id": "MC1575962",
@@ -89,7 +91,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-03T06:36:31.575Z",
-  "lastChanged": "2026-12-03T06:36:31.575Z"
+  "lastChanged": "2026-12-03T06:36:31.575Z",
+  "dateChanges": []
  },
  {
   "id": "MC1574669",

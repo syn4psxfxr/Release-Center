@@ -1,5 +1,513 @@
 [
  {
+  "id": "570651",
+  "title": "Work IQ: Real Time Transcripts",
+  "description": "Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.",
+  "status": "In development",
+  "products": [
+   "Microsoft Teams",
+   "Microsoft Copilot (Microsoft 365)",
+   "Work IQ"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "December CY2026",
+  "gaDate": "December CY2026",
+  "preview": "2026-12-01",
+  "ga": "2026-12-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-10-19T23:15:15",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570651",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2026-12-01",
+    "at": "2026-12-02T01:38:43.491Z",
+    "direction": "later"
+   },
+   {
+    "field": "preview",
+    "from": "2026-09-01",
+    "to": "2026-12-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570867",
+  "title": "Work IQ: Listen ",
+  "description": "Enable agents to listen for supported Work IQ events and respond as relevant changes occur.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "December CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-12-01",
+  "ga": "2027-01-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-11-20T23:20:27",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570867",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-11-01",
+    "to": "2026-12-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570671",
+  "title": "Work IQ: Granular MCP policies",
+  "description": "Provide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Developer"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "January CY2027",
+  "gaDate": "February CY2027",
+  "preview": "2027-01-01",
+  "ga": "2027-02-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2026-11-17T19:53:11",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570671",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-11-01",
+    "to": "2027-01-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   },
+   {
+    "field": "ga",
+    "from": "2027-01-01",
+    "to": "2027-02-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570866",
+  "title": "Work IQ: Execute (Recipes)",
+  "description": "Enable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "January CY2027",
+  "gaDate": "February CY2027",
+  "preview": "2027-01-01",
+  "ga": "2027-02-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-11-06T23:04:41",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570866",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-10-01",
+    "to": "2027-01-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   },
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2027-02-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570672",
+  "title": "Work IQ: Human in the loop",
+  "description": "Allow agents and agent flows to pause for human input or approval before continuing.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "December CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-12-01",
+  "ga": "2027-01-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-10-19T23:15:15",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570672",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-11-01",
+    "to": "2026-12-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570852",
+  "title": "Work IQ: A2A and MCP elicitation",
+  "description": "Enable A2A and MCP tasks to request missing information or authorization and then resume.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "December CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-12-01",
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-10-13T23:01:05",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570852",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-10-01",
+    "to": "2026-12-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   },
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2027-01-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570851",
+  "title": "Work IQ: A2A and MCP long running tasks",
+  "description": "Enable durable long-running A2A and MCP tasks with progress tracking, later result retrieval, and cancellation.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Developer"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "December CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-12-01",
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-10-13T23:01:05",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570851",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-10-01",
+    "to": "2026-12-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   },
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2027-01-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570673",
+  "title": "Work IQ: Retrieve",
+  "description": "Enable agents to retrieve relevant Microsoft 365 content and context through Work IQ.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Developer"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "October CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-10-01",
+  "ga": "2027-01-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-10-13T23:01:05",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570673",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2027-01-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570966",
+  "title": "Microsoft Copilot (Microsoft 365): Audio Overview updates in Copilot Notebooks",
+  "description": "We're rolling out new capabilities for Copilot Notebook audio overview that make it easier to navigate longer content with topic-based episodes, new audio formats such as Critique and Debate, support enterprise information protection with sensitivity labels, and expand audio overview context to more content types.",
+  "status": "Rolling out",
+  "products": [
+   "Microsoft 365",
+   "OneNote",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "October CY2026",
+  "gaDate": "October CY2026",
+  "preview": "2026-10-01",
+  "ga": "2026-10-01",
+  "themes": [],
+  "created": "2026-10-08T23:04:12",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570966",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "570853",
+  "title": "Work IQ: Custom agents + 3P calls",
+  "description": "Enable Work IQ to invoke custom agents and agents that call supported third-party tools.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "December CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-12-01",
+  "ga": "2027-01-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-09-29T23:05:21",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570853",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-10-01",
+    "to": "2026-12-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   },
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2027-01-01",
+    "at": "2026-12-04T07:37:30.213Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "582703",
+  "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
+  "description": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3–4 key points based on related emails, documents and chats you can access. If you want more detail, you can continue the conversation in chat.",
+  "status": "In development",
+  "products": [
+   "Outlook"
+  ],
+  "platforms": [
+   "Android",
+   "iOS",
+   "Mac"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)",
+   "GCC",
+   "GCC High"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-12-04T00:17:04",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
+  "firstSeen": "2026-12-04T07:37:30.213Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z"
+ },
+ {
+  "id": "579976",
+  "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system ",
+  "description": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you’ve already invested in and put it to work for your agents. And you always stay in control: review each suggestion, refine it as needed, and decide when to activate it. No suggested skill becomes active without your approval. Learning analyses Power Automate flows, business process flows in your apps, Dataverse plug-ins, and Dataverse schema to uncover business procedures and rules. This helps organizations accelerate skill creation and ground agents in how their business actually works, rather than relying on generic knowledge alone.",
+  "status": "In development",
+  "products": [
+   "Power Apps",
+   "Microsoft Copilot (Microsoft 365)",
+   "Work IQ"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "November CY2026",
+  "gaDate": "February CY2027",
+  "preview": "2026-11-01",
+  "ga": "2027-02-01",
+  "themes": [
+   "agents",
+   "admin"
+  ],
+  "created": "2026-12-04T00:17:04",
+  "modified": "2026-12-04T00:17:04",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579976",
+  "firstSeen": "2026-12-04T07:37:30.213Z",
+  "lastChanged": "2026-12-04T07:37:30.213Z"
+ },
+ {
   "id": "571885",
   "title": "Word: legal plugin",
   "description": "Understand, summarize, edit, review and draft legal documents with Copilot in Word.",
@@ -272,48 +780,6 @@
   "lastChanged": "2026-12-02T01:38:43.491Z",
   "previousStatus": "Rolling out",
   "dateChanges": []
- },
- {
-  "id": "570651",
-  "title": "Work IQ: Real Time Transcripts",
-  "description": "Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.",
-  "status": "In development",
-  "products": [
-   "Microsoft Teams",
-   "Microsoft Copilot (Microsoft 365)",
-   "Work IQ"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "September CY2026",
-  "gaDate": "December CY2026",
-  "preview": "2026-09-01",
-  "ga": "2026-12-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-10-19T23:15:15",
-  "modified": "2026-12-01T23:59:32",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570651",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-12-02T01:38:43.491Z",
-  "dateChanges": [
-   {
-    "field": "ga",
-    "from": "2026-11-01",
-    "to": "2026-12-01",
-    "at": "2026-12-02T01:38:43.491Z",
-    "direction": "later"
-   }
-  ]
  },
  {
   "id": "472030",
@@ -1112,39 +1578,6 @@
   "dateChanges": []
  },
  {
-  "id": "570867",
-  "title": "Work IQ: Listen ",
-  "description": "Enable agents to listen for supported Work IQ events and respond as relevant changes occur.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "November CY2026",
-  "gaDate": "January CY2027",
-  "preview": "2026-11-01",
-  "ga": "2027-01-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-11-20T23:20:27",
-  "modified": "2026-11-20T23:20:27",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570867",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "566523",
   "title": "Microsoft Teams: Facilitator follow-up mode",
   "description": "Chat naturally with Facilitator without tagging it each time.",
@@ -1565,39 +1998,6 @@
   "created": "2026-11-17T20:22:13",
   "modified": "2026-11-17T20:22:13",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570869",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "570671",
-  "title": "Work IQ: Granular MCP policies",
-  "description": "Provide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Developer"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "November CY2026",
-  "gaDate": "January CY2027",
-  "preview": "2026-11-01",
-  "ga": "2027-01-01",
-  "themes": [
-   "admin"
-  ],
-  "created": "2026-11-17T19:53:11",
-  "modified": "2026-11-17T19:53:11",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570671",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -2673,39 +3073,6 @@
   "created": "2026-10-08T23:04:12",
   "modified": "2026-11-11T00:51:09",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573446",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "570866",
-  "title": "Work IQ: Execute (Recipes)",
-  "description": "Enable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-11-06T23:04:41",
-  "modified": "2026-11-06T23:04:41",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570866",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -5518,39 +5885,6 @@
   "dateChanges": []
  },
  {
-  "id": "570672",
-  "title": "Work IQ: Human in the loop",
-  "description": "Allow agents and agent flows to pause for human input or approval before continuing.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "November CY2026",
-  "gaDate": "January CY2027",
-  "preview": "2026-11-01",
-  "ga": "2027-01-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-10-19T23:15:15",
-  "modified": "2026-10-19T23:15:15",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570672",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "570652",
   "title": "Work IQ: Agent Policy Governance",
   "description": "Provide administrators with policy-based controls for governing agents and their capabilities at scale.",
@@ -6510,101 +6844,6 @@
   "dateChanges": []
  },
  {
-  "id": "570852",
-  "title": "Work IQ: A2A and MCP elicitation",
-  "description": "Enable A2A and MCP tasks to request missing information or authorization and then resume.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [],
-  "created": "2026-10-13T23:01:05",
-  "modified": "2026-10-13T23:01:05",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570852",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "570851",
-  "title": "Work IQ: A2A and MCP long running tasks",
-  "description": "Enable durable long-running A2A and MCP tasks with progress tracking, later result retrieval, and cancellation.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Developer"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [],
-  "created": "2026-10-13T23:01:05",
-  "modified": "2026-10-13T23:01:05",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570851",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "570673",
-  "title": "Work IQ: Retrieve",
-  "description": "Enable agents to retrieve relevant Microsoft 365 content and context through Work IQ.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Developer"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-10-13T23:01:05",
-  "modified": "2026-10-13T23:01:05",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570673",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "501292",
   "title": "Microsoft Copilot (Microsoft 365): User can use Hubspot Connector in Researcher",
   "description": "The HubSpot connector allows users using the Researcher agent to be able to leverage 3rd party information from HubSpot to enrich generated responses with relevant information.",
@@ -6889,39 +7128,6 @@
   "created": "2026-10-08T23:04:12",
   "modified": "2026-10-08T23:04:12",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=574106",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "570966",
-  "title": "Microsoft Copilot (Microsoft 365): Audio Overview updates in Copilot Notebooks",
-  "description": "We're rolling out new capabilities for Copilot Notebook audio overview that make it easier to navigate longer content with topic-based episodes, new audio formats such as Critique and Debate, support enterprise information protection with sensitivity labels, and expand audio overview context to more content types.",
-  "status": "In development",
-  "products": [
-   "Microsoft 365",
-   "OneNote",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "October CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-10-01",
-  "themes": [],
-  "created": "2026-10-08T23:04:12",
-  "modified": "2026-10-08T23:04:12",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570966",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -7599,39 +7805,6 @@
   "created": "2026-09-29T23:05:21",
   "modified": "2026-09-29T23:05:21",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570854",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "570853",
-  "title": "Work IQ: Custom agents + 3P calls",
-  "description": "Enable Work IQ to invoke custom agents and agents that call supported third-party tools.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-09-29T23:05:21",
-  "modified": "2026-09-29T23:05:21",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570853",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
