@@ -1,5 +1,70 @@
 [
  {
+  "id": "MC1579701",
+  "title": "Copilot Cowork: Create on-brand documents and decks with your Brand Kits",
+  "description": "Microsoft Copilot Cowork will enable users to create documents and decks using brand kits that apply colors, fonts, and brand voice automatically. Rolling out worldwide by December 2026, this feature requires no admin action and uses existing brand kit access and governance settings.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "New feature",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-04T18:52:39Z",
+  "expires": "2027-01-22T08:00:00Z",
+  "modified": "2026-12-04T18:52:39.74Z",
+  "url": "https://mc.merill.net/message/MC1579701",
+  "schedule": "General Availability (Worldwide): We will begin rolling out on end of November 2026.",
+  "action": "No admin action is required. Brand kits continue to be managed where they are today, and users without brand kits will see no change. You may want to let your users and helpdesk know that Cowork can now apply brand kits to the documents and decks it creates.\nAdmin control\nNo admin action is required to enable this change. Brand kits are managed where they are today, in the Microsoft Copilot app. Access the Create experience by using one of the following methods:\nIn Copilot on the web, select Apps and more in the upper-left corner, and then select Create.\nIn the Copilot app, select Apps and more in the upper-left corner, and then select Create.\nIf prompted, sign in with an account that has an eligible Microsoft Copilot subscription.\nSelect More.\nUnder Manage Brand Kits, select Brand Kits.\nSelect Create Brand Kit.\nThere is no separate admin control for brand kits in Copilot Cowork. Cowork only uses brand kits the user can already access, so the brand kit access and governance settings your organization configures for Microsoft Copilot also apply in Cowork.",
+  "detailFor": "2026-12-04T18:52:39.74Z|v2",
+  "dates": [
+   "2026-11-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "cowork",
+   "admin"
+  ],
+  "firstSeen": "2026-12-05T06:44:05.539Z",
+  "lastChanged": "2026-12-05T06:44:05.539Z"
+ },
+ {
+  "id": "MC1579695",
+  "title": "Microsoft 365 Copilot Chat: Study and Learn agent preselected for students in higher education",
+  "description": "Microsoft 365 Copilot Chat now preselects the Study and Learn AI tutor for higher education students to encourage responsible AI use. Rollout began late November 2026, completing by mid-December. Students can dismiss the agent, and admins can disable it if desired. No action required to enable.",
+  "services": [
+   "Microsoft 365 Copilot Chat"
+  ],
+  "tags": [
+   "New feature",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-04T18:47:49Z",
+  "expires": "2027-01-22T08:00:00Z",
+  "modified": "2026-12-04T18:48:04.41Z",
+  "url": "https://mc.merill.net/message/MC1579695",
+  "schedule": "General Availability (Worldwide): Rollout began in late November 2026 and is expected to complete by mid-December 2026.",
+  "action": "No action is required to enable this feature. If your organization does not want Study and Learn preselected for students, administrators can disable the feature in the Education settings in the Microsoft 365 admin center.",
+  "detailFor": "2026-12-04T18:48:04.41Z|v2",
+  "dates": [
+   "2026-11-25",
+   "2026-12-15"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "agents",
+   "admin"
+  ],
+  "firstSeen": "2026-12-05T06:44:05.539Z",
+  "lastChanged": "2026-12-05T06:44:05.539Z"
+ },
+ {
   "id": "MC1575972",
   "title": "Content Provenance Enhancements for AI Generated Text",
   "description": "Microsoft has introduced content provenance enhancements in Office to increase transparency for AI-generated and AI-modified text. These features began rolling out worldwide in mid-November 2026, completing by December 2026, with no action required from customers.",
