@@ -1,5 +1,70 @@
 [
  {
+  "id": "MC1583200",
+  "title": "Microsoft 365 Copilot: Improved validation feedback for custom people connectors",
+  "description": "Microsoft 365 Copilot will improve validation feedback for custom people connectors starting January 2027, providing earlier, clearer error reporting for data issues without changing data requirements. This helps developers identify and fix data quality problems during ingestion, enhancing visibility and control. No immediate admin action is needed.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "Feature update",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-07T23:01:03Z",
+  "expires": "2027-03-05T08:00:00Z",
+  "modified": "2026-12-07T23:01:02.34Z",
+  "url": "https://mc.merill.net/message/MC1583200",
+  "schedule": "General Availability (Worldwide): Rollout will begin in early January 2027 and is expected to complete by late January 2027.",
+  "action": "No immediate administrator action is required; however, if your organization uses custom Copilot people connectors, we recommend that you:\nReview and validate your existing custom Copilot people connector ingestion processes.\nIdentify and correct data quality issues surfaced by the validation feedback and resubmit.\nEnsure your implementation handles validation feedback when submitting data.",
+  "detailFor": "2026-12-07T23:01:02.34Z|v2",
+  "dates": [
+   "2027-01-05",
+   "2027-01-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-08T17:52:26.426Z",
+  "lastChanged": "2026-12-08T17:52:26.426Z"
+ },
+ {
+  "id": "MC1583195",
+  "title": "Restrict External Email sharing for Copilot",
+  "description": "Copilot Cowork can send external emails with user approval. New admin settings let organizations require approval for every external send, restrict external sends entirely, or allow exceptions for specific domains. Scheduled tasks may pause for approval, and blocked emails save as drafts. Rollout begins December 2026.",
+  "services": [
+   "Microsoft 365 suite"
+  ],
+  "tags": [
+   "New feature",
+   "Admin impact"
+  ],
+  "category": "planForChange",
+  "major": false,
+  "published": "2026-12-07T22:57:40Z",
+  "expires": "2027-01-25T08:00:00Z",
+  "modified": "2026-12-07T22:57:43.54Z",
+  "url": "https://mc.merill.net/message/MC1583195",
+  "schedule": "Frontier (Worldwide): We will begin rolling out in early December 2026 and expect to complete by early December 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by late December 2026.",
+  "action": "Cowork's default behavior allows users to send emails, including for automated/scheduled tasks.\nIf the default behavior doesn't meets your organization's compliance needs, explore which setting (Require approval or Restrict) is applicable.\nIf you choose Restrict, list any partner domains Cowork still needs to email.\nTell users that scheduled tasks may pause for approval and that blocked email will be saved to their drafts.\nCheck your existing Exchange domain lists so you understand how your organization has already defined internal domains.",
+  "detailFor": "2026-12-07T22:57:43.54Z|v2",
+  "dates": [
+   "2026-12-05",
+   "2026-12-15",
+   "2026-12-25"
+  ],
+  "actionRequired": true,
+  "themes": [
+   "cowork",
+   "admin"
+  ],
+  "firstSeen": "2026-12-08T17:52:26.426Z",
+  "lastChanged": "2026-12-08T17:52:26.426Z"
+ },
+ {
   "id": "MC1579701",
   "title": "Copilot Cowork: Create on-brand documents and decks with your Brand Kits",
   "description": "Microsoft Copilot Cowork will enable users to create documents and decks using brand kits that apply colors, fonts, and brand voice automatically. Rolling out worldwide by December 2026, this feature requires no admin action and uses existing brand kit access and governance settings.",
@@ -1884,7 +1949,7 @@
  {
   "id": "MC1536065",
   "title": "Microsoft 365 Copilot: Suggestions to continue in another Copilot experience",
-  "description": "Microsoft 365 Copilot will suggest switching to a better-fit Copilot mode (e.g., Cowork) after a user’s chat prompt, maintaining conversation context. Rollout starts mid-November 2026 for Standard and mid-December 2026 for Deferred audiences. No admin action is required; inform users accordingly.",
+  "description": "Microsoft 365 Copilot Chat will suggest switching to a better-fit Copilot mode (e.g., Cowork) based on user prompts, attaching chat context to the new mode. Rollout starts mid-November 2026. No admin action is required, but informing users and reviewing access policies is recommended.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
@@ -1899,16 +1964,18 @@
   "major": false,
   "published": "2026-11-03T00:14:20Z",
   "expires": "2027-02-28T08:00:00Z",
-  "modified": "2026-11-13T18:30:38.403Z",
+  "modified": "2026-12-07T17:24:43.733Z",
   "url": "https://mc.merill.net/message/MC1536065",
-  "schedule": "Standard (Worldwide): Beginning in mid-November 2026 and expected to complete by late November 2026\nDeferred (Worldwide): Beginning in mid-December 2026 and expected to complete by late December 2026",
+  "schedule": "Standard (Worldwide): Beginning in mid-November 2026 and expected to complete by late November 2026\nDeferred (Worldwide): Beginning in January 2027 (previously mid-December 2026) and expected to complete by end of January 2027 (previously late December 2026)",
   "action": "No admin action is required to prepare for this change.\nConsider informing your users and help desk that Copilot may suggest another Copilot mode when that mode may better fit a request or task.\nConsider reviewing which users are included in a spending policy that grants Cowork access, and confirm your intended usage-based billing configuration.",
-  "detailFor": "2026-11-13T18:30:38.403Z|v2",
+  "detailFor": "2026-12-07T17:24:43.733Z|v2",
   "dates": [
    "2026-11-15",
    "2026-11-25",
    "2026-12-15",
-   "2026-12-25"
+   "2026-12-25",
+   "2027-01-01",
+   "2027-01-25"
   ],
   "actionRequired": false,
   "themes": [
@@ -1916,8 +1983,16 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-08T17:52:26.426Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-25",
+    "to": "2027-01-25",
+    "at": "2026-12-08T17:52:26.426Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1536062",
@@ -10632,7 +10707,7 @@
  {
   "id": "MC1222978",
   "title": "Microsoft 365 Copilot: User-day export for Copilot dashboard metrics in public preview",
-  "description": "Microsoft 365 Copilot dashboard now offers a public preview of a user-day export option for de-identified, daily aggregated usage metrics covering 28 days. Available mid-May 2026, it requires 50+ licenses and company-level access, supporting detailed short-term adoption analysis without new access controls.",
+  "description": "Microsoft 365 Copilot dashboard adds a public preview of user-day export for de-identified daily usage metrics over 28 days, requiring 50+ licenses and company-level access. Available mid-May 2026 (Preview) and end-January 2027 (General Availability), it aids short-term adoption analysis with no new access controls beyond existing Viva Feature Access Management settings.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
@@ -10645,20 +10720,29 @@
   "category": "stayInformed",
   "major": false,
   "published": "2026-01-28T00:16:08Z",
-  "expires": "2027-02-01T07:00:00Z",
-  "modified": "2026-11-30T23:16:54.633Z",
+  "expires": "2027-03-01T07:00:00Z",
+  "modified": "2026-12-07T19:54:08.79Z",
   "url": "https://mc.merill.net/message/MC1222978",
   "action": "",
   "dates": [
-   "2026-05-15"
+   "2026-05-15",
+   "2027-01-01"
   ],
   "actionRequired": false,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-12-02T01:38:44.908Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-08T17:52:26.426Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-05-15",
+    "to": "2027-01-01",
+    "at": "2026-12-08T17:52:26.426Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1222648",
