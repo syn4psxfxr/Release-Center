@@ -1,5 +1,137 @@
 [
  {
+  "id": "MC1584671",
+  "title": "New inline experience to rewrite and adjust your messages with Copilot in Teams",
+  "description": "Microsoft Teams introduces \"Write with Copilot,\" an inline feature allowing users to rewrite and adjust message tone and length directly in the compose box. Rolling out worldwide from mid-December to late December 2026 for Microsoft 365 Copilot license holders, no action or compliance concerns required.",
+  "services": [
+   "Microsoft Teams"
+  ],
+  "tags": [
+   "New feature",
+   "User impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-08T23:34:10Z",
+  "expires": "2027-02-07T08:00:00Z",
+  "modified": "2026-12-08T23:35:09.72Z",
+  "url": "https://mc.merill.net/message/MC1584671",
+  "schedule": "Public Preview (Worldwide): We will begin rolling out in mid-December and expect to complete by mid-December 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by late-December 2026.",
+  "action": "No additional action needed.",
+  "detailFor": "2026-12-08T23:35:09.72Z|v2",
+  "dates": [
+   "2026-12-15",
+   "2026-12-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-09T03:27:05.608Z",
+  "lastChanged": "2026-12-09T03:27:05.608Z"
+ },
+ {
+  "id": "MC1584668",
+  "title": "Copilot Workspaces: Updated workspace memory",
+  "description": "Copilot Workspaces now retain workspace memory to provide more relevant, consistent, and personalized responses, enhancing efficiency. This feature, available to Commercial users with a Copilot Premium license, will roll out from November 2026 to February 2027. No action or compliance concerns are required.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "Feature update",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-08T23:32:27Z",
+  "expires": "2027-03-30T07:00:00Z",
+  "modified": "2026-12-08T23:32:27.32Z",
+  "url": "https://mc.merill.net/message/MC1584668",
+  "schedule": "Public Preview (Worldwide): We will begin rolling out on mid November 2026 and expect to complete by late December 2026.\nGeneral Availability (Worldwide): We will begin rolling out on early December 2026 and expect to complete by late February 2027.",
+  "action": "Nothing. If Copilot memory is enabled for their users, this feature will now work inside Copilot Workspaces too.",
+  "detailFor": "2026-12-08T23:32:27.32Z|v2",
+  "dates": [
+   "2026-11-15",
+   "2026-12-05",
+   "2026-12-25",
+   "2027-02-25"
+  ],
+  "actionRequired": true,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-09T03:27:05.608Z",
+  "lastChanged": "2026-12-09T03:27:05.608Z"
+ },
+ {
+  "id": "MC1584662",
+  "title": "Microsoft 365 Copilot: Updates to reading and exporting Researcher reports",
+  "description": "Microsoft 365 Copilot updates Researcher reports by enabling users to read full reports directly in conversations and export files via a unified menu. The separate report viewer and \"Convert to\" options are retired. Rollout begins mid-December 2026, with no admin action required.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "Feature update",
+   "User impact",
+   "Admin impact",
+   "Retirement"
+  ],
+  "category": "planForChange",
+  "major": true,
+  "published": "2026-12-08T23:27:18Z",
+  "expires": "2027-01-29T08:00:00Z",
+  "modified": "2026-12-08T23:27:31.69Z",
+  "url": "https://mc.merill.net/message/MC1584662",
+  "schedule": "General Availability (Worldwide, GCC, GCC High): Rollout will begin in mid-December 2026 and is expected to complete by late December 2026. Rollout will occur gradually, so users within the same organization may receive the updated experience at different times.",
+  "action": "No admin action is required for this update. We recommend that you:\nInform users who regularly read or export Researcher reports about the updated experience.\nUpdate internal training materials and help desk documentation that reference the separate report viewer or Convert to options to reflect the new reading and export experience.",
+  "detailFor": "2026-12-08T23:27:31.69Z|v2",
+  "dates": [
+   "2026-12-15",
+   "2026-12-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "agents",
+   "admin",
+   "retirement"
+  ],
+  "firstSeen": "2026-12-09T03:27:05.608Z",
+  "lastChanged": "2026-12-09T03:27:05.608Z"
+ },
+ {
+  "id": "MC1584660",
+  "title": "Sales Development Agent and Service Agent in Microsoft 365: Copilot Credits billing",
+  "description": "Starting December 7, 2026, Sales Development and Service Agents in Microsoft 365 Frontier program enter paid preview, consuming Copilot Credits. Both require admin activation, spending policies, and enrollment in Frontier with necessary licenses. Usage billing and governance are managed via Agent 365 in the Microsoft 365 admin center.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "New feature",
+   "Admin impact"
+  ],
+  "category": "planForChange",
+  "major": false,
+  "published": "2026-12-08T23:25:55Z",
+  "expires": "2027-01-30T08:00:00Z",
+  "modified": "2026-12-08T23:26:38.483Z",
+  "url": "https://mc.merill.net/message/MC1584660",
+  "schedule": "General Availability (Worldwide): We will begin rolling out in early December 2026.",
+  "action": "No action is required unless your organization plans to deploy or continue using these agents. Existing agents can continue normal operation without a spending policy for 60 days after December 7, 2026, or until their Frontier license expires, whichever comes first. After that, an active spending policy is required.\nPrerequisites (both agents)\nThe tenant is enrolled in the Frontier program, which requires at least one Microsoft 365 Copilot or E7 license\nCopilot Credits consumption billing is enabled for the accountable user\nRequired Microsoft security and governance controls are in place\nFor full prerequisites, see the Copilot Credits Guide. To estimate usage and spend, use the Copilot Credit Estimator.\nTo prepare\nBilling administrators must create a Copilot Credits spending policy in the Microsoft 365 admin center, ensure that Sales Development Agent and Service Agent are included in the scope, and ensure it covers all Agent Managers\nConfigure a Copilot Credits spending policy\nReview the deployment guidance for each agent before activating it\nReview with security and compliance stakeholders before enabling either agent\nUsage across all Sales Development Agent and",
+  "detailFor": "2026-12-08T23:26:38.483Z|v2",
+  "dates": [
+   "2026-12-05"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "frontier",
+   "agents",
+   "admin"
+  ],
+  "firstSeen": "2026-12-09T03:27:05.608Z",
+  "lastChanged": "2026-12-09T03:27:05.608Z"
+ },
+ {
   "id": "MC1583200",
   "title": "Microsoft 365 Copilot: Improved validation feedback for custom people connectors",
   "description": "Microsoft 365 Copilot will improve validation feedback for custom people connectors starting January 2027, providing earlier, clearer error reporting for data issues without changing data requirements. This helps developers identify and fix data quality problems during ingestion, enhancing visibility and control. No immediate admin action is needed.",
@@ -29,7 +161,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-08T17:52:26.426Z",
-  "lastChanged": "2026-12-08T17:52:26.426Z"
+  "lastChanged": "2026-12-08T17:52:26.426Z",
+  "dateChanges": []
  },
  {
   "id": "MC1583195",
@@ -62,7 +195,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-08T17:52:26.426Z",
-  "lastChanged": "2026-12-08T17:52:26.426Z"
+  "lastChanged": "2026-12-08T17:52:26.426Z",
+  "dateChanges": []
  },
  {
   "id": "MC1579701",
@@ -1421,11 +1555,12 @@
  {
   "id": "MC1546438",
   "title": "Action may be required: Claude models in Copilot are coming into the EU Data Boundary and will be enabled by default",
-  "description": "Starting December 9, 2026, Claude models in Microsoft Copilot will be enabled by default for eligible EU and EFTA tenants, with data processing moved into the EU Data Boundary. Admins can opt out or limit access before that date via the Microsoft 365 admin center.",
+  "description": "Starting December 9, 2026, supported Claude models in Microsoft Copilot will be hosted and processed within the EU Data Boundary by default for eligible EU and EFTA tenants. Admins can choose between models hosted only in the EU or both inside and outside the EU, or disable access. The option to allow Claude models only in Copilot apps is retired.",
   "services": [
    "Microsoft 365 Copilot Chat"
   ],
   "tags": [
+   "Updated message",
    "New feature",
    "User impact",
    "Admin impact"
@@ -1434,23 +1569,31 @@
   "major": true,
   "published": "2026-11-10T00:38:00Z",
   "expires": "2027-02-22T08:00:00Z",
-  "modified": "2026-11-10T01:07:53.443Z",
+  "modified": "2026-12-09T01:05:33.413Z",
   "url": "https://mc.merill.net/message/MC1546438",
-  "schedule": "Early December 2026: Processing for Claude models in Copilot moves into the EU Data Boundary.\nDecember 9, 2026: Microsoft enables Claude models for tenants that haven't made a selection, and the option to allow them only in Copilot in Microsoft 365 apps will be retired. Admins can disable Claude models or limit access at any time.",
-  "action": "No action is required if you haven't made a selection and want Claude models enabled for all users on December 9, 2026.\nTo opt out or limit access: Before December 9, 2026, go to the Microsoft 365 admin center > Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > Anthropic. Select No users to opt out, or Specific users and groups to limit access to the people you choose. Then select Save.\nYou need the AI Administrator or Global Administrator role to change this setting.\nLet your helpdesk and compliance teams know about this change.",
-  "detailFor": "2026-11-10T01:07:53.443Z|v2",
+  "schedule": "December 9, 2026: Supported Claude models in Copilot are hosted in the EU, with processing within the EU Data Boundary. The new choice for where Claude models are hosted is rolling out. Microsoft enables Claude models, with Models hosted within the EU selected, for tenants that haven't made a selection, and the option to allow them only in Copilot in Microsoft 365 apps is retired. Admins can disable Claude models or limit access at any time.",
+  "action": "No action is required if you haven't made a selection and want Claude models enabled for all users beginning December 9, 2026.\nTo choose where Claude models are hosted, opt out, or limit access: Go to the Microsoft 365 admin center > Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > Anthropic. Select Models hosted within the EU or Models hosted within and outside the EU. Select No users to opt out, or Specific users and groups to limit access to the people you choose. Then select Save.\nYou need the AI Administrator or Global Administrator role to change this setting.\nLet your helpdesk and compliance teams know about this change.",
+  "detailFor": "2026-12-09T01:05:33.413Z|v2",
   "dates": [
-   "2026-12-05",
    "2026-12-09"
   ],
   "actionRequired": false,
   "themes": [
    "models",
-   "admin"
+   "admin",
+   "retirement"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-09T03:27:05.608Z",
+  "dateChanges": [
+   {
+    "field": "start",
+    "from": "2026-12-05",
+    "to": "2026-12-09",
+    "at": "2026-12-09T03:27:05.608Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1546430",
@@ -2110,7 +2253,7 @@
  {
   "id": "MC1532253",
   "title": "Enhanced Copilot and AI controls for meetings",
-  "description": "Microsoft Teams is replacing the Copilot meeting policy with two policies—MeetingAI and TranscriptionWithMeetingAI—for clearer control over AI and transcription in meetings. New meeting options provide granular management of AI use. Rollout begins December 2026; existing settings will be automatically mapped with no admin action required.",
+  "description": "Microsoft Teams is replacing the Copilot meeting policy with two policies—MeetingAI and TranscriptionWithMeetingAI—for clearer control of AI and transcription in meetings. New meeting options offer granular management of AI use. Rollout begins December 2026; existing settings will be automatically mapped with no admin action required.",
   "services": [
    "Microsoft Teams"
   ],
@@ -2123,11 +2266,11 @@
   "major": false,
   "published": "2026-10-30T22:07:08Z",
   "expires": "2027-02-22T08:00:00Z",
-  "modified": "2026-11-19T22:31:02.813Z",
+  "modified": "2026-12-08T17:58:33.563Z",
   "url": "https://mc.merill.net/message/MC1532253",
-  "schedule": "Targeted Release (Worldwide): We will begin rolling out in early December 2026 (previously mid-November) and expect to complete by mid-December 2026 (previously early December).\nGeneral Availability (Worldwide): We will begin rolling out in early January 2027 (previously late November 2026) and expect to complete by mid-January 2027 (previously early December 2026).",
+  "schedule": "Public Preview (Worldwide): We will begin rolling out in early December 2026 (previously mid-November) and expect to complete by mid-December 2026 (previously early December).\nGeneral Availability (Worldwide): We will begin rolling out in early January 2027 (previously late November 2026) and expect to complete by mid-January 2027 (previously early December 2026).",
   "action": "No admin action is required to migrate existing configurations. Before rollout, we recommend admins:\nReview any automation or scripts that read or update the Copilot meeting policy, and update them to use MeetingAI and TranscriptionWithMeetingAI.\nReview custom tooling, runbooks, or documentation referencing the Copilot policy.\nInform Teams administrators that existing behavior will now be represented by two settings in Teams admin center.\nConfirm the mapped configuration reflects intended behavior once the new controls are available.\nIf you do not use PowerShell or custom automation to manage Teams meeting policies, no action is required. Existing configurations will be mapped automatically.",
-  "detailFor": "2026-11-19T22:31:02.813Z|v2",
+  "detailFor": "2026-12-08T17:58:33.563Z|v2",
   "dates": [
    "2026-11-25",
    "2026-12-05",
@@ -2140,7 +2283,7 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
+  "lastChanged": "2026-12-09T03:27:05.608Z",
   "dateChanges": []
  },
  {
@@ -8644,7 +8787,7 @@
  {
   "id": "MC1302906",
   "title": "Microsoft 365 Copilot: Schedule prompts in Agent Builder",
-  "description": "Microsoft 365 Copilot's Agent Builder will enable users to create scheduled workflows that run prompts automatically on hourly, daily, weekly, monthly, or yearly cadences. This feature, rolling out mid-November to mid-December 2026, is user-specific, enabled by default, and requires no admin action.",
+  "description": "Microsoft 365 Copilot's planned feature to schedule automated prompt workflows in Agent Builder is postponed. When launched, users can create, manage, and run scheduled prompts (hourly to yearly) for their agents individually, enhancing automation while respecting existing policies and data compliance. No admin action is needed now.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
@@ -8657,23 +8800,20 @@
   "category": "stayInformed",
   "major": false,
   "published": "2026-05-06T22:53:25Z",
-  "expires": "2027-01-25T07:00:00Z",
-  "modified": "2026-10-30T16:26:45.563Z",
+  "expires": "2026-12-11T07:00:00Z",
+  "modified": "2026-12-08T17:19:30.557Z",
   "url": "https://mc.merill.net/message/MC1302906",
-  "schedule": "General Availability (Worldwide): Rollout is expected to begin mid-November 2026 (previously end of October) and complete by mid-December 2026 (previously end of November).\nHow this affects your organization",
+  "schedule": "General Availability (Worldwide): We will communicate via Message center when we are ready to proceed.\nHow this affects your organization",
   "action": "No admin action is required to enable this feature.\nConsider informing users who build Copilot agents about the availability of workflows.\nUpdate internal documentation or training materials if you support Copilot agent creation.\nFor privacy or compliance requests, continue using the existing Data Subject Request (DSR) processes.",
-  "detailFor": "2026-10-30T16:26:45.563Z|v2",
-  "dates": [
-   "2026-11-15",
-   "2026-12-15"
-  ],
+  "detailFor": "2026-12-08T17:19:30.557Z|v2",
+  "dates": [],
   "actionRequired": false,
   "themes": [
    "agents",
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
+  "lastChanged": "2026-12-09T03:27:05.608Z",
   "dateChanges": []
  },
  {
@@ -9012,7 +9152,7 @@
  {
   "id": "MC1288531",
   "title": "Microsoft Viva - Copilot Analytics: Export agent data from the Agent Dashboard",
-  "description": "Microsoft Viva will add a new export feature in the Agent Dashboard by mid-November 2026, allowing eligible users with at least 50 Copilot licenses to download de-identified Copilot agent usage data for up to six months. Admins can manage or disable this feature via Viva Feature Access Management.",
+  "description": "Microsoft Viva will add an export feature in the Agent Dashboard for eligible users with 50+ Copilot licenses to download de-identified agent usage data for up to six months. Rollout starts late May 2026 (preview) and mid-November 2026 (general availability). Admins can manage or disable this feature.",
   "services": [
    "Microsoft Viva"
   ],
@@ -9025,17 +9165,17 @@
   "category": "planForChange",
   "major": true,
   "published": "2026-04-22T22:34:09Z",
-  "expires": "2026-12-31T07:00:00Z",
-  "modified": "2026-10-20T16:54:59.3Z",
+  "expires": "2027-02-01T07:00:00Z",
+  "modified": "2026-12-08T17:48:50.523Z",
   "url": "https://mc.merill.net/message/MC1288531",
-  "schedule": "Public Preview: We will begin rolling out in late May 2026 and expect to complete rollout by early June 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-November 2026 (previously late October) and expect to complete rollout by end of November 2026 (previously early November).\nHow this affects your organization",
+  "schedule": "Public Preview: We will begin rolling out in late May 2026 and expect to complete rollout by early June 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-November 2026 (previously late October) and expect to complete rollout by end of December 2026 (previously end of November).\nHow this affects your organization",
   "action": "No action is required to enable this feature.\nIf you do not want this feature enabled by default, you can disable it at the tenant or group level using Viva Feature Access Management (VFAM).\nReview which users have full company‑level access to the Agent Dashboard.\nCommunicate the upcoming change to eligible users so they understand the new export capability and its intended use.",
-  "detailFor": "2026-10-20T16:54:59.3Z|v2",
+  "detailFor": "2026-12-08T17:48:50.523Z|v2",
   "dates": [
    "2026-05-25",
    "2026-06-05",
    "2026-11-15",
-   "2026-11-25"
+   "2026-12-25"
   ],
   "actionRequired": false,
   "themes": [
@@ -9043,8 +9183,16 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-09T03:27:05.608Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-11-25",
+    "to": "2026-12-25",
+    "at": "2026-12-09T03:27:05.608Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1288236",
@@ -12287,7 +12435,7 @@
  {
   "id": "MC1173208",
   "title": "Microsoft Copilot Analytics: Data export public preview for Copilot metrics in the Copilot dashboard",
-  "description": "Microsoft is introducing a default-on public preview of a data export feature in the Copilot Dashboard for users with full company-level access. It enables export of de-identified, weekly Copilot usage metrics from the past six months to analyze adoption and optimize licensing. Requires 50+ Copilot licenses.",
+  "description": "Microsoft is introducing a default-on public preview of a new export feature in the Copilot Dashboard for users with full company-level access. It allows downloading de-identified, weekly Copilot usage metrics from the past six months to analyze adoption, optimize licensing, and support AI strategies.",
   "services": [
    "Microsoft Viva"
   ],
@@ -12300,8 +12448,8 @@
   "category": "stayInformed",
   "major": false,
   "published": "2025-10-16T00:11:07Z",
-  "expires": "2026-11-30T07:00:00Z",
-  "modified": "2026-10-15T16:41:22.867Z",
+  "expires": "2026-12-31T07:00:00Z",
+  "modified": "2026-12-08T17:46:32.547Z",
   "url": "https://mc.merill.net/message/MC1173208",
   "action": "",
   "dates": [],
@@ -12310,7 +12458,7 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
+  "lastChanged": "2026-12-09T03:27:05.608Z",
   "dateChanges": []
  },
  {
