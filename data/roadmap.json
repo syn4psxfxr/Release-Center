@@ -1,5 +1,144 @@
 [
  {
+  "id": "577399",
+  "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
+  "description": "Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.",
+  "status": "In development",
+  "products": [
+   "Microsoft Teams"
+  ],
+  "platforms": [
+   "Android",
+   "Desktop",
+   "iOS",
+   "Mac",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "January CY2027",
+  "gaDate": "January CY2027",
+  "preview": "2027-01-01",
+  "ga": "2027-01-01",
+  "themes": [
+   "models",
+   "admin"
+  ],
+  "created": "2026-10-22T22:58:40",
+  "modified": "2026-12-10T00:09:47",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577399",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-10T13:41:20.603Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-12-01",
+    "to": "2027-01-01",
+    "at": "2026-12-10T13:41:20.603Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "569018",
+  "title": "PowerPoint: Skills in Brand Kit",
+  "description": "Upload skill (.md file) in Brand Kit and use within PPT Copilot",
+  "status": "Launched",
+  "products": [
+   "PowerPoint",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "October CY2026",
+  "preview": null,
+  "ga": "2026-10-01",
+  "themes": [],
+  "created": "2026-09-23T22:59:12",
+  "modified": "2026-12-10T00:09:47",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569018",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-10T13:41:20.603Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "583106",
+  "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+  "description": "When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible charts, and clearly formatted numbers. If your organization or site already provides its own design skill or instructions, Copilot uses those instead. No admin action is required.",
+  "status": "In development",
+  "products": [
+   "SharePoint",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2026-12-10T00:09:47",
+  "modified": "2026-12-10T00:09:47",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583106",
+  "firstSeen": "2026-12-10T13:41:20.603Z",
+  "lastChanged": "2026-12-10T13:41:20.603Z"
+ },
+ {
+  "id": "582978",
+  "title": "Microsoft Edge: Skills Recorder",
+  "description": "Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later.",
+  "status": "In development",
+  "products": [
+   "Microsoft Edge",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "December CY2026",
+  "gaDate": "March CY2027",
+  "preview": "2026-12-01",
+  "ga": "2027-03-01",
+  "themes": [
+   "cowork"
+  ],
+  "created": "2026-12-10T00:09:47",
+  "modified": "2026-12-10T00:09:47",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
+  "firstSeen": "2026-12-10T13:41:20.603Z",
+  "lastChanged": "2026-12-10T13:41:20.603Z"
+ },
+ {
   "id": "577548",
   "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
   "description": "Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.",
@@ -257,43 +396,6 @@
     "direction": "later"
    }
   ]
- },
- {
-  "id": "577399",
-  "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
-  "description": "Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.",
-  "status": "In development",
-  "products": [
-   "Microsoft Teams"
-  ],
-  "platforms": [
-   "Android",
-   "Desktop",
-   "iOS",
-   "Mac",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "December CY2026",
-  "gaDate": "January CY2027",
-  "preview": "2026-12-01",
-  "ga": "2027-01-01",
-  "themes": [
-   "models",
-   "admin"
-  ],
-  "created": "2026-10-22T22:58:40",
-  "modified": "2026-12-09T00:12:07",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577399",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-12-09T03:27:04.419Z",
-  "dateChanges": []
  },
  {
   "id": "576746",
@@ -8679,36 +8781,6 @@
   "created": "2026-09-25T22:37:50",
   "modified": "2026-09-25T22:37:50",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570436",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "569018",
-  "title": "PowerPoint: Skills in Brand Kit",
-  "description": "Upload skill (.md file) in Brand Kit and use within PPT Copilot",
-  "status": "In development",
-  "products": [
-   "PowerPoint",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "October CY2026",
-  "preview": null,
-  "ga": "2026-10-01",
-  "themes": [],
-  "created": "2026-09-23T22:59:12",
-  "modified": "2026-09-23T22:59:12",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569018",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []

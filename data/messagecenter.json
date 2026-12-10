@@ -1,5 +1,102 @@
 [
  {
+  "id": "MC1585918",
+  "title": "Updated All settings experience for Copilot settings",
+  "description": "The Copilot settings page in Microsoft 365 admin center is renamed to \"All settings\" with new filters for Chat, Cowork, Code, and Autopilot, plus five categorized setting groups. The Applies to column now specifies affected experiences. Existing settings remain unchanged; no admin action is required.",
+  "services": [
+   "Microsoft 365 suite"
+  ],
+  "tags": [
+   "Feature update",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-09T23:27:58Z",
+  "expires": "2027-01-09T23:27:58Z",
+  "modified": "2026-12-09T23:28:06.35Z",
+  "url": "https://mc.merill.net/message/MC1585918",
+  "schedule": "General Availability (Worldwide): We will begin rolling out on late November 2026 and expect to complete by late November 2026.\nGeneral Availability (GCC): We will begin rolling out on late November 2026 and expect to complete by mid December 2026.\nGeneral Availability (GCC High): We will begin rolling out on late November 2026 and expect to complete by mid December 2026.",
+  "action": "No action is required. Admins may want to:\nReview the All settings tab in Copilot > Settings to become familiar with the new filters and categories.\nShare the change with the teams that manage Copilot settings.\nUpdate any internal documentation or training materials that refer to the View all tab.",
+  "detailFor": "2026-12-09T23:28:06.35Z|v2",
+  "dates": [
+   "2026-11-25",
+   "2026-12-15"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "cowork",
+   "agents",
+   "admin"
+  ],
+  "firstSeen": "2026-12-10T13:41:22.122Z",
+  "lastChanged": "2026-12-10T13:41:22.122Z"
+ },
+ {
+  "id": "MC1585915",
+  "title": "Microsoft 365 Copilot: Add design guidelines to Brand Kits",
+  "description": "Brand managers can now upload design guidelines to Brand Kits, enabling Microsoft 365 Copilot to create presentations that better follow brand instructions. This feature rolls out worldwide in mid-December 2026. Brand Kits without guidelines remain unchanged. No compliance issues identified.",
+  "services": [
+   "Microsoft 365 apps"
+  ],
+  "tags": [
+   "New feature"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-09T23:22:41Z",
+  "expires": "2027-01-09T23:22:41Z",
+  "modified": "2026-12-09T23:23:08.28Z",
+  "url": "https://mc.merill.net/message/MC1585915",
+  "schedule": "General Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by mid-December 2026.",
+  "action": "Let your brand or design team know they can add guidelines to your organization's Brand Kits.",
+  "detailFor": "2026-12-09T23:23:08.28Z|v2",
+  "dates": [
+   "2026-12-15"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-10T13:41:22.122Z",
+  "lastChanged": "2026-12-10T13:41:22.122Z"
+ },
+ {
+  "id": "MC1585902",
+  "title": "Browser on by default in Copilot Cowork",
+  "description": "Browser use is now enabled by default in Copilot Cowork, allowing web tasks without manual activation. Rollout starts December 15, 2026 (Frontier) and January 21, 2027 (worldwide). Existing security policies apply, with user consent required. Admins can manage or restrict browser use via Microsoft 365 settings and group policies.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "Feature update",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "planForChange",
+  "major": false,
+  "published": "2026-12-09T23:12:47Z",
+  "expires": "2027-03-29T07:00:00Z",
+  "modified": "2026-12-09T23:12:48.883Z",
+  "url": "https://mc.merill.net/message/MC1585902",
+  "schedule": "Frontier: We will begin rolling out on December 15th and expect to be complete by end of December 2026.\nGeneral Availability (Worldwide): We will begin rolling out on January 21st 2027 and expect to complete by late January 2027.",
+  "action": "If you want to enable local browser use on for everyone, no action is required.\nTo keep local browser use off, or to limit access to local browser use to specific groups or individual users before the change takes effect, do the following:\nIn the Microsoft 365 admin center, go to Copilot > Settings > View all > Browser use in Microsoft Copilot, then under Allow local browser, choose who can use it, or turn it off. This setting applies to all Copilot experiences that use the browser, such as Cowork and Chat.\nTo limit which sites Copilot is allowed to use in (by default the same as the user), configure the following group policies:\nFor Microsoft Edge: use the policies CopilotBrowserUseAllowList and CopilotBrowserUseBlockList (available in Microsoft Edge 158 or later) to explicitly allow or block websites.\nUse CopilotCoworkToolActionsEnabled to enable or disable agentic browser actions in Edge.\nFor the Microsoft Copilot desktop application, use the same policies, that is CopilotBrowserUseAllowList and CopilotBrowserUseBlockList to explicitly allow or block websites.\nUse CopilotCoworkToolActionsEnabled to enable or disable agentic browsing in the Copilot desktop app for Windows and Mac",
+  "detailFor": "2026-12-09T23:12:48.883Z|v2",
+  "dates": [
+   "2026-12-25",
+   "2027-01-21",
+   "2027-01-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "frontier",
+   "cowork",
+   "admin"
+  ],
+  "firstSeen": "2026-12-10T13:41:22.122Z",
+  "lastChanged": "2026-12-10T13:41:22.122Z"
+ },
+ {
   "id": "MC1584671",
   "title": "New inline experience to rewrite and adjust your messages with Copilot in Teams",
   "description": "Microsoft Teams introduces \"Write with Copilot,\" an inline feature allowing users to rewrite and adjust message tone and length directly in the compose box. Rolling out worldwide from mid-December to late December 2026 for Microsoft 365 Copilot license holders, no action or compliance concerns required.",
@@ -1559,7 +1656,7 @@
  {
   "id": "MC1546438",
   "title": "Action may be required: Claude models in Copilot are coming into the EU Data Boundary and will be enabled by default",
-  "description": "Starting December 9, 2026, supported Claude models in Microsoft Copilot will be hosted and processed within the EU Data Boundary by default for eligible EU and EFTA tenants. Admins can choose between models hosted only in the EU or both inside and outside the EU, or disable access. The option to allow Claude models only in Copilot apps is retired.",
+  "description": "Starting December 9, 2026, supported Claude models in Microsoft Copilot will be hosted within the EU Data Boundary by default for eligible EU/EFTA tenants. Admins can choose hosting location, enable, limit, or disable access. Existing settings are respected, and the option to allow Claude only in Copilot apps is retired.",
   "services": [
    "Microsoft 365 Copilot Chat"
   ],
@@ -1573,11 +1670,11 @@
   "major": true,
   "published": "2026-11-10T00:38:00Z",
   "expires": "2027-02-22T08:00:00Z",
-  "modified": "2026-12-09T01:05:33.413Z",
+  "modified": "2026-12-09T17:16:59.037Z",
   "url": "https://mc.merill.net/message/MC1546438",
   "schedule": "December 9, 2026: Supported Claude models in Copilot are hosted in the EU, with processing within the EU Data Boundary. The new choice for where Claude models are hosted is rolling out. Microsoft enables Claude models, with Models hosted within the EU selected, for tenants that haven't made a selection, and the option to allow them only in Copilot in Microsoft 365 apps is retired. Admins can disable Claude models or limit access at any time.",
   "action": "No action is required if you haven't made a selection and want Claude models enabled for all users beginning December 9, 2026.\nTo choose where Claude models are hosted, opt out, or limit access: Go to the Microsoft 365 admin center > Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > Anthropic. Select Models hosted within the EU or Models hosted within and outside the EU. Select No users to opt out, or Specific users and groups to limit access to the people you choose. Then select Save.\nYou need the AI Administrator or Global Administrator role to change this setting.\nLet your helpdesk and compliance teams know about this change.",
-  "detailFor": "2026-12-09T01:05:33.413Z|v2",
+  "detailFor": "2026-12-09T17:16:59.037Z|v2",
   "dates": [
    "2026-12-09"
   ],
@@ -1588,7 +1685,7 @@
    "retirement"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-12-09T03:27:05.608Z",
+  "lastChanged": "2026-12-10T13:41:22.122Z",
   "dateChanges": [
    {
     "field": "start",
@@ -2257,7 +2354,7 @@
  {
   "id": "MC1532253",
   "title": "Enhanced Copilot and AI controls for meetings",
-  "description": "Microsoft Teams is replacing the Copilot meeting policy with two policies—MeetingAI and TranscriptionWithMeetingAI—for clearer control of AI and transcription in meetings. New meeting options offer granular management of AI use. Rollout begins December 2026; existing settings will be automatically mapped with no admin action required.",
+  "description": "Microsoft Teams is replacing the Copilot meeting policy with two new policies—MeetingAI and TranscriptionWithMeetingAI—to provide clearer, more granular control over AI features and transcription in meetings. Rollout begins mid-January 2027, with automatic migration of existing settings and no required admin action unless using custom automation.",
   "services": [
    "Microsoft Teams"
   ],
@@ -2269,26 +2366,40 @@
   "category": "planForChange",
   "major": false,
   "published": "2026-10-30T22:07:08Z",
-  "expires": "2027-02-22T08:00:00Z",
-  "modified": "2026-12-08T17:58:33.563Z",
+  "expires": "2027-03-01T08:00:00Z",
+  "modified": "2026-12-09T17:19:25.48Z",
   "url": "https://mc.merill.net/message/MC1532253",
-  "schedule": "Public Preview (Worldwide): We will begin rolling out in early December 2026 (previously mid-November) and expect to complete by mid-December 2026 (previously early December).\nGeneral Availability (Worldwide): We will begin rolling out in early January 2027 (previously late November 2026) and expect to complete by mid-January 2027 (previously early December 2026).",
+  "schedule": "Public Preview (Worldwide): We will begin rolling out in mid-January 2027 (previously early December 2026) and expect to complete by end of January 2027 (previously mid-December 2026).\nGeneral Availability (Worldwide): We will begin rolling out in mid-January 2027 (previously early January) and expect to complete by end of January 2027 (previously mid-January).",
   "action": "No admin action is required to migrate existing configurations. Before rollout, we recommend admins:\nReview any automation or scripts that read or update the Copilot meeting policy, and update them to use MeetingAI and TranscriptionWithMeetingAI.\nReview custom tooling, runbooks, or documentation referencing the Copilot policy.\nInform Teams administrators that existing behavior will now be represented by two settings in Teams admin center.\nConfirm the mapped configuration reflects intended behavior once the new controls are available.\nIf you do not use PowerShell or custom automation to manage Teams meeting policies, no action is required. Existing configurations will be mapped automatically.",
-  "detailFor": "2026-12-08T17:58:33.563Z|v2",
+  "detailFor": "2026-12-09T17:19:25.48Z|v2",
   "dates": [
-   "2026-11-25",
    "2026-12-05",
    "2026-12-15",
-   "2027-01-05",
-   "2027-01-15"
+   "2027-01-15",
+   "2027-01-25"
   ],
   "actionRequired": false,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-12-09T03:27:05.608Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-10T13:41:22.122Z",
+  "dateChanges": [
+   {
+    "field": "start",
+    "from": "2026-11-25",
+    "to": "2026-12-05",
+    "at": "2026-12-10T13:41:22.122Z",
+    "direction": "later"
+   },
+   {
+    "field": "end",
+    "from": "2027-01-15",
+    "to": "2027-01-25",
+    "at": "2026-12-10T13:41:22.122Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1530959",
