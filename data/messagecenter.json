@@ -1,5 +1,68 @@
 [
  {
+  "id": "MC1587361",
+  "title": "Microsoft Copilot Code is now rolling out",
+  "description": "Microsoft Copilot Code is now generally available, expanding access beyond Frontier to eligible Microsoft 365 Copilot users starting mid-December 2026. New admin controls for execution location, Sandbox, and Work IQ permissions are introduced. Administrators should review policies, user eligibility, and plugin settings to ensure smooth transition and compliance.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "New feature",
+   "Admin impact",
+   "Deferred feature"
+  ],
+  "category": "planForChange",
+  "major": false,
+  "published": "2026-12-10T23:18:30Z",
+  "expires": "2027-03-15T07:00:00Z",
+  "modified": "2026-12-10T23:18:25.513Z",
+  "url": "https://mc.merill.net/message/MC1587361",
+  "schedule": "Standard Release: Phased rollout beginning in mid-December 2026.\nDeferred Release: Phased rollout beginning in mid-January 2027.\nAvailability will expand progressively. Not all eligible customers will receive access at the start of each rollout.",
+  "action": "Administrators should review the following settings to prepare for general availability:\nReview execution location and Sandbox policies. Confirm how existing Code settings will be managed under Microsoft Copilot policies.\nReview Work IQ permissions. Verify organizational data access settings. If enabling Work IQ for local coding, ensure the required administrator consent is configured.\nReview local plugin policies. If your organization uses local plugins, configure the separate plugins policy before the transition to help prevent interruptions.\nConfirm user eligibility. Review Microsoft 365 Copilot licensing and spending policies to determine which users can access Code.\nUpdate internal documentation. Reflect the new availability and administrator settings.\nResources\nGet started with Copilot Code\nCopilot Code announcement\nCopilot Managed Runtime",
+  "detailFor": "2026-12-10T23:18:25.513Z|v2",
+  "dates": [
+   "2026-12-15",
+   "2027-01-15"
+  ],
+  "actionRequired": true,
+  "themes": [
+   "frontier",
+   "admin"
+  ],
+  "firstSeen": "2026-12-11T08:59:27.375Z",
+  "lastChanged": "2026-12-11T08:59:27.375Z"
+ },
+ {
+  "id": "MC1587349",
+  "title": "Microsoft 365 Copilot usage report: New feature to export a single day of user-level data",
+  "description": "Microsoft 365 Copilot usage reports now allow admins to export user-level data for a single day within the last 7 days. This feature, rolling out mid-December 2026, adds a \"By day\" export option without changing existing reports or licenses. No action is required, but updates to guides are recommended.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "New feature",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-10T22:57:36Z",
+  "expires": "2027-02-15T08:00:00Z",
+  "modified": "2026-12-10T22:57:37.27Z",
+  "url": "https://mc.merill.net/message/MC1587349",
+  "schedule": "General Availability (Worldwide, GCC, GCC High, DoD): We will begin rolling out on mid-December 2026 and expect to complete by mid-December 2026.",
+  "action": "You don't need to do anything. We recommend that you:\nInform report owners and adoption leads that a by-day export is now available.\nUpdate any internal guides or scripts that depend on the export file name or columns.",
+  "detailFor": "2026-12-10T22:57:37.27Z|v2",
+  "dates": [
+   "2026-12-15"
+  ],
+  "actionRequired": true,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-11T08:59:27.375Z",
+  "lastChanged": "2026-12-11T08:59:27.375Z"
+ },
+ {
   "id": "MC1585918",
   "title": "Updated All settings experience for Copilot settings",
   "description": "The Copilot settings page in Microsoft 365 admin center is renamed to \"All settings\" with new filters for Chat, Cowork, Code, and Autopilot, plus five categorized setting groups. The Applies to column now specifies affected experiences. Existing settings remain unchanged; no admin action is required.",
@@ -30,7 +93,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-10T13:41:22.122Z",
-  "lastChanged": "2026-12-10T13:41:22.122Z"
+  "lastChanged": "2026-12-10T13:41:22.122Z",
+  "dateChanges": []
  },
  {
   "id": "MC1585915",
@@ -59,7 +123,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-10T13:41:22.122Z",
-  "lastChanged": "2026-12-10T13:41:22.122Z"
+  "lastChanged": "2026-12-10T13:41:22.122Z",
+  "dateChanges": []
  },
  {
   "id": "MC1585902",
@@ -77,11 +142,11 @@
   "major": false,
   "published": "2026-12-09T23:12:47Z",
   "expires": "2027-03-29T07:00:00Z",
-  "modified": "2026-12-09T23:12:48.883Z",
+  "modified": "2026-12-10T18:31:35.553Z",
   "url": "https://mc.merill.net/message/MC1585902",
   "schedule": "Frontier: We will begin rolling out on December 15th and expect to be complete by end of December 2026.\nGeneral Availability (Worldwide): We will begin rolling out on January 21st 2027 and expect to complete by late January 2027.",
-  "action": "If you want to enable local browser use on for everyone, no action is required.\nTo keep local browser use off, or to limit access to local browser use to specific groups or individual users before the change takes effect, do the following:\nIn the Microsoft 365 admin center, go to Copilot > Settings > View all > Browser use in Microsoft Copilot, then under Allow local browser, choose who can use it, or turn it off. This setting applies to all Copilot experiences that use the browser, such as Cowork and Chat.\nTo limit which sites Copilot is allowed to use in (by default the same as the user), configure the following group policies:\nFor Microsoft Edge: use the policies CopilotBrowserUseAllowList and CopilotBrowserUseBlockList (available in Microsoft Edge 158 or later) to explicitly allow or block websites.\nUse CopilotCoworkToolActionsEnabled to enable or disable agentic browser actions in Edge.\nFor the Microsoft Copilot desktop application, use the same policies, that is CopilotBrowserUseAllowList and CopilotBrowserUseBlockList to explicitly allow or block websites.\nUse CopilotCoworkToolActionsEnabled to enable or disable agentic browsing in the Copilot desktop app for Windows and Mac",
-  "detailFor": "2026-12-09T23:12:48.883Z|v2",
+  "action": "If you want to enable local browser use on for everyone, no action is required.\nTo keep local browser use off, or to limit access to local browser use to specific groups or individual users before the change takes effect, do the following:\nIn the Microsoft 365 admin center, go to Copilot > Settings > View all > Browser use in Microsoft Copilot, then under Allow local browser, choose who can use it, or turn it off. This setting applies to all Copilot experiences that use the browser, such as Cowork and Chat.\nAdmin content: Manage local browser use for Copilot Cowork | Microsoft Learn\nPolicies:\nTo limit which sites Copilot is allowed to use in (by default the same as the user), configure the following group policies:\nFor Microsoft Edge: use the policies CopilotBrowserUseAllowList and CopilotBrowserUseBlockList (available in Microsoft Edge 158 or later) to explicitly allow or block websites.\nUse CopilotCoworkToolActionsEnabled to enable or disable agentic browser actions in Edge.\nFor the Microsoft Copilot desktop application, use the same policies, that is CopilotBrowserUseAllowList and CopilotBrowserUseBlockList to explicitly allow or block websites.\nUse CopilotCoworkToolActionsEnabl",
+  "detailFor": "2026-12-10T18:31:35.553Z|v2",
   "dates": [
    "2026-12-25",
    "2027-01-21",
@@ -94,7 +159,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-10T13:41:22.122Z",
-  "lastChanged": "2026-12-10T13:41:22.122Z"
+  "lastChanged": "2026-12-11T08:59:27.375Z",
+  "dateChanges": []
  },
  {
   "id": "MC1584671",
@@ -431,11 +497,12 @@
  {
   "id": "MC1575962",
   "title": "Microsoft 365 Copilot: New language preference setting for Voice conversations",
-  "description": "Microsoft 365 Copilot will introduce a new voice setting allowing users to select their preferred spoken language for voice conversations. This feature will roll out globally from early to late December 2026. No admin action or compliance concerns are required.",
+  "description": "Microsoft 365 Copilot will introduce a new voice language preference setting, allowing users to select their preferred spoken language. The rollout will occur worldwide from mid to late December 2026. No admin action or compliance concerns are required.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
   "tags": [
+   "Updated message",
    "New feature",
    "User impact",
    "Admin impact"
@@ -443,14 +510,14 @@
   "category": "stayInformed",
   "major": false,
   "published": "2026-12-02T00:52:38Z",
-  "expires": "2027-01-22T08:00:00Z",
-  "modified": "2026-12-02T00:52:43.637Z",
+  "expires": "2027-02-01T08:00:00Z",
+  "modified": "2026-12-10T17:10:33.463Z",
   "url": "https://mc.merill.net/message/MC1575962",
-  "schedule": "General Availability (Worldwide): We will begin rolling out in early December 2026 and expect to complete by late December 2026.",
+  "schedule": "General Availability (Worldwide): We will begin rolling out in mid-December 2026 (previously early December) and expect to complete by late December 2026.",
   "action": "No admin action is required.",
-  "detailFor": "2026-12-02T00:52:43.637Z|v2",
+  "detailFor": "2026-12-10T17:10:33.463Z|v2",
   "dates": [
-   "2026-12-05",
+   "2026-12-15",
    "2026-12-25"
   ],
   "actionRequired": false,
@@ -458,8 +525,16 @@
    "admin"
   ],
   "firstSeen": "2026-12-03T06:36:31.575Z",
-  "lastChanged": "2026-12-03T06:36:31.575Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-11T08:59:27.375Z",
+  "dateChanges": [
+   {
+    "field": "start",
+    "from": "2026-12-05",
+    "to": "2026-12-15",
+    "at": "2026-12-11T08:59:27.375Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1574669",
