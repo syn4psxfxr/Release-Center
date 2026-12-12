@@ -1,5 +1,350 @@
 [
  {
+  "id": "577399",
+  "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
+  "description": "Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.",
+  "status": "In development",
+  "products": [
+   "Microsoft Teams"
+  ],
+  "platforms": [
+   "Android",
+   "Desktop",
+   "iOS",
+   "Mac",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "January CY2027",
+  "gaDate": "February CY2027",
+  "preview": "2027-01-01",
+  "ga": "2027-02-01",
+  "themes": [
+   "models",
+   "admin"
+  ],
+  "created": "2026-10-22T22:58:40",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577399",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-12-01",
+    "to": "2027-01-01",
+    "at": "2026-12-10T13:41:20.603Z",
+    "direction": "later"
+   },
+   {
+    "field": "ga",
+    "from": "2027-01-01",
+    "to": "2027-02-01",
+    "at": "2026-12-12T05:27:09.281Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "560538",
+  "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
+  "description": "Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.\n#copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.",
+  "status": "Cancelled",
+  "products": [
+   "Microsoft Viva",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "May CY2026",
+  "gaDate": "November CY2026",
+  "preview": "2026-05-01",
+  "ga": "2026-11-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-04-21T23:00:01",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=560538",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "570869",
+  "title": "Work IQ: Dynamic skills",
+  "description": "Enable agents to select and use the most relevant skills dynamically for each request.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Developer"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "October CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-10-01",
+  "ga": "2027-01-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-11-17T20:22:13",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570869",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2027-01-01",
+    "at": "2026-12-12T05:27:09.281Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "569212",
+  "title": "Microsoft Copilot (Microsoft 365): Federated Copilot Connectors in Microsoft 365 Copilot",
+  "description": "Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user’s own identity, while administrators retain full governance and control through the Microsoft 365 Admin Center. With GA, federated Copilot connectors will be supported across Researcher agent and Microsoft 365 Chat, allowing users to bring data into their workflows.",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Mac",
+   "Web"
+  ],
+  "cloud": [
+   "GCC",
+   "GCC High",
+   "DoD"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2026",
+  "preview": null,
+  "ga": "2026-12-01",
+  "themes": [
+   "agents",
+   "models",
+   "admin"
+  ],
+  "created": "2026-08-18T23:05:00",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569212",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-11-01",
+    "to": "2026-12-01",
+    "at": "2026-12-12T05:27:09.281Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "570868",
+  "title": "Work IQ: REST endpoint tools ",
+  "description": "Enable agents to use supported REST endpoints as tools through governed Work IQ integrations.",
+  "status": "Launched",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Developer"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "October CY2026",
+  "gaDate": "November CY2026",
+  "preview": "2026-10-01",
+  "ga": "2026-11-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-10-13T23:01:05",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570868",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "506749",
+  "title": "Microsoft Viva: Copilot Analytics - Agent Dashboard.",
+  "description": "Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.",
+  "status": "Cancelled",
+  "products": [
+   "Microsoft Viva",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "February CY2026",
+  "gaDate": "February CY2027",
+  "preview": "2026-02-01",
+  "ga": "2027-02-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2025-10-01T23:01:01",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=506749",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "570854",
+  "title": "Work IQ: ExpandedContextIQ",
+  "description": "Expand Context IQ so users can discover and select additional agents, skills, and content sources while composing prompts.",
+  "status": "Launched",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "October CY2026",
+  "gaDate": "November CY2026",
+  "preview": "2026-10-01",
+  "ga": "2026-11-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-09-29T23:05:21",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570854",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "501201",
+  "title": "Microsoft Teams: Enhanced Copilot chat summary",
+  "description": "Missed many messages? Copilot will automatically generate a summary of the new messages in a chat conversation, so you can catch up quickly without reading every message.",
+  "status": "In development",
+  "products": [
+   "Microsoft Teams",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Android",
+   "Desktop",
+   "iOS",
+   "Mac",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "May CY2027",
+  "preview": null,
+  "ga": "2027-05-01",
+  "themes": [],
+  "created": "2025-09-10T23:15:44",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=501201",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2027-02-01",
+    "to": "2027-05-01",
+    "at": "2026-12-12T05:27:09.281Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "579901",
+  "title": "Work IQ: Enterprise profiles in Work IQ",
+  "description": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2026",
+  "preview": null,
+  "ga": "2026-12-01",
+  "themes": [],
+  "created": "2026-12-11T23:02:19",
+  "modified": "2026-12-11T23:02:19",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+  "firstSeen": "2026-12-12T05:27:09.281Z",
+  "lastChanged": "2026-12-12T05:27:09.281Z"
+ },
+ {
   "id": "551195",
   "title": "Microsoft Copilot (Microsoft 365): Enhanced M365 Copilot Memory - Copilot is now personalized with work data",
   "description": "Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.",
@@ -268,7 +613,8 @@
   "modified": "2026-12-11T00:03:54",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582070",
   "firstSeen": "2026-12-11T08:59:26.403Z",
-  "lastChanged": "2026-12-11T08:59:26.403Z"
+  "lastChanged": "2026-12-11T08:59:26.403Z",
+  "dateChanges": []
  },
  {
   "id": "583087",
@@ -298,7 +644,8 @@
   "modified": "2026-12-11T00:03:07",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583087",
   "firstSeen": "2026-12-11T08:59:26.403Z",
-  "lastChanged": "2026-12-11T08:59:26.403Z"
+  "lastChanged": "2026-12-11T08:59:26.403Z",
+  "dateChanges": []
  },
  {
   "id": "583086",
@@ -328,7 +675,8 @@
   "modified": "2026-12-11T00:03:07",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583086",
   "firstSeen": "2026-12-11T08:59:26.403Z",
-  "lastChanged": "2026-12-11T08:59:26.403Z"
+  "lastChanged": "2026-12-11T08:59:26.403Z",
+  "dateChanges": []
  },
  {
   "id": "583107",
@@ -356,52 +704,8 @@
   "modified": "2026-12-11T00:02:46",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583107",
   "firstSeen": "2026-12-11T08:59:26.403Z",
-  "lastChanged": "2026-12-11T08:59:26.403Z"
- },
- {
-  "id": "577399",
-  "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
-  "description": "Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.",
-  "status": "In development",
-  "products": [
-   "Microsoft Teams"
-  ],
-  "platforms": [
-   "Android",
-   "Desktop",
-   "iOS",
-   "Mac",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "January CY2027",
-  "gaDate": "January CY2027",
-  "preview": "2027-01-01",
-  "ga": "2027-01-01",
-  "themes": [
-   "models",
-   "admin"
-  ],
-  "created": "2026-10-22T22:58:40",
-  "modified": "2026-12-10T00:09:47",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577399",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-12-10T13:41:20.603Z",
-  "dateChanges": [
-   {
-    "field": "preview",
-    "from": "2026-12-01",
-    "to": "2027-01-01",
-    "at": "2026-12-10T13:41:20.603Z",
-    "direction": "later"
-   }
-  ]
+  "lastChanged": "2026-12-11T08:59:26.403Z",
+  "dateChanges": []
  },
  {
   "id": "569018",
@@ -876,40 +1180,6 @@
     "direction": "later"
    }
   ]
- },
- {
-  "id": "560538",
-  "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
-  "description": "Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.\n#copilotcontrolsystem",
-  "status": "Rolling out",
-  "products": [
-   "Microsoft Viva",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "May CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-05-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-04-21T23:00:01",
-  "modified": "2026-12-09T00:12:07",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=560538",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-12-09T03:27:04.419Z",
-  "previousStatus": "In development",
-  "dateChanges": []
  },
  {
   "id": "557561",
@@ -3844,39 +4114,6 @@
   "dateChanges": []
  },
  {
-  "id": "570869",
-  "title": "Work IQ: Dynamic skills",
-  "description": "Enable agents to select and use the most relevant skills dynamically for each request.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Developer"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-11-17T20:22:13",
-  "modified": "2026-11-17T20:22:13",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570869",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "580869",
   "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Updated workspace memory",
   "description": "With Work IQ, Copilot can now retain useful context from how you work in a workspace so future responses are more relevant, consistent, and personalized. Copilot can use saved memory such as workspace details, working preferences, and recurring instructions to reduce repeated setup and help you continue work more efficiently across workspace sessions.",
@@ -4641,43 +4878,6 @@
   "created": "2026-09-15T23:00:36",
   "modified": "2026-11-11T00:52:46",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571157",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "569212",
-  "title": "Microsoft Copilot (Microsoft 365): Federated Copilot Connectors in Microsoft 365 Copilot",
-  "description": "Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user’s own identity, while administrators retain full governance and control through the Microsoft 365 Admin Center. With GA, federated Copilot connectors will be supported across Researcher agent and Microsoft 365 Chat, allowing users to bring data into their workflows.",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop",
-   "Mac",
-   "Web"
-  ],
-  "cloud": [
-   "GCC",
-   "GCC High",
-   "DoD"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "November CY2026",
-  "preview": null,
-  "ga": "2026-11-01",
-  "themes": [
-   "agents",
-   "models",
-   "admin"
-  ],
-  "created": "2026-08-18T23:05:00",
-  "modified": "2026-11-11T00:52:46",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569212",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -7988,39 +8188,6 @@
   "dateChanges": []
  },
  {
-  "id": "570868",
-  "title": "Work IQ: REST endpoint tools ",
-  "description": "Enable agents to use supported REST endpoints as tools through governed Work IQ integrations.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Developer"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-10-13T23:01:05",
-  "modified": "2026-10-13T23:01:05",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570868",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "501292",
   "title": "Microsoft Copilot (Microsoft 365): User can use Hubspot Connector in Researcher",
   "description": "The HubSpot connector allows users using the Researcher agent to be able to leverage 3rd party information from HubSpot to enrich generated responses with relevant information.",
@@ -8537,39 +8704,6 @@
   "dateChanges": []
  },
  {
-  "id": "506749",
-  "title": "Microsoft Viva: Copilot Analytics - Agent Dashboard.",
-  "description": "Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem",
-  "status": "In development",
-  "products": [
-   "Microsoft Viva",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "February CY2026",
-  "gaDate": "February CY2027",
-  "preview": "2026-02-01",
-  "ga": "2027-02-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2025-10-01T23:01:01",
-  "modified": "2026-10-05T23:03:05",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=506749",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "573280",
   "title": "Outlook: Draft, edit and format emails conversationally with Copilot in Outlook",
   "description": "In Outlook, Copilot now works side by side with users to draft, refine, and format emails conversationally, powered by the same agentic capabilities available in Word, Excel, and PowerPoint.",
@@ -8790,39 +8924,6 @@
   "created": "2025-12-18T00:15:48",
   "modified": "2026-09-30T23:31:03",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=523223",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "570854",
-  "title": "Work IQ: ExpandedContextIQ",
-  "description": "Expand Context IQ so users can discover and select additional agents, skills, and content sources while composing prompts.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "October CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-10-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-09-29T23:05:21",
-  "modified": "2026-09-29T23:05:21",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570854",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -10682,41 +10783,6 @@
   "created": "2026-05-27T23:15:50",
   "modified": "2026-08-18T23:05:00",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=564608",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "501201",
-  "title": "Microsoft Teams: Enhanced Copilot chat summary",
-  "description": "Missed many messages? Copilot will automatically generate a summary of the new messages in a chat conversation, so you can catch up quickly without reading every message.",
-  "status": "In development",
-  "products": [
-   "Microsoft Teams",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Android",
-   "Desktop",
-   "iOS",
-   "Mac",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Targeted Release"
-  ],
-  "previewDate": null,
-  "gaDate": "February CY2027",
-  "preview": null,
-  "ga": "2027-02-01",
-  "themes": [],
-  "created": "2025-09-10T23:15:44",
-  "modified": "2026-08-18T23:05:00",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=501201",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
