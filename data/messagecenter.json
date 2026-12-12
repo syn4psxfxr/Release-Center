@@ -1,5 +1,37 @@
 [
  {
+  "id": "MC1588807",
+  "title": "Microsoft SharePoint: Create sites with Copilot using Site Builder",
+  "description": "Microsoft SharePoint introduces Site Builder with Copilot, allowing users to create sites by describing their needs and confirming AI-generated plans. Rollout starts mid-October 2026 (public preview) and completes late December 2026 (general availability). No admin action is required; existing site creation settings apply.",
+  "services": [
+   "SharePoint Online"
+  ],
+  "tags": [
+   "New feature",
+   "User impact"
+  ],
+  "category": "planForChange",
+  "major": false,
+  "published": "2026-12-12T00:50:10Z",
+  "expires": "2027-02-05T08:00:00Z",
+  "modified": "2026-12-12T00:50:37.213Z",
+  "url": "https://mc.merill.net/message/MC1588807",
+  "schedule": "Public Preview: Rollout began in mid-October 2026 and is expected to complete by late December 2026.\nGeneral Availability (Worldwide): Rollout will begin in mid-December 2026 and is expected to complete by late December 2026.",
+  "action": "No administrator action is required before rollout.",
+  "detailFor": "2026-12-12T00:50:37.213Z|v2",
+  "dates": [
+   "2026-10-15",
+   "2026-12-15",
+   "2026-12-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-12T21:47:04.083Z",
+  "lastChanged": "2026-12-12T21:47:04.083Z"
+ },
+ {
   "id": "MC1587361",
   "title": "Microsoft Copilot Code is now rolling out",
   "description": "Microsoft Copilot Code is now generally available, expanding access beyond Frontier to eligible Microsoft 365 Copilot users starting mid-December 2026. New admin controls for execution location, Sandbox, and Work IQ permissions are introduced. Administrators should review policies, user eligibility, and plugin settings to ensure smooth transition and compliance.",
@@ -2431,7 +2463,7 @@
  {
   "id": "MC1532253",
   "title": "Enhanced Copilot and AI controls for meetings",
-  "description": "Microsoft Teams is replacing the Copilot meeting policy with two new policies—MeetingAI and TranscriptionWithMeetingAI—to provide clearer, more granular control over AI features and transcription in meetings. Rollout begins mid-January 2027, with automatic migration of existing settings and no required admin action unless using custom automation.",
+  "description": "Microsoft Teams is replacing the Copilot meeting policy with two new policies—MeetingAI and TranscriptionWithMeetingAI—for clearer control of AI and transcription in meetings. Rollout begins January 2027. Existing settings will be auto-mapped; admins should update scripts and inform teams accordingly. No data processing changes occur.",
   "services": [
    "Microsoft Teams"
   ],
@@ -2443,24 +2475,24 @@
   "category": "planForChange",
   "major": false,
   "published": "2026-10-30T22:07:08Z",
-  "expires": "2027-03-01T08:00:00Z",
-  "modified": "2026-12-09T17:19:25.48Z",
+  "expires": "2027-04-05T08:00:00Z",
+  "modified": "2026-12-11T22:26:28.623Z",
   "url": "https://mc.merill.net/message/MC1532253",
-  "schedule": "Public Preview (Worldwide): We will begin rolling out in mid-January 2027 (previously early December 2026) and expect to complete by end of January 2027 (previously mid-December 2026).\nGeneral Availability (Worldwide): We will begin rolling out in mid-January 2027 (previously early January) and expect to complete by end of January 2027 (previously mid-January).",
+  "schedule": "Public Preview (Worldwide): We will begin rolling out in late January 2027 (previously mid-January) and expect to complete by early February 2027 (previously end of January).\nGeneral Availability (Worldwide): We will begin rolling out in mid-February 2027 (previously mid-January) and expect to complete by end of February 2027 (previously end of January).",
   "action": "No admin action is required to migrate existing configurations. Before rollout, we recommend admins:\nReview any automation or scripts that read or update the Copilot meeting policy, and update them to use MeetingAI and TranscriptionWithMeetingAI.\nReview custom tooling, runbooks, or documentation referencing the Copilot policy.\nInform Teams administrators that existing behavior will now be represented by two settings in Teams admin center.\nConfirm the mapped configuration reflects intended behavior once the new controls are available.\nIf you do not use PowerShell or custom automation to manage Teams meeting policies, no action is required. Existing configurations will be mapped automatically.",
-  "detailFor": "2026-12-09T17:19:25.48Z|v2",
+  "detailFor": "2026-12-11T22:26:28.623Z|v2",
   "dates": [
-   "2026-12-05",
-   "2026-12-15",
-   "2027-01-15",
-   "2027-01-25"
+   "2027-01-25",
+   "2027-02-05",
+   "2027-02-15",
+   "2027-02-25"
   ],
   "actionRequired": false,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-12-10T13:41:22.122Z",
+  "lastChanged": "2026-12-12T21:47:04.083Z",
   "dateChanges": [
    {
     "field": "start",
@@ -2474,6 +2506,20 @@
     "from": "2027-01-15",
     "to": "2027-01-25",
     "at": "2026-12-10T13:41:22.122Z",
+    "direction": "later"
+   },
+   {
+    "field": "start",
+    "from": "2026-12-05",
+    "to": "2027-01-25",
+    "at": "2026-12-12T21:47:04.083Z",
+    "direction": "later"
+   },
+   {
+    "field": "end",
+    "from": "2027-01-25",
+    "to": "2027-02-25",
+    "at": "2026-12-12T21:47:04.083Z",
     "direction": "later"
    }
   ]
@@ -9344,7 +9390,7 @@
  {
   "id": "MC1288531",
   "title": "Microsoft Viva - Copilot Analytics: Export agent data from the Agent Dashboard",
-  "description": "Microsoft Viva will add an export feature in the Agent Dashboard for eligible users with 50+ Copilot licenses to download de-identified agent usage data for up to six months. Rollout starts late May 2026 (preview) and mid-November 2026 (general availability). Admins can manage or disable this feature.",
+  "description": "The Microsoft Viva Copilot Agent Dashboard export feature remains in preview until January 15, 2027, after which it will be discontinued and not move to general availability. Eligible users should export historical de-identified agent data before this date. The Agent 365 export remains available.",
   "services": [
    "Microsoft Viva"
   ],
@@ -9357,31 +9403,36 @@
   "category": "planForChange",
   "major": true,
   "published": "2026-04-22T22:34:09Z",
-  "expires": "2027-02-01T07:00:00Z",
-  "modified": "2026-12-08T17:48:50.523Z",
+  "expires": "2027-02-15T07:00:00Z",
+  "modified": "2026-12-11T21:34:30.9Z",
   "url": "https://mc.merill.net/message/MC1288531",
-  "schedule": "Public Preview: We will begin rolling out in late May 2026 and expect to complete rollout by early June 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-November 2026 (previously late October) and expect to complete rollout by end of December 2026 (previously end of November).\nHow this affects your organization",
-  "action": "No action is required to enable this feature.\nIf you do not want this feature enabled by default, you can disable it at the tenant or group level using Viva Feature Access Management (VFAM).\nReview which users have full company‑level access to the Agent Dashboard.\nCommunicate the upcoming change to eligible users so they understand the new export capability and its intended use.",
-  "detailFor": "2026-12-08T17:48:50.523Z|v2",
+  "schedule": "Public Preview: We will begin rolling out in late May 2026 and will complete on January 15, 2027 (previously June 2026).\nGeneral Availability (Worldwide): This feature will not move to general availability. The preview ends on January 15, 2027.\nHow this affects your organization",
+  "action": "Review your use of the Copilot Agent Dashboard and download data before the preview ends on January 15, 2027.\nNo action is required to enable this feature.\nIf you do not want this feature enabled by default, you can disable it at the tenant or group level using Viva Feature Access Management (VFAM).\nReview which users have full company‑level access to the Agent Dashboard.\nCommunicate the upcoming change to eligible users so they understand the new export capability and its intended use.",
+  "detailFor": "2026-12-11T21:34:30.9Z|v2",
   "dates": [
    "2026-05-25",
-   "2026-06-05",
-   "2026-11-15",
-   "2026-12-25"
+   "2026-06-01",
+   "2027-01-15"
   ],
   "actionRequired": false,
   "themes": [
-   "agents",
-   "admin"
+   "agents"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-12-09T03:27:05.608Z",
+  "lastChanged": "2026-12-12T21:47:04.083Z",
   "dateChanges": [
    {
     "field": "end",
     "from": "2026-11-25",
     "to": "2026-12-25",
     "at": "2026-12-09T03:27:05.608Z",
+    "direction": "later"
+   },
+   {
+    "field": "end",
+    "from": "2026-12-25",
+    "to": "2027-01-15",
+    "at": "2026-12-12T21:47:04.083Z",
     "direction": "later"
    }
   ]
@@ -12842,7 +12893,7 @@
  {
   "id": "MC1166852",
   "title": "Microsoft Viva Copilot Analytics launches new agent dashboard",
-  "description": "Microsoft Viva Copilot Analytics introduces a new Agent Dashboard for tracking agent adoption trends and Copilot credit usage, rolling out publicly in February 2026. It offers detailed metrics, retention trends, and agent insights, accessible via Viva Insights, with controls for managing access and no identified compliance issues.",
+  "description": "The Microsoft Viva Copilot Agent Dashboard preview ends January 15, 2027, and will not reach general availability. After this date, the dashboard and its export features will be unavailable. Users should export data before then. Agent reporting continues via the Agent 365 Dashboard in Viva Insights.",
   "services": [
    "Microsoft Viva"
   ],
@@ -12854,21 +12905,35 @@
   "category": "planForChange",
   "major": true,
   "published": "2025-10-06T23:01:28Z",
-  "expires": "2027-03-31T07:00:00Z",
-  "modified": "2026-10-02T23:35:46.11Z",
+  "expires": "2027-02-15T07:00:00Z",
+  "modified": "2026-12-11T21:35:26.897Z",
   "url": "https://mc.merill.net/message/MC1166852",
   "action": "",
   "dates": [
-   "2026-02-01"
+   "2027-01-15"
   ],
   "actionRequired": false,
   "themes": [
-   "agents",
-   "admin"
+   "agents"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-12T21:47:04.083Z",
+  "dateChanges": [
+   {
+    "field": "start",
+    "from": "2026-02-01",
+    "to": "2027-01-15",
+    "at": "2026-12-12T21:47:04.083Z",
+    "direction": "later"
+   },
+   {
+    "field": "end",
+    "from": "2026-02-01",
+    "to": "2027-01-15",
+    "at": "2026-12-12T21:47:04.083Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1164380",
