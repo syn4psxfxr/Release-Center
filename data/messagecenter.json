@@ -1,5 +1,98 @@
 [
  {
+  "id": "MC1593033",
+  "title": "Microsoft Excel: Review and undo Copilot edits with the new Review edits feature",
+  "description": "Microsoft Excel's Copilot introduces a Review edits feature, allowing users to see, navigate, and undo individual or all changes made by Copilot. Rolling out globally from mid-December 2026 to late January 2027, it requires no admin action but users should be informed to verify edits before sharing workbooks.",
+  "services": [
+   "Microsoft 365 apps"
+  ],
+  "tags": [
+   "New feature",
+   "User impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-15T04:21:01Z",
+  "expires": "2027-03-05T06:00:00Z",
+  "modified": "2026-12-15T04:21:25.76Z",
+  "url": "https://mc.merill.net/message/MC1593033",
+  "schedule": "General Availability (Worldwide): Rollout will begin in mid-December 2026 and complete by late January 2027.",
+  "action": "No admin action is required. This feature will become available automatically to eligible users as rollout progresses.\nWe recommend that you:\nInform users about the new Review edits experience.\nEncourage users to review Copilot's changes before relying on or sharing updated workbooks.",
+  "detailFor": "2026-12-15T04:21:25.76Z|v2",
+  "dates": [
+   "2026-12-15",
+   "2027-01-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-15T09:44:39.913Z",
+  "lastChanged": "2026-12-15T09:44:39.913Z"
+ },
+ {
+  "id": "MC1593027",
+  "title": "Microsoft Teams: Explicit consent for Copilot for PSTN participants in meetings and 1:1 calls",
+  "description": "Microsoft Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls, combining consent for recording, transcription, and Copilot into a single prompt. Rollout begins mid-January 2027. Participants press 1 to consent or 2 to decline and remain muted until consenting.",
+  "services": [
+   "Microsoft Teams"
+  ],
+  "tags": [
+   "Feature update",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "planForChange",
+  "major": true,
+  "published": "2026-12-15T04:15:52Z",
+  "expires": "2027-03-19T06:00:00Z",
+  "modified": "2026-12-15T04:18:10.023Z",
+  "url": "https://mc.merill.net/message/MC1593027",
+  "schedule": "General Availability (Worldwide): Rollout will begin in mid-January 2027 and is expected to complete by late January 2027.\nGeneral Availability (GCC, GCC High, DoD): Rollout will begin in mid-January 2027 and is expected to complete by mid-February 2027.",
+  "action": "No action is required. The consent experience applies automatically when the relevant Explicit Consent policy is enabled.\nWe recommend that you:\nReview your existing Explicit Consent policies for meetings and calls.\nInform PSTN users about the consent experience.\nUpdate your support materials to reflect this change.\nExplain to users that pressing 1 provides consent, while pressing 2 declines consent and keeps participants muted until they provide consent.",
+  "detailFor": "2026-12-15T04:18:10.023Z|v2",
+  "dates": [
+   "2027-01-15",
+   "2027-01-25",
+   "2027-02-15"
+  ],
+  "actionRequired": false,
+  "themes": [],
+  "firstSeen": "2026-12-15T09:44:39.913Z",
+  "lastChanged": "2026-12-15T09:44:39.913Z"
+ },
+ {
+  "id": "MC1593018",
+  "title": "Microsoft 365 Copilot: Copilot Chat and usage report updates in M365 admin center and Viva Insights Copilot Dashboard",
+  "description": "Microsoft 365 Copilot usage reports will now count users as licensed only if the \"Microsoft Copilot with Graph-grounded chat\" service plan is enabled. This update, rolling out by January 2027, affects reporting but not licenses or user experience. Admins should review and adjust service plans as needed.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "Feature update",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-15T04:13:52Z",
+  "expires": "2027-02-22T06:00:00Z",
+  "modified": "2026-12-15T04:15:19.313Z",
+  "url": "https://mc.merill.net/message/MC1593018",
+  "schedule": "Microsoft 365 admin center usage reports: We'll roll out this update between December 15 and December 21, 2026.\nCopilot Dashboard in Viva Insights: We'll roll out this update by January 15, 2027.",
+  "action": "You don't need to do anything. We recommend that you:\nCheck which users have the Microsoft Copilot with Graph-grounded chat service plan turned off in the Microsoft 365 admin center.\nIf you want those users to get Premium Copilot Chat experience, turn the plan on for them, or if your business would still want to measure them as Microsoft 365 Copilot licensed employee population in Copilot Analytics reporting.\nLet report owners and stakeholders know that Copilot (licensed) user counts may shift once because of this change, so they can read the numbers correctly.",
+  "detailFor": "2026-12-15T04:15:19.313Z|v2",
+  "dates": [
+   "2026-12-21",
+   "2027-01-15"
+  ],
+  "actionRequired": true,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-15T09:44:39.913Z",
+  "lastChanged": "2026-12-15T09:44:39.913Z"
+ },
+ {
   "id": "MC1588807",
   "title": "Microsoft SharePoint: Create sites with Copilot using Site Builder",
   "description": "Microsoft SharePoint introduces Site Builder with Copilot, allowing users to create sites by describing their needs and confirming AI-generated plans. Rollout starts mid-October 2026 (public preview) and completes late December 2026 (general availability). No admin action is required; existing site creation settings apply.",
@@ -1665,11 +1758,12 @@
  {
   "id": "MC1550533",
   "title": "Scheduled prompts in Microsoft 365 Copilot are moving to native Copilot scheduling and the Tasks view",
-  "description": "Microsoft 365 Copilot is moving scheduled prompts from Power Platform to native Copilot scheduling, enabling automatic execution of one-time or recurring tasks within Microsoft 365 compliance boundaries. The Power Platform-based experience retires December 31, 2026. Users manage tasks via the Copilot app's Tasks > Scheduled view.",
+  "description": "Microsoft 365 Copilot is transitioning scheduled prompts from Power Platform to native Copilot scheduling by January 25, 2027. Users with premium licenses can create, manage, and automate tasks within the Copilot app. Legacy schedules must be manually recreated; data is stored within Microsoft 365 compliance boundaries.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
   "tags": [
+   "Updated message",
    "User impact",
    "Admin impact",
    "Retirement"
@@ -1677,15 +1771,16 @@
   "category": "planForChange",
   "major": true,
   "published": "2026-11-12T16:14:40Z",
-  "expires": "2027-01-31T08:00:00Z",
-  "modified": "2026-11-12T16:15:07.867Z",
+  "expires": "2027-03-01T08:00:00Z",
+  "modified": "2026-12-14T17:20:00.36Z",
   "url": "https://mc.merill.net/message/MC1550533",
-  "schedule": "Frontier/TAP: November 11, 2026\nWorldwide rollout: November 30 through December 31, 2026\nRetirement of Power Platform-based scheduled prompts: December 31, 2026\nRollout timing may change based on reliability and migration readiness.",
-  "action": "We recommend that administrators:\nNotify users who rely on scheduled prompts about the transition.\nAdvise affected users to recreate schedules that will not migrate automatically before December 31, 2026.\nInform users that management of Copilot Chat scheduled tasks is moving to Tasks > Scheduled.\nUpdate internal documentation and helpdesk guidance.\nReview applicable Microsoft 365 Copilot controls and organizational policies.\nNo action is required to preserve responses from completed scheduled runs.",
-  "detailFor": "2026-11-12T16:15:07.867Z|v2",
+  "schedule": "Frontier/TAP: November 11, 2026\nWorldwide rollout start: December 16, 2026\nRetirement of Power Platform-based scheduled prompts: January 25, 2027\nRollout timing may change based on reliability and migration readiness.",
+  "action": "We recommend that administrators:\nNotify users who rely on scheduled prompts about the transition.\nUntil Power Platform-based scheduled prompts retire on January 25, 2027, use the PowerShell inventory steps (https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts-inventory) to identify users with legacy Power Platform-based scheduled prompts. The inventory covers only this legacy path; new scheduled tasks do not appear in it.\nAdvise affected users that schedules do not migrate automatically. Before January 25, 2027, users must recreate any schedule they want to keep, using the Recreate button or by creating a new scheduled task. Scheduled prompts marked Needs to be recreated will be deleted on that date.\nInform users that management of Copilot Chat scheduled tasks is moving to Tasks > Scheduled.\nUpdate internal documentation and helpdesk guidance.\nReview applicable Microsoft 365 Copilot controls and organizational policies.\nNo action is required to preserve responses from completed scheduled runs.",
+  "detailFor": "2026-12-14T17:20:00.36Z|v2",
   "dates": [
    "2026-11-11",
-   "2026-12-28"
+   "2026-12-16",
+   "2027-01-25"
   ],
   "actionRequired": true,
   "themes": [
@@ -1693,8 +1788,16 @@
    "retirement"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-15T09:44:39.913Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-28",
+    "to": "2027-01-25",
+    "at": "2026-12-15T09:44:39.913Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1548047",
@@ -9915,7 +10018,7 @@
  {
   "id": "MC1266912",
   "title": "Microsoft 365 Copilot: Intelligent Summaries in Copilot Dashboard",
-  "description": "Microsoft 365 Copilot Dashboard will automatically provide AI-generated intelligent summaries starting November 2026, highlighting adoption trends and usage insights for admins. No configuration is needed, existing permissions remain, and there is no user impact. Organizations can notify teams or update documentation if desired.",
+  "description": "Microsoft 365 Copilot Dashboard will introduce AI-generated intelligent summaries by November 2026, highlighting adoption trends and usage patterns for admins. The feature is on by default, requires no configuration, and has no user impact. Rollout completes by mid-February 2027, with optional admin controls to disable it.",
   "services": [
    "Microsoft Viva"
   ],
@@ -9928,20 +10031,29 @@
   "category": "stayInformed",
   "major": false,
   "published": "2026-03-31T23:04:29Z",
-  "expires": "2026-12-31T07:00:00Z",
-  "modified": "2026-10-20T22:37:56.807Z",
+  "expires": "2027-03-15T07:00:00Z",
+  "modified": "2026-12-14T17:52:41.53Z",
   "url": "https://mc.merill.net/message/MC1266912",
   "action": "",
   "dates": [
-   "2026-11-01"
+   "2026-11-01",
+   "2027-02-15"
   ],
   "actionRequired": false,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-15T09:44:39.913Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-11-01",
+    "to": "2027-02-15",
+    "at": "2026-12-15T09:44:39.913Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1266023",

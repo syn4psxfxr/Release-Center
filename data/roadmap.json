@@ -1,5 +1,318 @@
 [
  {
+  "id": "570469",
+  "title": "Microsoft Copilot (Microsoft M365): Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files",
+  "description": "Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files is user's working files — such as scanned contracts in Word, text from tables, text from images — content that was previously difficult to search and find.",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-09-10T23:01:27",
+  "modified": "2026-12-15T00:07:57",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570469",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-12-01",
+    "to": "2027-01-01",
+    "at": "2026-12-15T09:44:39.284Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "567886",
+  "title": "Planner: AI-generated Status Reports in Planner Agent",
+  "description": "AI-powered Status Report in Planner Agent turns your plan data into a polished, stakeholder-ready update in minutes. Just ask Planner Agent for a status report and it pulls your task data and transforms it into a clear narrative covering overall status, progress, risks, and what's next. You can easily customize the report to your needs by specifying the audience, tone, length, and sections you want.",
+  "status": "Launched",
+  "products": [
+   "Planner",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "August CY2026",
+  "gaDate": "October CY2026",
+  "preview": "2026-08-01",
+  "ga": "2026-10-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-07-28T22:43:45",
+  "modified": "2026-12-15T00:07:57",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567886",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "560318",
+  "title": "Microsoft Teams: AI-powered notes for in-person meetings with Facilitator in Teams Rooms on Windows",
+  "description": "In addition to capturing real-time notes and meeting outcomes during scheduled or hybrid meetings, the Facilitator agent assists you with notes, decisions and actions for in-person meetings in Teams Rooms on Windows. Simply invite Facilitator with one tap of the room console. Meeting notes appear on the front of room display or touch board, are available via meeting recap when shared, and deleted if no one selected. Rest assured no data remains in the room. Available with Teams Rooms Pro.",
+  "status": "Launched",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)",
+   "Microsoft Teams"
+  ],
+  "platforms": [
+   "Teams and Surface Devices"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)",
+   "GCC"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "October CY2026",
+  "preview": null,
+  "ga": "2026-10-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-04-15T22:45:13",
+  "modified": "2026-12-15T00:07:57",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=560318",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "566701",
+  "title": "Microsoft Copilot (Microsoft 365): Edit your document with Copilot in PowerPoint in Government Clouds",
+  "description": "Copilot in PowerPoint helps you create, edit, and refine presentations through natural language—right inside your deck. Start a new presentation or build on an existing one by asking Copilot to generate slides, update content, improve layouts, and polish design, all while preserving your formatting, structure, and branding. Copilot can also connect to your brand kit to apply branded templates, insert brand-approved images, and check for brand compliance. Available to Microsoft 365 Copilot (Premium) users.",
+  "status": "Launched",
+  "products": [
+   "PowerPoint",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Web"
+  ],
+  "cloud": [
+   "GCC High"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "October CY2026",
+  "preview": null,
+  "ga": "2026-10-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2026-06-29T23:02:39",
+  "modified": "2026-12-15T00:07:57",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=566701",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "561322",
+  "title": "Microsoft Copilot (Microsoft 365): Copilot in PowerPoint for Government clouds",
+  "description": "Copilot in PowerPoint lets you create, edit, and refine presentations through natural conversation, directly in your presentation. You can start a new presentation or build on an existing one, asking Copilot to generate slides, update content, improve layouts, and polish design—while preserving formatting, structure, and branding. Copilot uses your files, meetings, emails, and more to help shape content and iterate quickly, and it connects to your brand kit so you can apply branded templates, insert brand approved images, and check for brand compliance. Available to Microsoft 365 Copilot–licensed users.",
+  "status": "Launched",
+  "products": [
+   "PowerPoint",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Web"
+  ],
+  "cloud": [
+   "GCC"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "October CY2026",
+  "preview": null,
+  "ga": "2026-10-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2026-05-13T23:00:44",
+  "modified": "2026-12-15T00:07:57",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=561322",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "583088",
+  "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+  "description": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.",
+  "status": "In development",
+  "products": [
+   "SharePoint",
+   "SharePoint Syntex",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "DoD"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "February CY2027",
+  "preview": null,
+  "ga": "2027-02-01",
+  "themes": [],
+  "created": "2026-12-15T00:07:57",
+  "modified": "2026-12-15T00:07:57",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583088",
+  "firstSeen": "2026-12-15T09:44:39.284Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z"
+ },
+ {
+  "id": "582729",
+  "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+  "description": "Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits for that chat. Admins control which model providers are available in their organization.",
+  "status": "In development",
+  "products": [
+   "OneDrive",
+   "SharePoint",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [
+   "models",
+   "admin"
+  ],
+  "created": "2026-12-15T00:07:57",
+  "modified": "2026-12-15T00:07:57",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582729",
+  "firstSeen": "2026-12-15T09:44:39.284Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z"
+ },
+ {
+  "id": "579900",
+  "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
+  "description": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This helps sellers capture new information and reflect changes as their customer relationships and deals progress.\nPublic preview is planned for mid-December 2026 for Dynamics 365 Sales customers. Record creation, updates, and deletion are off by default and must be explicitly enabled by an administrator for the environment. Actions respect the seller's existing CRM permissions.",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "January CY2027",
+  "gaDate": "June CY2027",
+  "preview": "2027-01-01",
+  "ga": "2027-06-01",
+  "themes": [
+   "agents",
+   "admin"
+  ],
+  "created": "2026-12-15T00:07:57",
+  "modified": "2026-12-15T00:07:57",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579900",
+  "firstSeen": "2026-12-15T09:44:39.284Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z"
+ },
+ {
+  "id": "577548",
+  "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
+  "description": "Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.",
+  "status": "In development",
+  "products": [
+   "Microsoft Viva",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)",
+   "GCC"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "November CY2026",
+  "gaDate": "January CY2027",
+  "preview": "2026-11-01",
+  "ga": "2027-01-01",
+  "themes": [
+   "agents",
+   "models"
+  ],
+  "created": "2026-11-17T18:36:41",
+  "modified": "2026-12-14T17:59:32",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577548",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-15T09:44:39.284Z",
+  "previousStatus": "Launched",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-12-01",
+    "to": "2027-01-01",
+    "at": "2026-12-15T09:44:39.284Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
   "id": "577399",
   "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
   "description": "Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.",
@@ -802,41 +1115,6 @@
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
   "firstSeen": "2026-12-10T13:41:20.603Z",
   "lastChanged": "2026-12-10T13:41:20.603Z",
-  "dateChanges": []
- },
- {
-  "id": "577548",
-  "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
-  "description": "Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.",
-  "status": "Launched",
-  "products": [
-   "Microsoft Viva",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "November CY2026",
-  "gaDate": "December CY2026",
-  "preview": "2026-11-01",
-  "ga": "2026-12-01",
-  "themes": [
-   "agents",
-   "models"
-  ],
-  "created": "2026-11-17T18:36:41",
-  "modified": "2026-12-09T00:44:05",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577548",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-12-09T03:27:04.419Z",
-  "previousStatus": "In development",
   "dateChanges": []
  },
  {
@@ -4350,35 +4628,6 @@
   "dateChanges": []
  },
  {
-  "id": "570469",
-  "title": "Microsoft Copilot (Microsoft M365): Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files",
-  "description": "Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files is user's working files — such as scanned contracts in Word, text from tables, text from images — content that was previously difficult to search and find.",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "December CY2026",
-  "preview": null,
-  "ga": "2026-12-01",
-  "themes": [],
-  "created": "2026-09-10T23:01:27",
-  "modified": "2026-11-17T00:31:56",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570469",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "562222",
   "title": "Microsoft Copilot Studio: Invoke agents as workflow steps with the agent node",
   "description": "Add an agent node to your workflow to reason over data, call tools, and return a response, all within a single step. The agent node lets you embed reasoning directly into your workflow. This means fewer manual handoffs, faster processing times, and workflows that can handle nuanced decisions without additional development effort, helping teams automate more of their end-to-end processes and reduce operational overhead.",
@@ -5235,40 +5484,6 @@
   "created": "2026-09-28T22:58:08",
   "modified": "2026-11-06T23:04:41",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571308",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "567886",
-  "title": "Planner: AI-generated Status Reports in Planner Agent",
-  "description": "AI-powered Status Report in Planner Agent turns your plan data into a polished, stakeholder-ready update in minutes. Just ask Planner Agent for a status report and it pulls your task data and transforms it into a clear narrative covering overall status, progress, risks, and what's next. You can easily customize the report to your needs by specifying the audience, tone, length, and sections you want.",
-  "status": "Rolling out",
-  "products": [
-   "Planner",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "August CY2026",
-  "gaDate": "October CY2026",
-  "preview": "2026-08-01",
-  "ga": "2026-10-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-07-28T22:43:45",
-  "modified": "2026-11-06T23:04:41",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567886",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
@@ -7231,39 +7446,6 @@
   "dateChanges": []
  },
  {
-  "id": "560318",
-  "title": "Microsoft Teams: AI-powered notes for in-person meetings with Facilitator in Teams Rooms on Windows",
-  "description": "In addition to capturing real-time notes and meeting outcomes during scheduled or hybrid meetings, the Facilitator agent assists you with notes, decisions and actions for in-person meetings in Teams Rooms on Windows. Simply invite Facilitator with one tap of the room console. Meeting notes appear on the front of room display or touch board, are available via meeting recap when shared, and deleted if no one selected. Rest assured no data remains in the room. Available with Teams Rooms Pro.",
-  "status": "Rolling out",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)",
-   "Microsoft Teams"
-  ],
-  "platforms": [
-   "Teams and Surface Devices"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)",
-   "GCC"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "October CY2026",
-  "preview": null,
-  "ga": "2026-10-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-04-15T22:45:13",
-  "modified": "2026-10-21T23:02:10",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=560318",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "577185",
   "title": "Microsoft Dataverse: Enable semantic data understanding for agentic use",
   "description": "Give AI agents and Copilot a true understanding of your business data — not just raw schema — so they can answer questions accurately with less manual configuration.\nLearns from the systems you already run — Automatically extracts semantic knowledge from views, forms, and metadata already defined in your Dataverse environment, reducing agent deployment from days of manual setup to near-zero effort.\nFull visibility for makers — View generated semantic knowledge per entity — including name, description, and sample questions — directly in the Power Apps maker portal. Search for understanding gaps and enrich missing context with a built-in glossary for domain-specific terms.\nGovernance and privacy built in — Enable or disable semantic signals at the org level, or at the individual signal-type or table level, giving makers and admins granular control to meet compliance and privacy requirements without sacrificing agent quality.\nNo manual schema mapping. No custom query logic. No disambiguation between what your data is called and what your business actually means.",
@@ -7526,39 +7708,6 @@
   "dateChanges": []
  },
  {
-  "id": "566701",
-  "title": "Microsoft Copilot (Microsoft 365): Edit your document with Copilot in PowerPoint in Government Clouds",
-  "description": "Copilot in PowerPoint helps you create, edit, and refine presentations through natural language—right inside your deck. Start a new presentation or build on an existing one by asking Copilot to generate slides, update content, improve layouts, and polish design, all while preserving your formatting, structure, and branding. Copilot can also connect to your brand kit to apply branded templates, insert brand-approved images, and check for brand compliance. Available to Microsoft 365 Copilot (Premium) users.",
-  "status": "Rolling out",
-  "products": [
-   "PowerPoint",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop",
-   "Web"
-  ],
-  "cloud": [
-   "GCC High"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "October CY2026",
-  "preview": null,
-  "ga": "2026-10-01",
-  "themes": [
-   "admin"
-  ],
-  "created": "2026-06-29T23:02:39",
-  "modified": "2026-10-19T23:15:15",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=566701",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "562412",
   "title": "Microsoft Viva: Agent metrics for custom reporting in Insights analyst workbench",
   "description": "Unlock deeper insights into Copilot agent adoption with flexible, self-serve analytics. Insights global and partition analysts can access and combine granular agent usage metrics with agent and organizational attributes to uncover agent adoption trends, export and customize reporting, and drive more informed decisions, without relying on predefined dashboards.",
@@ -7587,39 +7736,6 @@
   "created": "2026-05-14T23:15:59",
   "modified": "2026-10-19T23:15:15",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=562412",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "561322",
-  "title": "Microsoft Copilot (Microsoft 365): Copilot in PowerPoint for Government clouds",
-  "description": "Copilot in PowerPoint lets you create, edit, and refine presentations through natural conversation, directly in your presentation. You can start a new presentation or build on an existing one, asking Copilot to generate slides, update content, improve layouts, and polish design—while preserving formatting, structure, and branding. Copilot uses your files, meetings, emails, and more to help shape content and iterate quickly, and it connects to your brand kit so you can apply branded templates, insert brand approved images, and check for brand compliance. Available to Microsoft 365 Copilot–licensed users.",
-  "status": "Rolling out",
-  "products": [
-   "PowerPoint",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop",
-   "Web"
-  ],
-  "cloud": [
-   "GCC"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "October CY2026",
-  "preview": null,
-  "ga": "2026-10-01",
-  "themes": [
-   "admin"
-  ],
-  "created": "2026-05-13T23:00:44",
-  "modified": "2026-10-19T23:15:15",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=561322",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
