@@ -1,5 +1,71 @@
 [
  {
+  "id": "MC1595002",
+  "title": "Microsoft Copilot: Expanded availability of Grok models through SpaceXSI as a Microsoft subprocessor",
+  "description": "Microsoft is expanding Grok model availability in Copilot via SpaceXSI as a subprocessor, with a new admin setting rolling out December 15, 2026, enabled by default January 21, 2027. Access requires usage-based billing configuration; US Gov Cloud and EU/EFTA customers have restrictions. Administrators must manage settings and compliance.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "New feature",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-16T00:43:31Z",
+  "expires": "2027-02-15T06:00:00Z",
+  "modified": "2026-12-16T00:43:46.687Z",
+  "url": "https://mc.merill.net/message/MC1595002",
+  "schedule": "December 15, 2026: The SpaceXSI subprocessor setting will begin rolling out in general availability to eligible customers worldwide, disabled by default.\nJanuary 21, 2027: The SpaceXSI subprocessor setting will be enabled by default for eligible organizations who have not configured the setting, with the “All users” option selected.",
+  "action": "Before January 21, 2027, review the SpaceXSI setting:\nIf you do not want the SpaceXSI subprocessor setting enabled by default for your tenant: Disable the SpaceXSI setting by selecting “No users” before January 21, 2027.\nIf you want to make Grok available for your tenant: Review and enable the subprocessor setting, configure usage-based billing, and determine which users or groups should have access. Without UBB configuration, users cannot access Grok.\nIf your organization has compliance requirements: Review the applicable data processing terms and available SpaceXSI compliance information before allowing access.",
+  "detailFor": "2026-12-16T00:43:46.687Z|v2",
+  "dates": [
+   "2026-12-15",
+   "2027-01-21"
+  ],
+  "actionRequired": true,
+  "themes": [
+   "models",
+   "admin"
+  ],
+  "firstSeen": "2026-12-16T05:41:59.800Z",
+  "lastChanged": "2026-12-16T05:41:59.800Z"
+ },
+ {
+  "id": "MC1595000",
+  "title": "Microsoft Copilot: Mistral Large rolling out through Copilot Cowork (Frontier)",
+  "description": "Microsoft Copilot is adding the Mistral Large 4 AI model via Copilot Cowork for Frontier program customers. It is disabled by default and requires admin enablement with acceptance of Mistral's terms. Mistral processes data independently under specific terms and is available in supported commercial regions, excluding government clouds.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "Feature update",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-16T00:42:22Z",
+  "expires": "2027-02-15T06:00:00Z",
+  "modified": "2026-12-16T00:42:38.293Z",
+  "url": "https://mc.merill.net/message/MC1595000",
+  "schedule": "Frontier: Mistral Large is rolling out now through Cowork for customers enrolled in the Frontier program and is expected to complete by late December 2026. Availability varies by region.",
+  "action": "No action is required if your organization chooses not to enable Mistral and Beam.\nTo enable Mistral in Copilot Cowork:\nReview availability: Confirm your organization is eligible and enrolled in Frontier and that Mistral is supported in your region.\nReview and accept terms: A Global Administrator must enable Mistral under Additional AI model choices and accept Mistral's Terms of Use for Microsoft and Data Processing Addendum in the Microsoft 365 admin center. Learn more.\nEnable usage-based billing: Configure usage-based billing for Cowork. Usage incurs charges based on consumption.\nManage user access: Configure which users can access the model using the available administrator controls.\nInform users: Once enabled, eligible users can select Mistral in the Copilot Cowork model picker.\nAdditional resources:\nUse the Mistral AI Large model in Microsoft Online Services\nConnect to Mistral AI models\nAI models in Microsoft Online Services\nMistral AI terms for Microsoft customers\nConsiderationImpact\nChanges to customer data processing Yes. Mistral processes customer data as an independent processor under separate terms.\nNew AI capabilities accessing customer data Yes. Mistral introduces addi",
+  "detailFor": "2026-12-16T00:42:38.293Z|v2",
+  "dates": [
+   "2026-12-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "frontier",
+   "cowork",
+   "models",
+   "admin"
+  ],
+  "firstSeen": "2026-12-16T05:41:59.800Z",
+  "lastChanged": "2026-12-16T05:41:59.800Z"
+ },
+ {
   "id": "MC1593033",
   "title": "Microsoft Excel: Review and undo Copilot edits with the new Review edits feature",
   "description": "Microsoft Excel's Copilot introduces a Review edits feature, allowing users to see, navigate, and undo individual or all changes made by Copilot. Rolling out globally from mid-December 2026 to late January 2027, it requires no admin action but users should be informed to verify edits before sharing workbooks.",
@@ -28,7 +94,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-15T09:44:39.913Z",
-  "lastChanged": "2026-12-15T09:44:39.913Z"
+  "lastChanged": "2026-12-15T09:44:39.913Z",
+  "dateChanges": []
  },
  {
   "id": "MC1593027",
@@ -59,7 +126,8 @@
   "actionRequired": false,
   "themes": [],
   "firstSeen": "2026-12-15T09:44:39.913Z",
-  "lastChanged": "2026-12-15T09:44:39.913Z"
+  "lastChanged": "2026-12-15T09:44:39.913Z",
+  "dateChanges": []
  },
  {
   "id": "MC1593018",
@@ -90,7 +158,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-15T09:44:39.913Z",
-  "lastChanged": "2026-12-15T09:44:39.913Z"
+  "lastChanged": "2026-12-15T09:44:39.913Z",
+  "dateChanges": []
  },
  {
   "id": "MC1588807",
@@ -401,6 +470,7 @@
    "Microsoft Copilot (Microsoft 365)"
   ],
   "tags": [
+   "Updated message",
    "New feature",
    "Admin impact"
   ],
@@ -408,11 +478,11 @@
   "major": false,
   "published": "2026-12-08T23:25:55Z",
   "expires": "2027-01-30T08:00:00Z",
-  "modified": "2026-12-08T23:26:38.483Z",
+  "modified": "2026-12-15T23:51:24.737Z",
   "url": "https://mc.merill.net/message/MC1584660",
   "schedule": "General Availability (Worldwide): We will begin rolling out in early December 2026.",
-  "action": "No action is required unless your organization plans to deploy or continue using these agents. Existing agents can continue normal operation without a spending policy for 60 days after December 7, 2026, or until their Frontier license expires, whichever comes first. After that, an active spending policy is required.\nPrerequisites (both agents)\nThe tenant is enrolled in the Frontier program, which requires at least one Microsoft 365 Copilot or E7 license\nCopilot Credits consumption billing is enabled for the accountable user\nRequired Microsoft security and governance controls are in place\nFor full prerequisites, see the Copilot Credits Guide. To estimate usage and spend, use the Copilot Credit Estimator.\nTo prepare\nBilling administrators must create a Copilot Credits spending policy in the Microsoft 365 admin center, ensure that Sales Development Agent and Service Agent are included in the scope, and ensure it covers all Agent Managers\nConfigure a Copilot Credits spending policy\nReview the deployment guidance for each agent before activating it\nReview with security and compliance stakeholders before enabling either agent\nUsage across all Sales Development Agent and",
-  "detailFor": "2026-12-08T23:26:38.483Z|v2",
+  "action": "No action is required unless your organization plans to deploy or continue using these agents. Existing Frontier trial agent instances will remain active until their Frontier trials expire. These agents will not automatically transition to paid public preview. New agent instances created after a Copilot Credits spending policy is applied will remain active while the paid public preview subscription is active.\nPrerequisites (both agents)\nThe tenant is enrolled in the Frontier program, which requires at least one Microsoft 365 Copilot or E7 license\nCopilot Credits consumption billing is enabled for the accountable user\nRequired Microsoft security and governance controls are in place\nFor full prerequisites, see the Copilot Credits Guide. To estimate usage and spend, use the Copilot Credit Estimator.\nTo prepare\nBilling administrators must create a Copilot Credits spending policy in the Microsoft 365 admin center, ensure that Sales Development Agent and Service Agent are included in the scope, and ensure it covers all Agent Managers\nConfigure a Copilot Credits spending policy\nReview the deployment guidance for each agent before activating it\nReview with security and co",
+  "detailFor": "2026-12-15T23:51:24.737Z|v2",
   "dates": [
    "2026-12-05"
   ],
@@ -423,7 +493,7 @@
    "admin"
   ],
   "firstSeen": "2026-12-09T03:27:05.608Z",
-  "lastChanged": "2026-12-09T03:27:05.608Z",
+  "lastChanged": "2026-12-16T05:41:59.800Z",
   "dateChanges": []
  },
  {
@@ -474,11 +544,11 @@
   "major": false,
   "published": "2026-12-07T22:57:40Z",
   "expires": "2027-01-25T08:00:00Z",
-  "modified": "2026-12-07T22:57:43.54Z",
+  "modified": "2026-12-16T00:48:26.407Z",
   "url": "https://mc.merill.net/message/MC1583195",
   "schedule": "Frontier (Worldwide): We will begin rolling out in early December 2026 and expect to complete by early December 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by late December 2026.",
   "action": "Cowork's default behavior allows users to send emails, including for automated/scheduled tasks.\nIf the default behavior doesn't meets your organization's compliance needs, explore which setting (Require approval or Restrict) is applicable.\nIf you choose Restrict, list any partner domains Cowork still needs to email.\nTell users that scheduled tasks may pause for approval and that blocked email will be saved to their drafts.\nCheck your existing Exchange domain lists so you understand how your organization has already defined internal domains.",
-  "detailFor": "2026-12-07T22:57:43.54Z|v2",
+  "detailFor": "2026-12-16T00:48:26.407Z|v2",
   "dates": [
    "2026-12-05",
    "2026-12-15",
@@ -490,7 +560,7 @@
    "admin"
   ],
   "firstSeen": "2026-12-08T17:52:26.426Z",
-  "lastChanged": "2026-12-08T17:52:26.426Z",
+  "lastChanged": "2026-12-16T05:41:59.800Z",
   "dateChanges": []
  },
  {
@@ -6298,7 +6368,7 @@
  {
   "id": "MC1449182",
   "title": "Microsoft 365 Copilot: Copilot Pages and Notebooks Creation in OneDrive",
-  "description": "Starting mid-October 2026, newly created Microsoft 365 Copilot Pages and Notebooks will be stored in OneDrive for Business, enabling existing governance, compliance, data protection, retention, and lifecycle management. Existing Copilot content remains unchanged; no user action is required.",
+  "description": "Starting mid-October 2026, newly created Microsoft 365 Copilot Pages and Notebooks will be stored in OneDrive for Business, enabling existing governance, compliance, data protection, retention, and lifecycle management capabilities to apply. Existing Copilot content remains unchanged; no user action is required.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
@@ -6310,24 +6380,33 @@
   "category": "planForChange",
   "major": false,
   "published": "2026-08-06T22:53:08Z",
-  "expires": "2027-01-25T07:00:00Z",
-  "modified": "2026-11-16T17:10:38.943Z",
+  "expires": "2027-03-01T07:00:00Z",
+  "modified": "2026-12-15T21:22:19.867Z",
   "url": "https://mc.merill.net/message/MC1449182",
-  "schedule": "General Availability (Worldwide): Beginning in mid-October 2026 (previously mid-August) and expected to complete by mid-December 2026 (previously late November)\nGeneral Availability (GCC, GCC High, and DoD): Beginning in mid-November 2026 (previously mid-September) and expected to complete by mid-December 2026 (previously early December)",
+  "schedule": "General Availability (Worldwide): Beginning in mid-October 2026 (previously mid-August) and expected to complete by end of January 2027 (previously mid-December 2026)\nGeneral Availability (GCC, GCC High, and DoD): Beginning in mid-November 2026 (previously mid-September) and expected to complete by end of January 2027 (previously mid-December 2026)",
   "action": "No action is required for the rollout.\nWe recommend that administrators:\nReview existing DLP, retention, and compliance policies that apply to OneDrive for Business.\nVerify that any third-party governance or eDiscovery solutions are configured to monitor OneDrive content as appropriate.\nUpdate internal documentation and governance guidance for AI-generated content.\nCommunicate to users that newly created Copilot Pages will be stored in their OneDrive for Business.",
-  "detailFor": "2026-11-16T17:10:38.943Z|v2",
+  "detailFor": "2026-12-15T21:22:19.867Z|v2",
   "dates": [
    "2026-10-15",
    "2026-11-15",
-   "2026-12-15"
+   "2026-12-15",
+   "2027-01-25"
   ],
   "actionRequired": false,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-16T05:41:59.800Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-15",
+    "to": "2027-01-25",
+    "at": "2026-12-16T05:41:59.800Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1447683",
