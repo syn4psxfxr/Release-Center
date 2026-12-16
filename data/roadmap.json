@@ -1,5 +1,35 @@
 [
  {
+  "id": "497132",
+  "title": "SharePoint: Text Editor Copilot 'Refine' update ",
+  "description": "SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content.",
+  "status": "Launched",
+  "products": [
+   "SharePoint"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "July CY2025",
+  "preview": null,
+  "ga": "2025-07-01",
+  "themes": [],
+  "created": "2025-07-09T23:00:43",
+  "modified": "2026-12-16T17:17:08",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=497132",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-16T23:51:54.927Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
   "id": "583100",
   "title": "Microsoft Agent 365: FinOps - Agent value metrics",
   "description": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes.",
@@ -21109,36 +21139,6 @@
   "created": "2025-07-10T23:00:59",
   "modified": "2025-07-10T23:00:59",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=497914",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "497132",
-  "title": "SharePoint: Text Editor Copilot 'Refine' update ",
-  "description": "SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content.",
-  "status": "In development",
-  "products": [
-   "SharePoint"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Targeted Release"
-  ],
-  "previewDate": null,
-  "gaDate": "July CY2025",
-  "preview": null,
-  "ga": "2025-07-01",
-  "themes": [],
-  "created": "2025-07-09T23:00:43",
-  "modified": "2025-07-09T23:00:43",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=497132",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []

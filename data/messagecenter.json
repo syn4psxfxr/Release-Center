@@ -2249,11 +2249,12 @@
  {
   "id": "MC1539004",
   "title": "Work IQ expands memory capabilities to agents",
-  "description": "Work IQ introduces a new MCP path, /memory/me/coreMemories, giving authorized agents read-only access to a user's personalized memory profile, including Custom Instructions, Saved Memories, and chat history insights. Rolling out globally in December 2026, access is controlled by default-enabled admin policies and respects user personalization settings.",
+  "description": "Work IQ introduces a new memory profile path, /memory/me/coreMemories, giving authorized agents read-only access to personalized user memory data, including Custom Instructions, Saved Memories, and chat history insights. Rollout is mid-Dec 2026 to late Jan 2027. Admins can manage access via a default-enabled policy in Microsoft 365 Admin center.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
   "tags": [
+   "Updated message",
    "New feature",
    "User impact",
    "Admin impact"
@@ -2261,15 +2262,18 @@
   "category": "planForChange",
   "major": true,
   "published": "2026-11-05T00:12:56Z",
-  "expires": "2027-01-31T08:00:00Z",
-  "modified": "2026-11-05T00:13:47.71Z",
+  "expires": "2027-03-01T08:00:00Z",
+  "modified": "2026-12-16T22:36:31.733Z",
   "url": "https://mc.merill.net/message/MC1539004",
-  "schedule": "General Availability (Worldwide): Beginning in early December 2026 and expected to complete by late December 2026",
+  "schedule": "Public Preview (Worldwide): Beginning in mid-December 2026 (previously early December) and expected to complete by late December 2026\nGeneral Availability (Worldwide): Beginning in early January 2027 (previously early December 2026) and expected to complete by late January 2027 (previously late December 2026)",
   "action": "No admin action is required.\nAdmins who want to manage access to memory through Work IQ MCP can review the memory read policy at Microsoft 365 Admin center > Agents > Tools > Registry > Work IQ MCP > Policies.",
-  "detailFor": "2026-11-05T00:13:47.71Z|v2",
+  "detailFor": "2026-12-16T22:36:31.733Z|v2",
   "dates": [
    "2026-12-05",
-   "2026-12-25"
+   "2026-12-15",
+   "2026-12-25",
+   "2027-01-05",
+   "2027-01-25"
   ],
   "actionRequired": false,
   "themes": [
@@ -2277,8 +2281,16 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-16T23:51:55.952Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-25",
+    "to": "2027-01-25",
+    "at": "2026-12-16T23:51:55.952Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1539002",
