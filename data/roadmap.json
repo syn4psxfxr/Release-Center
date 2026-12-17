@@ -1,5 +1,105 @@
 [
  {
+  "id": "583238",
+  "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+  "description": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.\nThis feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.\nBrowsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.",
+  "status": "In development",
+  "products": [
+   "Microsoft Edge",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "February CY2027",
+  "preview": null,
+  "ga": "2027-02-01",
+  "themes": [
+   "models",
+   "admin"
+  ],
+  "created": "2026-12-17T00:15:34",
+  "modified": "2026-12-17T00:15:34",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+  "firstSeen": "2026-12-17T05:06:03.547Z",
+  "lastChanged": "2026-12-17T05:06:03.547Z"
+ },
+ {
+  "id": "559389",
+  "title": "Outlook: View, edit & share Copilot Pages with Outlook for Android",
+  "description": "Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.",
+  "status": "Cancelled",
+  "products": [
+   "Outlook"
+  ],
+  "platforms": [
+   "Android"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "July CY2026",
+  "preview": null,
+  "ga": "2026-07-01",
+  "themes": [],
+  "created": "2026-03-26T23:15:28",
+  "modified": "2026-12-17T00:05:11",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=559389",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-17T05:06:03.547Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "579901",
+  "title": "Work IQ: Enterprise profiles in Work IQ",
+  "description": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.",
+  "status": "In development",
+  "products": [
+   "Work IQ",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-12-11T23:02:19",
+  "modified": "2026-12-17T00:01:35",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+  "firstSeen": "2026-12-12T05:27:09.281Z",
+  "lastChanged": "2026-12-17T05:06:03.547Z",
+  "dateChanges": [
+   {
+    "field": "ga",
+    "from": "2026-12-01",
+    "to": "2027-01-01",
+    "at": "2026-12-17T05:06:03.547Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
   "id": "497132",
   "title": "SharePoint: Text Editor Copilot 'Refine' update ",
   "description": "SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content.",
@@ -975,36 +1075,6 @@
     "direction": "later"
    }
   ]
- },
- {
-  "id": "579901",
-  "title": "Work IQ: Enterprise profiles in Work IQ",
-  "description": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.",
-  "status": "In development",
-  "products": [
-   "Work IQ",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "December CY2026",
-  "preview": null,
-  "ga": "2026-12-01",
-  "themes": [],
-  "created": "2026-12-11T23:02:19",
-  "modified": "2026-12-11T23:02:19",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
-  "firstSeen": "2026-12-12T05:27:09.281Z",
-  "lastChanged": "2026-12-12T05:27:09.281Z",
-  "dateChanges": []
  },
  {
   "id": "551195",
@@ -17077,35 +17147,6 @@
   "created": "2025-04-14T23:15:33",
   "modified": "2026-03-27T22:15:31",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=489822",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "559389",
-  "title": "Outlook: View, edit & share Copilot Pages with Outlook for Android",
-  "description": "Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go.",
-  "status": "In development",
-  "products": [
-   "Outlook"
-  ],
-  "platforms": [
-   "Android"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "July CY2026",
-  "preview": null,
-  "ga": "2026-07-01",
-  "themes": [],
-  "created": "2026-03-26T23:15:28",
-  "modified": "2026-03-26T23:15:28",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=559389",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []

@@ -1,5 +1,68 @@
 [
  {
+  "id": "MC1596389",
+  "title": "Microsoft 365 Copilot Workspaces: Skills and plugins",
+  "description": "Microsoft 365 Copilot Workspaces will support skills and plugins, allowing users to run, create, and manage reusable tasks and approved plugins in workspace chats. Rollout starts late 2026, with general availability in January 2027. No admin action is needed; existing plugin and skill settings apply.",
+  "services": [
+   "Microsoft 365 apps"
+  ],
+  "tags": [
+   "New feature",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-16T23:51:27Z",
+  "expires": "2027-03-02T06:00:00Z",
+  "modified": "2026-12-16T23:52:38.917Z",
+  "url": "https://mc.merill.net/message/MC1596389",
+  "schedule": "Frontier program: We will begin rolling out and expect to complete by late December 2026.\nGeneral Availability (Worldwide): We will be rolling out in mid-January 2027.",
+  "action": "No admin action is required. Plugins in Copilot Workspaces follow the plugin settings you already manage in the Microsoft 365 admin center.\nPlugins you block aren't available in Copilot Workspaces.\nPlugins you deploy to all users or to specific users and groups appear for those users in Copilot Workspaces.\nPlugins you make available in the store can be found and turned on by users.\nSkills follow your existing skill management settings.\nWe recommend that you:\nReview which plugins are deployed or available in your organization.\nTell your help desk and adoption teams about the new experience.\nUpdate internal guidance for teams that use Copilot Workspaces for repeatable work.",
+  "detailFor": "2026-12-16T23:52:38.917Z|v2",
+  "dates": [
+   "2026-12-25",
+   "2027-01-15"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-17T05:06:04.293Z",
+  "lastChanged": "2026-12-17T05:06:04.293Z"
+ },
+ {
+  "id": "MC1596388",
+  "title": "Microsoft Outlook for mobile and Mac: Prepare for meetings with Copilot from invitations",
+  "description": "Outlook for iOS, Android, and Mac will add a Copilot card to meeting invitations, enabling users with a Microsoft 365 Copilot license to generate brief meeting summaries from related content. Rollout starts mid-January 2027, requiring no admin action. Users can also continue conversations in Copilot chat.",
+  "services": [
+   "Exchange Online"
+  ],
+  "tags": [
+   "New feature",
+   "User impact"
+  ],
+  "category": "planForChange",
+  "major": false,
+  "published": "2026-12-16T23:49:23Z",
+  "expires": "2027-03-12T06:00:00Z",
+  "modified": "2026-12-16T23:50:46.327Z",
+  "url": "https://mc.merill.net/message/MC1596388",
+  "schedule": "General Availability (Worldwide, GCC, GCC High): Rollout will begin in mid-January 2027 and is expected to complete by early February 2027.",
+  "action": "No admin action is required.",
+  "detailFor": "2026-12-16T23:50:46.327Z|v2",
+  "dates": [
+   "2027-01-15",
+   "2027-02-05"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-17T05:06:04.293Z",
+  "lastChanged": "2026-12-17T05:06:04.293Z"
+ },
+ {
   "id": "MC1595002",
   "title": "Microsoft Copilot: Expanded availability of Grok models through SpaceXSI as a Microsoft subprocessor",
   "description": "Microsoft is expanding Grok model availability in Copilot via SpaceXSI as a subprocessor, with a new admin setting rolling out December 15, 2026, enabled by default January 21, 2027. Access requires usage-based billing configuration; US Gov Cloud and EU/EFTA customers have restrictions. Administrators must manage settings and compliance.",
