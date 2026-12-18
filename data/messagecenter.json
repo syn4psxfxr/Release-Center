@@ -496,11 +496,12 @@
  {
   "id": "MC1584662",
   "title": "Microsoft 365 Copilot: Updates to reading and exporting Researcher reports",
-  "description": "Microsoft 365 Copilot updates Researcher reports by enabling users to read full reports directly in conversations and export files via a unified menu. The separate report viewer and \"Convert to\" options are retired. Rollout begins mid-December 2026, with no admin action required.",
+  "description": "Microsoft 365 Copilot updates Researcher reports by retiring the separate report viewer and \"Convert to\" export options. Users will read reports directly in conversations and export via a unified menu. Rollout begins January 2027, requires no admin action, and core Researcher functions remain unchanged.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
   "tags": [
+   "Updated message",
    "Feature update",
    "User impact",
    "Admin impact",
@@ -509,15 +510,17 @@
   "category": "planForChange",
   "major": true,
   "published": "2026-12-08T23:27:18Z",
-  "expires": "2027-01-29T08:00:00Z",
-  "modified": "2026-12-08T23:27:31.69Z",
+  "expires": "2027-03-01T08:00:00Z",
+  "modified": "2026-12-18T17:37:54.787Z",
   "url": "https://mc.merill.net/message/MC1584662",
-  "schedule": "General Availability (Worldwide, GCC, GCC High): Rollout will begin in mid-December 2026 and is expected to complete by late December 2026. Rollout will occur gradually, so users within the same organization may receive the updated experience at different times.",
+  "schedule": "General Availability (Worldwide, GCC, GCC High): Rollout will begin in January 2027 (previously mid-December 2026) and is expected to complete by end of January 2027 (previously late December 2026). Rollout will occur gradually, so users within the same organization may receive the updated experience at different times.",
   "action": "No admin action is required for this update. We recommend that you:\nInform users who regularly read or export Researcher reports about the updated experience.\nUpdate internal training materials and help desk documentation that reference the separate report viewer or Convert to options to reflect the new reading and export experience.",
-  "detailFor": "2026-12-08T23:27:31.69Z|v2",
+  "detailFor": "2026-12-18T17:37:54.787Z|v2",
   "dates": [
    "2026-12-15",
-   "2026-12-25"
+   "2026-12-25",
+   "2027-01-01",
+   "2027-01-25"
   ],
   "actionRequired": false,
   "themes": [
@@ -526,8 +529,16 @@
    "retirement"
   ],
   "firstSeen": "2026-12-09T03:27:05.608Z",
-  "lastChanged": "2026-12-09T03:27:05.608Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-18T21:42:30.426Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-25",
+    "to": "2027-01-25",
+    "at": "2026-12-18T21:42:30.426Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1584660",
@@ -3513,11 +3524,11 @@
   "major": false,
   "published": "2026-10-20T23:01:26Z",
   "expires": "2027-02-08T08:00:00Z",
-  "modified": "2026-11-20T00:50:19.937Z",
+  "modified": "2026-12-18T17:14:20.59Z",
   "url": "https://mc.merill.net/message/MC1518034",
   "schedule": "General Availability (Worldwide): We will begin rolling out in late November 2026 and expect to complete by early December 2026.",
-  "action": "No action is required if your organization would like to disable access to the Clipchamp Create a video / Generate a video feature. To enable access after rollout, admins can follow the steps in this support article How to enable or disable features in Clipchamp for users in your organization | Microsoft Support and disable the policy ‘Turn off Clipchamp AI video project’.",
-  "detailFor": "2026-11-20T00:50:19.937Z|v2",
+  "action": "No action is required if your organization would like to disable access to the Clipchamp Create a video / Generate a video feature. To enable access after rollout, admins can follow the steps in this support article How to enable or disable features in Clipchamp for users in your organization | Microsoft Support and disable the policy ‘Turn off Clipchamp AI video project creation’.",
+  "detailFor": "2026-12-18T17:14:20.59Z|v2",
   "dates": [
    "2026-11-25",
    "2026-12-05"
@@ -3527,7 +3538,7 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
+  "lastChanged": "2026-12-18T21:42:30.426Z",
   "dateChanges": []
  },
  {
