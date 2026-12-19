@@ -1037,11 +1037,12 @@
  {
   "id": "MC1562269",
   "title": "Sync between Copilot desktop app and Microsoft Edge",
-  "description": "Optional sync of passwords, personal info, settings, and browsing history between Copilot desktop app and Microsoft Edge will roll out worldwide in December 2026. Sync is account-based, opt-in, excludes payment info, and aims to improve user continuity and organizational productivity. Review governance before enabling.",
+  "description": "Optional sync of passwords, personal info, settings, and browsing history between Copilot desktop app and Microsoft Edge will roll out worldwide from mid-January to February 2027. Sync is account-based, opt-in, excludes payment info, and aims to improve user continuity and organizational productivity. Review governance accordingly.",
   "services": [
    "Microsoft 365 Copilot Chat"
   ],
   "tags": [
+   "Updated message",
    "New feature",
    "User impact",
    "Admin impact"
@@ -1049,23 +1050,33 @@
   "category": "planForChange",
   "major": false,
   "published": "2026-11-20T23:31:32Z",
-  "expires": "2027-02-17T08:00:00Z",
-  "modified": "2026-11-20T23:31:47.16Z",
+  "expires": "2027-03-29T08:00:00Z",
+  "modified": "2026-12-18T22:50:47.697Z",
   "url": "https://mc.merill.net/message/MC1562269",
-  "schedule": "General Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by end of December 2026.",
+  "schedule": "General Availability (Worldwide): We will begin rolling out in mid-January 2027 (previously mid-December 2026) and expect to complete by end of February 2027 (previously end of December 2026).",
   "action": "Review your browser/data governance posture and decide whether users should be allowed to use this optional sync behavior.",
-  "detailFor": "2026-11-20T23:31:47.16Z|v2",
+  "detailFor": "2026-12-18T22:50:47.697Z|v2",
   "dates": [
    "2026-12-15",
-   "2026-12-25"
+   "2026-12-25",
+   "2027-01-15",
+   "2027-02-25"
   ],
   "actionRequired": true,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-19T04:27:34.540Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-25",
+    "to": "2027-02-25",
+    "at": "2026-12-19T04:27:34.540Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1560929",
@@ -1885,11 +1896,11 @@
   "major": false,
   "published": "2026-11-12T16:18:26Z",
   "expires": "2027-03-02T08:00:00Z",
-  "modified": "2026-11-24T17:05:38.99Z",
+  "modified": "2026-12-18T22:14:28.12Z",
   "url": "https://mc.merill.net/message/MC1550540",
   "schedule": "Frontier preview: Rollout is planned to begin in December 2026. The completion date has not yet been determined.\nRollout dates for general availability are still being finalized. We will provide additional information when available.",
   "action": "No admin action is required. We recommend that you:\nInform users that Researcher, Analyst, and Designer will no longer appear as separate agent options in Copilot Workspaces.\nExplain that users can describe their tasks directly in chat, and Copilot will apply the appropriate capabilities.\nUpdate internal training and support materials that instruct users to select specific agents within Copilot Workspaces.\nDirect users who prefer working with individual agents to Researcher, Analyst, and Designer in the Microsoft 365 Copilot app.\nMonitor Message center for additional rollout information.",
-  "detailFor": "2026-11-24T17:05:38.99Z|v2",
+  "detailFor": "2026-12-18T22:14:28.12Z|v2",
   "dates": [
    "2026-12-01"
   ],
@@ -1900,7 +1911,7 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
+  "lastChanged": "2026-12-19T04:27:34.540Z",
   "dateChanges": []
  },
  {

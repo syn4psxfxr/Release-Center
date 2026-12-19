@@ -1,5 +1,139 @@
 [
  {
+  "id": "583361",
+  "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+  "description": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time.\nWhen users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task.\nThis update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.",
+  "status": "In development",
+  "products": [
+   "Microsoft Edge",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [],
+  "created": "2026-12-18T23:15:16",
+  "modified": "2026-12-18T23:15:16",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+  "firstSeen": "2026-12-19T04:27:33.501Z",
+  "lastChanged": "2026-12-19T04:27:33.501Z"
+ },
+ {
+  "id": "519571",
+  "title": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors",
+  "description": "A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot. This report provides insights into overall connector activity, and connector powered response patterns over time, along with detailed user-level connectors adoption data. With these analytics, admins can monitor adoption, identify usage patterns, and optimize Copilot experiences to drive greater value across their organization. #copilotcontrolsystem",
+  "status": "Launched",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)",
+   "Microsoft 365 admin center"
+  ],
+  "platforms": [
+   "Android",
+   "Desktop",
+   "iOS",
+   "Mac",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "June CY2026",
+  "gaDate": "November CY2026",
+  "preview": "2026-06-01",
+  "ga": "2026-11-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2025-10-27T23:15:26",
+  "modified": "2026-12-18T23:09:58",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=519571",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-19T04:27:33.501Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "569208",
+  "title": "SharePoint: HTML pages",
+  "description": "Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages.",
+  "status": "Launched",
+  "products": [
+   "SharePoint",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Targeted Release"
+  ],
+  "previewDate": null,
+  "gaDate": "October CY2026",
+  "preview": null,
+  "ga": "2026-10-01",
+  "themes": [],
+  "created": "2026-08-11T22:53:53",
+  "modified": "2026-12-18T23:09:14",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569208",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-19T04:27:33.501Z",
+  "previousStatus": "Rolling out",
+  "dateChanges": []
+ },
+ {
+  "id": "571400",
+  "title": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector",
+  "description": "Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins.",
+  "status": "Launched",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Desktop",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "November CY2026",
+  "gaDate": "December CY2026",
+  "preview": "2026-11-01",
+  "ga": "2026-12-01",
+  "themes": [
+   "models",
+   "admin"
+  ],
+  "created": "2026-10-02T22:01:21",
+  "modified": "2026-12-18T23:08:53",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571400",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-19T04:27:33.501Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
   "id": "583238",
   "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
   "description": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.\nThis feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.\nBrowsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.",
@@ -5484,37 +5618,6 @@
   "dateChanges": []
  },
  {
-  "id": "569208",
-  "title": "SharePoint: HTML pages",
-  "description": "Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages.",
-  "status": "Rolling out",
-  "products": [
-   "SharePoint",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Targeted Release"
-  ],
-  "previewDate": null,
-  "gaDate": "October CY2026",
-  "preview": null,
-  "ga": "2026-10-01",
-  "themes": [],
-  "created": "2026-08-11T22:53:53",
-  "modified": "2026-11-11T00:52:46",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569208",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
   "id": "566703",
   "title": "Microsoft Edge: Upgraded Copilot new tab page",
   "description": "Search, chat, and explore the web from one search box with Copilot-suggested actions and curated work content to help your users get things done faster on the Copilot new tab page. Users will see upgraded Copilot new tab page functionality and features.",
@@ -6240,77 +6343,6 @@
   "created": "2026-05-15T18:00:35",
   "modified": "2026-11-05T23:59:28",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=562221",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "519571",
-  "title": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors",
-  "description": "A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot. This report provides insights into overall connector activity, and connector powered response patterns over time, along with detailed user-level connectors adoption data. With these analytics, admins can monitor adoption, identify usage patterns, and optimize Copilot experiences to drive greater value across their organization. #copilotcontrolsystem",
-  "status": "Rolling out",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)",
-   "Microsoft 365 admin center"
-  ],
-  "platforms": [
-   "Android",
-   "Desktop",
-   "iOS",
-   "Mac",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "June CY2026",
-  "gaDate": "November CY2026",
-  "preview": "2026-06-01",
-  "ga": "2026-11-01",
-  "themes": [
-   "admin"
-  ],
-  "created": "2025-10-27T23:15:26",
-  "modified": "2026-11-05T00:00:11",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=519571",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "571400",
-  "title": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector",
-  "description": "Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins.",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Desktop",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "November CY2026",
-  "gaDate": "December CY2026",
-  "preview": "2026-11-01",
-  "ga": "2026-12-01",
-  "themes": [
-   "models",
-   "admin"
-  ],
-  "created": "2026-10-02T22:01:21",
-  "modified": "2026-11-04T23:59:50",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571400",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
