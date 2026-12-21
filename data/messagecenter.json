@@ -773,7 +773,7 @@
  {
   "id": "MC1575962",
   "title": "Microsoft 365 Copilot: New language preference setting for Voice conversations",
-  "description": "Microsoft 365 Copilot will introduce a new voice language preference setting, allowing users to select their preferred spoken language. The rollout will occur worldwide from mid to late December 2026. No admin action or compliance concerns are required.",
+  "description": "Microsoft 365 Copilot introduces a new voice language preference setting, allowing users to select their spoken language for conversations. The rollout starts mid-December 2026 and completes by mid-January 2027. No admin action or compliance concerns are required.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
@@ -786,28 +786,36 @@
   "category": "stayInformed",
   "major": false,
   "published": "2026-12-02T00:52:38Z",
-  "expires": "2027-02-01T08:00:00Z",
-  "modified": "2026-12-10T17:10:33.463Z",
+  "expires": "2027-02-22T08:00:00Z",
+  "modified": "2026-12-21T11:43:46.613Z",
   "url": "https://mc.merill.net/message/MC1575962",
-  "schedule": "General Availability (Worldwide): We will begin rolling out in mid-December 2026 (previously early December) and expect to complete by late December 2026.",
+  "schedule": "General Availability (Worldwide): We will begin rolling out in mid-December 2026 (previously early December) and expect to complete by mid-January 2027 (previously late December 2026).",
   "action": "No admin action is required.",
-  "detailFor": "2026-12-10T17:10:33.463Z|v2",
+  "detailFor": "2026-12-21T11:43:46.613Z|v2",
   "dates": [
    "2026-12-15",
-   "2026-12-25"
+   "2026-12-25",
+   "2027-01-15"
   ],
   "actionRequired": false,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-12-03T06:36:31.575Z",
-  "lastChanged": "2026-12-11T08:59:27.375Z",
+  "lastChanged": "2026-12-21T14:35:24.635Z",
   "dateChanges": [
    {
     "field": "start",
     "from": "2026-12-05",
     "to": "2026-12-15",
     "at": "2026-12-11T08:59:27.375Z",
+    "direction": "later"
+   },
+   {
+    "field": "end",
+    "from": "2026-12-25",
+    "to": "2027-01-15",
+    "at": "2026-12-21T14:35:24.635Z",
     "direction": "later"
    }
   ]

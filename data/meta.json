@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-21T04:40:47.557Z",
+ "lastRun": "2026-12-21T14:35:21.421Z",
  "sources": {
   "roadmap": {
    "ok": true,
@@ -8,21 +8,21 @@
    "added": 0,
    "changed": 0,
    "moved": 0,
-   "updated": "2026-12-21T04:40:47.557Z"
+   "updated": "2026-12-21T14:35:21.421Z"
   },
   "messageCenter": {
    "ok": true,
    "total": 601,
    "fetched": 601,
    "added": 0,
-   "changed": 0,
-   "moved": 0,
-   "updated": "2026-12-21T04:40:47.557Z"
+   "changed": 1,
+   "moved": 1,
+   "updated": "2026-12-21T14:35:21.421Z"
   },
   "tasks": {
    "ok": true,
    "total": 0,
-   "updated": "2026-12-21T04:40:47.557Z"
+   "updated": "2026-12-21T14:35:21.421Z"
   }
  }
 }
