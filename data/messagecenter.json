@@ -1,5 +1,68 @@
 [
  {
+  "id": "MC1602122",
+  "title": "Add Microsoft 365 Copilot to your Teams Workflows",
+  "description": "Microsoft 365 Copilot will be integrated into Teams Workflows by late February 2027, enabling users to automate content summarization, generation, and transformation with options for human review. No admin action is needed, but organizations should update user guidance and review AI data policies accordingly.",
+  "services": [
+   "Microsoft Teams"
+  ],
+  "tags": [
+   "New feature"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-21T21:12:00Z",
+  "expires": "2027-04-29T07:00:00Z",
+  "modified": "2026-12-21T21:13:44.837Z",
+  "url": "https://mc.merill.net/message/MC1602122",
+  "schedule": "General Availability (Worldwide): We will begin rolling out on late January 2027 and expect to complete by late February 2027.",
+  "action": "No admin action is required to prepare for this feature. You may want to inform users who create workflows in Microsoft Teams about the new Microsoft 365 Copilot capabilities and review your organization's existing guidance for the use of AI-generated content and automated workflows.",
+  "detailFor": "2026-12-21T21:13:44.837Z|v2",
+  "dates": [
+   "2027-01-25",
+   "2027-02-25"
+  ],
+  "actionRequired": false,
+  "themes": [
+   "admin"
+  ],
+  "firstSeen": "2026-12-22T00:11:58.924Z",
+  "lastChanged": "2026-12-22T00:11:58.924Z"
+ },
+ {
+  "id": "MC1601982",
+  "title": "(Microsoft Copilot): MAI Work Flash model rolling out in Copilot Chat",
+  "description": "Microsoft is rolling out the MAI Work Flash model in Microsoft Copilot Chat for North America Frontier users with a Microsoft 365 Copilot subscription starting mid-December 2026. It offers fast, efficient responses, selectable in Chat, with no separate admin controls, and is covered by existing Microsoft compliance terms.",
+  "services": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "tags": [
+   "Feature update",
+   "User impact",
+   "Admin impact"
+  ],
+  "category": "stayInformed",
+  "major": false,
+  "published": "2026-12-21T19:20:12Z",
+  "expires": "2027-03-08T08:00:00Z",
+  "modified": "2026-12-21T19:20:20.513Z",
+  "url": "https://mc.merill.net/message/MC1601982",
+  "schedule": "Frontier: Rollout begins in mid-December 2026.",
+  "action": "Inform your users and helpdesk teams about the new model option as appropriate.\nReview your internal guidance on model selection in Microsoft Copilot and update it as needed.",
+  "detailFor": "2026-12-21T19:20:20.513Z|v2",
+  "dates": [
+   "2026-12-15"
+  ],
+  "actionRequired": true,
+  "themes": [
+   "frontier",
+   "models",
+   "admin"
+  ],
+  "firstSeen": "2026-12-22T00:11:58.924Z",
+  "lastChanged": "2026-12-22T00:11:58.924Z"
+ },
+ {
   "id": "MC1596389",
   "title": "Microsoft 365 Copilot Workspaces: Skills and plugins",
   "description": "Microsoft 365 Copilot Workspaces will support skills and plugins, allowing users to run, create, and manage reusable tasks and approved plugins in workspace chats. Rollout starts late 2026, with general availability in January 2027. No admin action is needed; existing plugin and skill settings apply.",
@@ -5842,11 +5905,12 @@
  {
   "id": "MC1459130",
   "title": "Improved capabilities for files with Copilot in OneDrive Web",
-  "description": "Copilot in OneDrive Web enables users with a Microsoft 365 Copilot license to find, understand, analyze, create, and act on files using natural language without opening each file. It respects existing permissions and governance, rolling out from August 2026 as an opt-out preview with unified controls for OneDrive and SharePoint.",
+  "description": "Copilot in OneDrive Web now offers enhanced file capabilities, enabling users with a Microsoft 365 Copilot license to find, analyze, summarize, and create content using natural language without opening files. It respects existing permissions and governance, rolled out globally by October 2026 with tenant-level preview controls shared with SharePoint.",
   "services": [
    "Microsoft OneDrive"
   ],
   "tags": [
+   "Updated message",
    "Feature update",
    "User impact",
    "Admin impact"
@@ -5855,23 +5919,37 @@
   "major": false,
   "published": "2026-08-21T22:36:07Z",
   "expires": "2027-03-01T08:00:00Z",
-  "modified": "2026-08-21T22:36:21.557Z",
+  "modified": "2026-12-21T21:50:39.6Z",
   "url": "https://mc.merill.net/message/MC1459130",
-  "schedule": "Public Preview (Worldwide): We will begin rolling out on late August 2026 and expect to complete by late September 2026.\nGeneral Availability (Worldwide): We will begin rolling out on late December 2026 and expect to complete by late December 2026.",
-  "action": "No action is required to receive this update. Copilot in\nOneDrive will update automatically for users with a Microsoft 365 Copilot\nlicense.\nOptional\nsteps to prepare:\nInform users about the new Copilot\ncapabilities and confirm they have a Microsoft 365 Copilot license.\nConfiguration controls available\nPreview opt-in/opt-out: Admins\ncan use PowerShell cmdlets to opt the entire tenant out of the preview.\nFind instructions and troubleshooting\nguidelines.\nImportant: Copilot in OneDrive and Copilot in SharePoint use the same tenant-level\npreview controls. Organizations that opt out of the preview will disable both\nCopilot in OneDrive and Copilot in SharePoint. Separate controls for each\nproduct are not available.\nLicensing controls\nCopilot in OneDrive is available to users with a\nMicrosoft 365 Copilot license. Users without the required license will not have\naccess to Copilot in OneDrive capabilities.\nPermission and access controls\nCopilot in OneDrive respects existing file and folder\npermissions. Users can only use Copilot with content they are already\nauthorized to access. Copilot does not grant new access to files, folders,\nli paries, sites, or other Microsoft 365 content.\nContent go",
-  "detailFor": "2026-08-21T22:36:21.557Z|v2",
+  "schedule": "Public Preview (Worldwide): Completed late September 2026.\nGeneral Availability (Worldwide): Completed late October 2026.",
+  "action": "No action is required to receive this update. Copilot in OneDrive will update automatically for users with a Microsoft 365 Copilot license.\nOptional steps to prepare:\nInform users about the new Copilot capabilities and confirm they have a Microsoft 365 Copilot license.\nConfiguration controls available\nPreview opt-in/opt-out: Admins can use PowerShell cmdlets to opt the entire tenant out of the preview. Find instructions and troubleshooting guidelines.\nImportant: Copilot in OneDrive and Copilot in SharePoint use the same tenant-level preview controls. Organizations that opt out of the preview will disable both Copilot in OneDrive and Copilot in SharePoint. Separate controls for each product are not available.\nLicensing controls\nCopilot in OneDrive is available to users with a Microsoft 365 Copilot license. Users without the required license will not have access to Copilot in OneDrive capabilities.\nPermission and access controls\nCopilot in OneDrive respects existing file and folder permissions. Users can only use Copilot with content they are already authorized to access. Copilot does not grant new access to files, folders, li paries, sites, or other Microsoft 365 content.\nContent go",
+  "detailFor": "2026-12-21T21:50:39.6Z|v2",
   "dates": [
-   "2026-08-25",
    "2026-09-25",
-   "2026-12-25"
+   "2026-10-25"
   ],
   "actionRequired": false,
   "themes": [
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-22T00:11:58.924Z",
+  "dateChanges": [
+   {
+    "field": "start",
+    "from": "2026-08-25",
+    "to": "2026-09-25",
+    "at": "2026-12-22T00:11:58.924Z",
+    "direction": "later"
+   },
+   {
+    "field": "end",
+    "from": "2026-12-25",
+    "to": "2026-10-25",
+    "at": "2026-12-22T00:11:58.924Z",
+    "direction": "earlier"
+   }
+  ]
  },
  {
   "id": "MC1458472",
