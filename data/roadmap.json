@@ -1,5 +1,89 @@
 [
  {
+  "id": "566523",
+  "title": "Microsoft Teams: Facilitator follow-up mode",
+  "description": "Chat naturally with Facilitator without tagging it each time.",
+  "status": "In development",
+  "products": [
+   "Microsoft Teams",
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Android",
+   "Desktop",
+   "iOS",
+   "Mac",
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability",
+   "Preview"
+  ],
+  "previewDate": "April CY2027",
+  "gaDate": "April CY2027",
+  "preview": "2027-04-01",
+  "ga": "2027-04-01",
+  "themes": [
+   "agents"
+  ],
+  "created": "2026-11-06T23:04:41",
+  "modified": "2026-12-22T00:09:31",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=566523",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-22T13:41:17.004Z",
+  "dateChanges": [
+   {
+    "field": "preview",
+    "from": "2026-12-01",
+    "to": "2027-04-01",
+    "at": "2026-12-22T13:41:17.004Z",
+    "direction": "later"
+   },
+   {
+    "field": "ga",
+    "from": "2027-01-01",
+    "to": "2027-04-01",
+    "at": "2026-12-22T13:41:17.004Z",
+    "direction": "later"
+   }
+  ]
+ },
+ {
+  "id": "583099",
+  "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+  "description": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.",
+  "status": "In development",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Android",
+   "iOS",
+   "Web"
+  ],
+  "cloud": [
+   "GCC High"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "January CY2027",
+  "preview": null,
+  "ga": "2027-01-01",
+  "themes": [
+   "cowork"
+  ],
+  "created": "2026-12-22T00:03:26",
+  "modified": "2026-12-22T00:03:26",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+  "firstSeen": "2026-12-22T13:41:17.004Z",
+  "lastChanged": "2026-12-22T13:41:17.004Z"
+ },
+ {
   "id": "583361",
   "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
   "description": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time.\nWhen users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task.\nThis update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.",
@@ -4555,43 +4639,6 @@
   "created": "2026-06-30T22:57:58",
   "modified": "2026-11-21T00:31:46",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=566870",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "566523",
-  "title": "Microsoft Teams: Facilitator follow-up mode",
-  "description": "Chat naturally with Facilitator without tagging it each time.",
-  "status": "In development",
-  "products": [
-   "Microsoft Teams",
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Android",
-   "Desktop",
-   "iOS",
-   "Mac",
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability",
-   "Preview"
-  ],
-  "previewDate": "December CY2026",
-  "gaDate": "January CY2027",
-  "preview": "2026-12-01",
-  "ga": "2027-01-01",
-  "themes": [
-   "agents"
-  ],
-  "created": "2026-11-06T23:04:41",
-  "modified": "2026-11-20T23:20:27",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=566523",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
