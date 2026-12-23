@@ -26,7 +26,8 @@
    "admin"
   ],
   "firstSeen": "2026-12-23T13:20:04.504Z",
-  "lastChanged": "2026-12-23T13:20:04.504Z"
+  "lastChanged": "2026-12-23T13:20:04.504Z",
+  "dateChanges": []
  },
  {
   "id": "MC1602122",
@@ -1753,11 +1754,12 @@
  {
   "id": "MC1556094",
   "title": "Microsoft 365 Copilot: Learning Agent introduces personalized learning experiences",
-  "description": "Microsoft 365 Copilot Learning Agent will provide personalized learning experiences based on users' work context, roles, and activities. Rolling out from mid-November to late December 2026, it offers relevant prompts, faster upskilling, and continuous skill development, requiring specific admin and user settings to be enabled.",
+  "description": "Microsoft 365 Copilot Learning Agent will offer personalized learning based on users' work context like Teams chats and emails. Rolling out from mid-November 2026 (preview) to mid-January 2027 (general availability), it requires enabling Enhanced personalization and Chat history settings for tailored skill development.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
   "tags": [
+   "Updated message",
    "Feature update",
    "User impact",
    "Admin impact"
@@ -1765,17 +1767,17 @@
   "category": "stayInformed",
   "major": false,
   "published": "2026-11-16T22:25:48Z",
-  "expires": "2027-02-01T08:00:00Z",
-  "modified": "2026-11-16T22:26:09.797Z",
+  "expires": "2027-02-22T08:00:00Z",
+  "modified": "2026-12-23T17:24:09.913Z",
   "url": "https://mc.merill.net/message/MC1556094",
-  "schedule": "Public Preview: We will begin rolling out in mid-November 2026 and expect to complete by late November 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by late December 2026.",
+  "schedule": "Public Preview: We will begin rolling out in mid-November 2026 and expect to complete by late November 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-January 2027 (previously mid-December 2026) and expect to complete by mid-January 2027 (previously mid-December 2026).",
   "action": "To enable personalized learning experiences:\nAdmins: Ensure the Enhanced personalization setting is enabled for your organization.\nUsers: Ensure the Chat history and Work Insights toggle is enabled in their Microsoft Copilot settings.",
-  "detailFor": "2026-11-16T22:26:09.797Z|v2",
+  "detailFor": "2026-12-23T17:24:09.913Z|v2",
   "dates": [
    "2026-11-15",
    "2026-11-25",
    "2026-12-15",
-   "2026-12-25"
+   "2027-01-15"
   ],
   "actionRequired": true,
   "themes": [
@@ -1783,17 +1785,26 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-23T22:40:42.845Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-25",
+    "to": "2027-01-15",
+    "at": "2026-12-23T22:40:42.845Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1556093",
   "title": "Microsoft 365 Copilot: Learning Agent introduces personalized upskilling notifications in Teams",
-  "description": "Microsoft 365 Copilot Learning Agent will deliver personalized upskilling notifications in Teams based on users' roles and usage. Rolling out from mid-November 2026, it helps users access relevant training within Teams, enhancing AI fluency and confidence. Admins can manage notifications via Viva Learning settings.",
+  "description": "Microsoft 365 Copilot's Learning Agent will deliver personalized upskilling notifications via Teams, tailored by role and usage. Public preview starts mid-November 2026; general availability begins mid-January 2027. Notifications follow existing Viva Learning settings; no admin action needed but can be managed in Viva Learning Admin.",
   "services": [
    "Microsoft Copilot (Microsoft 365)"
   ],
   "tags": [
+   "Updated message",
    "New feature",
    "User impact",
    "Admin impact"
@@ -1802,15 +1813,16 @@
   "major": false,
   "published": "2026-11-16T22:25:02Z",
   "expires": "2027-02-22T08:00:00Z",
-  "modified": "2026-11-16T22:25:29.05Z",
+  "modified": "2026-12-23T17:19:53.093Z",
   "url": "https://mc.merill.net/message/MC1556093",
-  "schedule": "Public Preview: We will begin rolling out in mid-November 2026 and expect to complete by late November 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by mid-December 2026.",
+  "schedule": "Public Preview: We will begin rolling out in mid-November 2026 and expect to complete by late November 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-January 2027 (previously mid-December 2026) and expect to complete by mid-January 2027 (previously mid-December 2026).",
   "action": "No administrator action is required. This feature will roll out automatically.\nAdministrators can manage notifications using the existing Copilot Academy notification setting in Viva Learning.\nTo review or change this setting:\nGo to Viva Learning Admin > Notification Settings.\nReview the Copilot Academy notification setting.\nClear the setting to disable notifications for users in your organization.",
-  "detailFor": "2026-11-16T22:25:29.05Z|v2",
+  "detailFor": "2026-12-23T17:19:53.093Z|v2",
   "dates": [
    "2026-11-15",
    "2026-11-25",
-   "2026-12-15"
+   "2026-12-15",
+   "2027-01-15"
   ],
   "actionRequired": false,
   "themes": [
@@ -1818,8 +1830,16 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-23T22:40:42.845Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-15",
+    "to": "2027-01-15",
+    "at": "2026-12-23T22:40:42.845Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1556090",
@@ -3787,11 +3807,12 @@
  {
   "id": "MC1509799",
   "title": "Microsoft 365 Copilot: Legal plugins in Word and Cowork",
-  "description": "Microsoft 365 Copilot introduces legal plugins in Word and Cowork to help legal professionals summarize, draft, review, and redline documents using Microsoft 365 context and third-party sources. Rollout occurs from April to December 2026. Admins can enable or disable these plugins; no setup is required.",
+  "description": "Microsoft 365 Copilot introduces legal plugins in Word and Cowork to help legal professionals summarize, draft, review, and redline documents using Microsoft 365 context and third-party sources. Public preview runs through mid-December 2026; general availability starts mid-October 2026. Admin controls and user setup vary by platform.",
   "services": [
    "Microsoft 365 apps"
   ],
   "tags": [
+   "Updated message",
    "New feature",
    "User impact",
    "Admin impact"
@@ -3799,16 +3820,17 @@
   "category": "planForChange",
   "major": false,
   "published": "2026-10-15T23:10:00Z",
-  "expires": "2026-11-29T08:00:00Z",
-  "modified": "2026-11-09T17:47:55.967Z",
+  "expires": "2027-02-22T08:00:00Z",
+  "modified": "2026-12-23T17:08:11.767Z",
   "url": "https://mc.merill.net/message/MC1509799",
-  "schedule": "Public Preview (Worldwide): Rollout began in late April 2026 and is expected to complete by mid-December 2026\nGeneral Availability (Worldwide): We will begin rolling out in mid-October 2026 and expect to complete by mid-December 2026",
+  "schedule": "Public Preview (Worldwide): Rollout began in late April 2026 and is expected to complete by mid-December 2026\nGeneral Availability (Worldwide): We will begin rolling out in mid-October 2026 and expect to complete by mid-January 2027 (previously mid-December 2026)",
   "action": "No admin setup is required.\nIf your organization plans to use the legal plugins:\nEnsure Microsoft 365 Copilot licenses are assigned to eligible users.\nReview internal legal workflows that may benefit from these capabilities.\nCommunicate these capabilities to your legal teams.\nUpdate internal documentation or help desk guidance as appropriate.\nInstruct legal team users to add the legal plugin in Cowork.\nInstruct legal team users to use legal skills in Copilot in Word desktop.\nIf your organization does not plan to use the legal plugins:\nTurn off Legal Skills in M365 Copilot in Word in the Microsoft 365 Apps admin center to disable the legal plugin in Word for all users.\nTurn off the Cowork for Legal plugin in the Microsoft 365 admin center to disable the plugin in Cowork for all users.",
-  "detailFor": "2026-11-09T17:47:55.967Z|v2",
+  "detailFor": "2026-12-23T17:08:11.767Z|v2",
   "dates": [
    "2026-04-25",
    "2026-10-15",
-   "2026-12-15"
+   "2026-12-15",
+   "2027-01-15"
   ],
   "actionRequired": true,
   "themes": [
@@ -3816,8 +3838,16 @@
    "admin"
   ],
   "firstSeen": "2026-11-27T17:25:23.597Z",
-  "lastChanged": "2026-11-27T17:25:23.597Z",
-  "dateChanges": []
+  "lastChanged": "2026-12-23T22:40:42.845Z",
+  "dateChanges": [
+   {
+    "field": "end",
+    "from": "2026-12-15",
+    "to": "2027-01-15",
+    "at": "2026-12-23T22:40:42.845Z",
+    "direction": "later"
+   }
+  ]
  },
  {
   "id": "MC1505608",
