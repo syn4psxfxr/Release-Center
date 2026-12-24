@@ -13,11 +13,11 @@
   "major": false,
   "published": "2026-12-23T04:46:57Z",
   "expires": "2027-03-31T07:00:00Z",
-  "modified": "2026-12-23T04:47:00.617Z",
+  "modified": "2026-12-24T19:10:10.503Z",
   "url": "https://mc.merill.net/message/MC1603749",
   "schedule": "Public Preview: Available now.\nGeneral Availability (Worldwide): Targeted for January 30, 2027, subject to change.",
-  "action": "How to set up and deploy Salesforce in Copilot:\nA Microsoft 365 administrator can publish the Salesforce plugin from the Microsoft 365 admin center. Follow the steps below.\nStep 1: Prepare Salesforce for plugin creation. Review the public-preview documentation, enable the Salesforce Headless MCP server, and complete the authentication prerequisites. Turn on \"Salesforce in Microsoft Copilot (Beta)\" in Salesforce Go to configure the External Client App (ECA), then copy its client ID and client secret for Step 2.\nStep 2: Create the connector in the Microsoft 365 admin center. Go to Copilot > Connectors and open the connector gallery. Select Salesforce. Enter the Salesforce instance or MCP endpoint URL (the preview build's help panel shows the Headless 360 endpoint format: https://api.salesforce.com/platform/mcp/v1/platform/headless-360). Enter the client ID and client secret retrieved from the ECA in your Salesforce environment. Review the details, choose the audience (selected users or groups, or the whole organization), and select Create. Configuration is validated before creation; invalid values block creation with an error describing what to fix. The connector is typically ready t",
-  "detailFor": "2026-12-23T04:47:00.617Z|v2",
+  "action": "How to set up and deploy Salesforce in Copilot:\nA Microsoft 365 administrator can publish the Salesforce plugin from the Microsoft 365 admin center. Follow the steps below.\nStep 1: Prepare Salesforce for plugin creation. Review the public-preview documentation, enable the Salesforce Headless MCP server, and complete the authentication prerequisites. Turn on \"Salesforce in Microsoft Copilot (Beta)\" in Salesforce Go to configure the External Client App (ECA), then copy its client ID and client secret for Step 2.\nStep 2: Create the connector in the Microsoft 365 admin center.\nGo to Copilot > Connectors and open the connector gallery. Select Salesforce.\nEnter the Salesforce instance or MCP endpoint URL (the preview build's help panel shows the Headless 360 endpoint format: https://api.salesforce.com/platform/mcp/v1/platform/headless-360).\nEnter the client ID and client secret retrieved from the ECA in your Salesforce environment.\nReview the details, choose the audience (selected users or groups, or the whole organization), and select Create.\nConfiguration is validated before creation; invalid values block creation with an error describing what to fix. The connector is typically ready t",
+  "detailFor": "2026-12-24T19:10:10.503Z|v2",
   "dates": [
    "2027-01-28"
   ],
@@ -26,7 +26,7 @@
    "admin"
   ],
   "firstSeen": "2026-12-23T13:20:04.504Z",
-  "lastChanged": "2026-12-23T13:20:04.504Z",
+  "lastChanged": "2026-12-24T22:35:43.418Z",
   "dateChanges": []
  },
  {
