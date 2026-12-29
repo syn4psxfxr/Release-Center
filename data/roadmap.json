@@ -1,5 +1,67 @@
 [
  {
+  "id": "513284",
+  "title": "Microsoft Copilot (Microsoft 365): Enable Microsoft 365 Copilot Integration with SharePoint Server",
+  "description": "Customers can now connect Microsoft 365 Copilot to SharePoint Server with Copilot connectors to query and manage enterprise documents.",
+  "status": "Launched",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2025",
+  "preview": null,
+  "ga": "2025-12-01",
+  "themes": [],
+  "created": "2025-10-24T22:00:49",
+  "modified": "2026-12-29T00:09:44",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=513284",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-29T01:36:01.965Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
+  "id": "515161",
+  "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector",
+  "description": "Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector.",
+  "status": "Launched",
+  "products": [
+   "Microsoft Copilot (Microsoft 365)"
+  ],
+  "platforms": [
+   "Web"
+  ],
+  "cloud": [
+   "Worldwide (Standard Multi-Tenant)"
+  ],
+  "phase": [
+   "General Availability"
+  ],
+  "previewDate": null,
+  "gaDate": "December CY2025",
+  "preview": null,
+  "ga": "2025-12-01",
+  "themes": [
+   "admin"
+  ],
+  "created": "2025-10-23T23:00:40",
+  "modified": "2026-12-29T00:08:39",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=515161",
+  "firstSeen": "2026-11-27T17:24:59.172Z",
+  "lastChanged": "2026-12-29T01:36:01.965Z",
+  "previousStatus": "In development",
+  "dateChanges": []
+ },
+ {
   "id": "573280",
   "title": "Outlook: Draft, edit and format emails conversationally with Copilot in Outlook",
   "description": "In Outlook, Copilot now works side by side with users to draft, refine, and format emails conversationally, powered by the same agentic capabilities available in Word, Excel, and PowerPoint.",
@@ -20514,66 +20576,6 @@
   "created": "2025-10-24T22:00:49",
   "modified": "2025-10-24T22:00:49",
   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=515164",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "513284",
-  "title": "Microsoft Copilot (Microsoft 365): Enable Microsoft 365 Copilot Integration with SharePoint Server",
-  "description": "Customers can now connect Microsoft 365 Copilot to SharePoint Server with Copilot connectors to query and manage enterprise documents.",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "December CY2025",
-  "preview": null,
-  "ga": "2025-12-01",
-  "themes": [],
-  "created": "2025-10-24T22:00:49",
-  "modified": "2025-10-24T22:00:49",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=513284",
-  "firstSeen": "2026-11-27T17:24:59.172Z",
-  "lastChanged": "2026-11-27T17:24:59.172Z",
-  "dateChanges": []
- },
- {
-  "id": "515161",
-  "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector",
-  "description": "Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector.",
-  "status": "In development",
-  "products": [
-   "Microsoft Copilot (Microsoft 365)"
-  ],
-  "platforms": [
-   "Web"
-  ],
-  "cloud": [
-   "Worldwide (Standard Multi-Tenant)"
-  ],
-  "phase": [
-   "General Availability"
-  ],
-  "previewDate": null,
-  "gaDate": "December CY2025",
-  "preview": null,
-  "ga": "2025-12-01",
-  "themes": [
-   "admin"
-  ],
-  "created": "2025-10-23T23:00:40",
-  "modified": "2025-10-23T23:00:40",
-  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=515161",
   "firstSeen": "2026-11-27T17:24:59.172Z",
   "lastChanged": "2026-11-27T17:24:59.172Z",
   "dateChanges": []
